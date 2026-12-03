@@ -1,0 +1,39 @@
+name: Scrape vagas
+
+on:
+  schedule:
+    - cron: "0 12 * * *"   # 9h de Brasília
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar dependências
+        run: pip install -r requirements.txt
+
+      - name: Rodar scraper
+        run: python scraper.py
+
+      - name: Commit e push dos CSVs (se mudou)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/historico.csv data/ultima_execucao.csv
+          if git diff --cached --quiet; then
+            echo "Sem mudanças nos CSVs."
+          else
+            git commit -m "Atualiza vagas $(TZ=America/Sao_Paulo date +%F)"
+            git push
+          fi

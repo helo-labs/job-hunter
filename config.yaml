@@ -1,0 +1,47 @@
+# Configuração do job-hunter — edite à vontade.
+
+sites:
+  - linkedin
+  - indeed
+  - glassdoor
+  - google
+
+location: "Brazil"
+country_indeed: "Brazil"
+is_remote: true
+hours_old: 72
+results_wanted: 30
+
+# Pausa (segundos) entre um termo de busca e outro
+pausa_entre_termos: 5
+
+# Para o google, o termo vira: "vagas <termo> remoto brasil"
+google_template: "vagas {termo} remoto brasil"
+
+termos:
+  - "desenvolvedor IA júnior"
+  - "engenheiro de IA júnior"
+  - "estágio inteligência artificial"
+  - "agentes LLM"
+  - "automação IA"
+  - "chatbot desenvolvedor"
+  - "desenvolvedor node.js júnior"
+  - "python júnior IA"
+  - "AI engineer junior"
+  - "LLM engineer"
+
+# Pré-filtro
+titulos_excluidos:
+  - sênior
+  - senior
+  - sr
+  - staff
+  - principal
+  - lead
+  - especialista
+  - gerente
+  - head
+  - coordenador
+
+empresas_excluidas:
+  - zenvia
