@@ -3,8 +3,9 @@
 sites:
   - linkedin
   - indeed
-  - glassdoor
-  - google
+  - glassdoor   # funciona local; no GitHub Actions costuma dar 403 (bloqueio de IP)
+  - gupy        # API pública do portal.gupy.io (não é do jobspy)
+  # - google    # desativado: o Google passou a exigir JavaScript e o jobspy não recebe vagas
 
 location: "Brazil"
 country_indeed: "Brazil"
@@ -15,7 +16,11 @@ results_wanted: 30
 # Pausa (segundos) entre um termo de busca e outro
 pausa_entre_termos: 5
 
-# Para o google, o termo vira: "vagas <termo> remoto brasil"
+# Se o LinkedIn responder 429 (muitas requisições), espera e tenta de novo
+retry_429_espera: 30
+retry_429_tentativas: 2
+
+# Para o google (se reativado), o termo vira: "vagas <termo> remoto brasil"
 google_template: "vagas {termo} remoto brasil"
 
 termos:

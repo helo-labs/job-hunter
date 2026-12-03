@@ -1,2 +1,3 @@
 python-jobspy==1.5.0
 pyyaml==6.0.4
+requests==2.34.2

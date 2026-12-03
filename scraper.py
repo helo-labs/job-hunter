@@ -10,11 +10,12 @@ import re
 import sys
 import time
 import unicodedata
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
 import pandas as pd
+import requests
 import yaml
 from jobspy import scrape_jobs
 
@@ -44,13 +45,15 @@ def normalizar(texto) -> str:
 
 def detectar_nivel(titulo, job_level) -> str:
     t = normalizar(titulo)
+    nivel = normalizar(job_level)
+    if re.search(r"\b(internship|intern|apprentice|trainee)\b", nivel) and not re.search(r"\b(junior|jr|pleno)\b", t):
+        return "estágio"
     if re.search(r"\b(estagio|estagiario|estagiaria|intern|internship|trainee)\b", t):
         return "estágio"
     if re.search(r"\b(junior|jr|entry level)\b", t):
         return "júnior"
     if re.search(r"\b(pleno|pl|mid level|mid)\b", t):
         return "pleno"
-    nivel = normalizar(job_level)
     if nivel:
         return nivel
     return "não informado"
@@ -58,31 +61,90 @@ def detectar_nivel(titulo, job_level) -> str:
 
 # ---------------------------------------------------------------- coleta
 
+GUPY_URL = "https://portal.gupy.io/api/job-search/jobs"
+GUPY_NIVEL = {
+    "vacancy_type_internship": "internship",
+    "vacancy_type_apprentice": "apprentice",
+    "vacancy_type_trainee": "trainee",
+}
+
+
+def coletar_gupy(termo: str, cfg: dict) -> pd.DataFrame:
+    """Busca na API pública do portal da Gupy (só remotas, últimas `hours_old` horas)."""
+    limite = datetime.now(timezone.utc) - timedelta(hours=cfg.get("hours_old", 72))
+    maximo = cfg.get("results_wanted", 30)
+    linhas, offset, por_pagina = [], 0, 50
+    while len(linhas) < maximo:
+        params = {"jobName": termo, "limit": por_pagina, "offset": offset}
+        if cfg.get("is_remote", True):
+            params["workplaceType"] = "remote"
+        r = requests.get(GUPY_URL, params=params, timeout=30,
+                         headers={"User-Agent": "Mozilla/5.0", "Accept": "application/json"})
+        r.raise_for_status()
+        dados = r.json().get("data") or []
+        for j in dados:
+            pub = pd.to_datetime(j.get("publishedDate"), utc=True, errors="coerce")
+            if pd.isna(pub) or pub < limite:
+                continue
+            local = ", ".join(x for x in (j.get("city"), j.get("state")) if x) or "Brasil"
+            linhas.append({
+                "site": "gupy",
+                "title": j.get("name"),
+                "company": j.get("careerPageName"),
+                "location": local,
+                "is_remote": j.get("workplaceType") == "remote",
+                "job_level": GUPY_NIVEL.get(j.get("type")),
+                "date_posted": pub.date(),
+                "job_url": j.get("jobUrl"),
+                "description": j.get("description"),
+            })
+        if len(dados) < por_pagina:
+            break
+        offset += por_pagina
+    return pd.DataFrame(linhas[:maximo])
+
+
+def coletar_jobspy(site: str, termo: str, cfg: dict) -> pd.DataFrame:
+    kwargs = dict(
+        site_name=[site],
+        search_term=termo,
+        location=cfg.get("location", "Brazil"),
+        is_remote=cfg.get("is_remote", True),
+        hours_old=cfg.get("hours_old", 72),
+        country_indeed=cfg.get("country_indeed", "Brazil"),
+        results_wanted=cfg.get("results_wanted", 30),
+        verbose=0,
+    )
+    if site == "google":
+        kwargs["google_search_term"] = cfg["google_template"].format(termo=termo)
+    tentativas = cfg.get("retry_429_tentativas", 2)
+    for tentativa in range(tentativas + 1):
+        df = scrape_jobs(**kwargs)
+        erros = (df.attrs or {}).get("errors") or {}
+        if df.empty and any("429" in str(e) for e in erros.values()) and tentativa < tentativas:
+            espera = cfg.get("retry_429_espera", 30) * (tentativa + 1)
+            log.warning("[%s] '%s': 429, tentando de novo em %ds", site, termo, espera)
+            time.sleep(espera)
+            continue
+        for s, err in erros.items():
+            log.error("[%s] '%s' falhou: %s", s, termo, err)
+        return df
+    return df
+
+
 def coletar(cfg: dict) -> pd.DataFrame:
     frames = []
     termos = cfg["termos"]
     for i, termo in enumerate(termos):
         for site in cfg["sites"]:
-            kwargs = dict(
-                site_name=[site],
-                search_term=termo,
-                location=cfg.get("location", "Brazil"),
-                is_remote=cfg.get("is_remote", True),
-                hours_old=cfg.get("hours_old", 72),
-                country_indeed=cfg.get("country_indeed", "Brazil"),
-                results_wanted=cfg.get("results_wanted", 30),
-                verbose=0,
-            )
-            if site == "google":
-                kwargs["google_search_term"] = cfg["google_template"].format(termo=termo)
-            try:
-                df = scrape_jobs(**kwargs)
-            except Exception as e:  # um site com erro não derruba a execução
+            try:  # um site com erro não derruba a execução
+                if site == "gupy":
+                    df = coletar_gupy(termo, cfg)
+                else:
+                    df = coletar_jobspy(site, termo, cfg)
+            except Exception as e:
                 log.error("[%s] '%s' falhou: %s", site, termo, e)
                 continue
-            erros = (df.attrs or {}).get("errors") or {}
-            for s, err in erros.items():
-                log.error("[%s] '%s' falhou: %s", s, termo, err)
             log.info("[%s] '%s': %d vagas", site, termo, len(df))
             if not df.empty:
                 frames.append(df)
@@ -128,7 +190,7 @@ def prefiltrar(df: pd.DataFrame, cfg: dict) -> pd.DataFrame:
         return df
     n0 = len(df)
     termos = [re.escape(normalizar(t)) for t in cfg["titulos_excluidos"]]
-    padrao = re.compile(r"\b(" + "|".join(termos) + r")\b")
+    padrao = re.compile(r"\b(?:" + "|".join(termos) + r")\b")
     titulos = df["titulo"].map(normalizar)
     df = df[~titulos.str.contains(padrao)]
 
