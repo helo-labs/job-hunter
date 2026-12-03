@@ -87,6 +87,8 @@ def coletar_gupy(termo: str, cfg: dict) -> pd.DataFrame:
             if pd.isna(pub) or pub < limite:
                 continue
             local = ", ".join(x for x in (j.get("city"), j.get("state")) if x) or "Brasil"
+            if j.get("workplaceType") == "remote":
+                local = f"Remoto ({local})" if local != "Brasil" else "Remoto, Brasil"
             linhas.append({
                 "site": "gupy",
                 "title": j.get("name"),
@@ -115,6 +117,9 @@ def coletar_jobspy(site: str, termo: str, cfg: dict) -> pd.DataFrame:
         results_wanted=cfg.get("results_wanted", 30),
         verbose=0,
     )
+    if site == "linkedin" and cfg.get("linkedin_fetch_description", True):
+        # equivale ao linkedin_fetch_description=True (nome antigo, depreciado no jobspy 1.5)
+        kwargs["fetch_description"] = True
     if site == "google":
         kwargs["google_search_term"] = cfg["google_template"].format(termo=termo)
     tentativas = cfg.get("retry_429_tentativas", 2)
@@ -185,14 +190,34 @@ def chave(df: pd.DataFrame) -> pd.Series:
     return df["empresa"].map(normalizar) + "|" + df["titulo"].map(normalizar)
 
 
+def padrao_palavras(lista) -> re.Pattern:
+    """Regex que casa qualquer termo da lista como palavra/frase inteira (sem acento)."""
+    termos = [re.escape(normalizar(t)) for t in lista if normalizar(t)]
+    return re.compile(r"\b(?:" + "|".join(termos) + r")\b") if termos else re.compile(r"(?!)")
+
+
 def prefiltrar(df: pd.DataFrame, cfg: dict) -> pd.DataFrame:
     if df.empty:
         return df
     n0 = len(df)
-    termos = [re.escape(normalizar(t)) for t in cfg["titulos_excluidos"]]
-    padrao = re.compile(r"\b(?:" + "|".join(termos) + r")\b")
     titulos = df["titulo"].map(normalizar)
-    df = df[~titulos.str.contains(padrao)]
+    df = df[~titulos.str.contains(padrao_palavras(cfg["titulos_excluidos"]))]
+
+    # só tech: precisa ter algum termo tech e nenhum termo de área não-tech
+    titulos = df["titulo"].map(normalizar)
+    eh_tech = titulos.str.contains(padrao_palavras(cfg.get("termos_tech", [])))
+    nao_tech = titulos.str.contains(padrao_palavras(cfg.get("termos_nao_tech", [])))
+    n1 = len(df)
+    df = df[eh_tech & ~nao_tech]
+    log.info("Filtro tech: %d -> %d vagas", n1, len(df))
+
+    # remoto: o local diz remoto, ou o título diz remoto
+    remoto = padrao_palavras(cfg.get("termos_remoto", []))
+    local_remoto = df["local"].map(normalizar).str.contains(remoto)
+    titulo_remoto = df["titulo"].map(normalizar).str.contains(remoto)
+    n1 = len(df)
+    df = df[local_remoto | titulo_remoto]
+    log.info("Filtro remoto: %d -> %d vagas", n1, len(df))
 
     empresas = df["empresa"].map(normalizar)
     for emp in cfg.get("empresas_excluidas", []):

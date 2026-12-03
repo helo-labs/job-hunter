@@ -6,7 +6,8 @@ Scraper diário de vagas remotas no Brasil (IA, LLM, automação, Node.js/Python
 - Google Jobs está desativado no `config.yaml`: o Google passou a exigir JavaScript e o jobspy não recebe vagas.
 - Glassdoor costuma ser bloqueado (403) nos servidores do GitHub Actions; rodando local funciona.
 - Só vagas remotas publicadas nas últimas 72h.
-- Pré-filtro: descarta títulos sênior/lead/gerente etc., descarta a Zenvia e remove duplicadas.
+- Pré-filtro: descarta títulos sênior/lead/gerente etc., títulos que não são de tech, vagas cujo local e título não dizem remoto, a Zenvia e duplicadas (listas de termos no `config.yaml`).
+- LinkedIn com descrição completa (`linkedin_fetch_description` no `config.yaml`).
 - `data/historico.csv`: todas as vagas já vistas (`primeira_vez` = dia em que apareceu pela primeira vez).
 - `data/ultima_execucao.csv`: só o resultado da última execução.
 

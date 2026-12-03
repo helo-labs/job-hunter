@@ -16,6 +16,9 @@ results_wanted: 30
 # Pausa (segundos) entre um termo de busca e outro
 pausa_entre_termos: 5
 
+# Busca a descrição completa das vagas do LinkedIn (mais lento, 1 requisição por vaga)
+linkedin_fetch_description: true
+
 # Se o LinkedIn responder 429 (muitas requisições), espera e tenta de novo
 retry_429_espera: 30
 retry_429_tentativas: 2
@@ -50,3 +53,96 @@ titulos_excluidos:
 
 empresas_excluidas:
   - zenvia
+
+# Só tech: o título precisa ter pelo menos um destes termos (palavra inteira, sem diferenciar acento)...
+termos_tech:
+  - ia
+  - ai
+  - llm
+  - llms
+  - genai
+  - gpt
+  - nlp
+  - inteligência artificial
+  - artificial intelligence
+  - machine learning
+  - ml
+  - mlops
+  - deep learning
+  - agentes
+  - agents
+  - chatbot
+  - chatbots
+  - automação
+  - automation
+  - rpa
+  - dados
+  - data
+  - python
+  - node
+  - nodejs
+  - node.js
+  - javascript
+  - typescript
+  - java
+  - react
+  - fullstack
+  - full stack
+  - full-stack
+  - backend
+  - back end
+  - back-end
+  - frontend
+  - front end
+  - front-end
+  - software
+  - desenvolvedor
+  - desenvolvedora
+  - desenvolvimento
+  - developer
+  - dev
+  - devops
+  - programador
+  - programadora
+  - engineer
+  - engenheiro de software
+  - engenheira de software
+  - qa
+  - tecnologia
+  - ti
+  - sistemas
+  - cloud
+  - api
+  - integração
+  - aprendizado de máquina
+  - ciência da computação
+  - computação
+  - devsecops
+  - appsec
+  - cyber
+  - cibersegurança
+  - cybersecurity
+  - segurança da informação
+  - analytics
+  - engineering
+
+# ...e nenhum destes (áreas não-tech, mesmo que o título cite IA, dados etc.)
+termos_nao_tech:
+  - logística
+  - marketing
+  - contabilidade
+  - contábil
+  - comercial
+  - sdr
+  - recursos humanos
+  - rh
+  - jurídico
+
+# Remoto: a vaga fica se o local OU o título tiver um destes termos
+termos_remoto:
+  - remoto
+  - remota
+  - remote
+  - home office
+  - trabalho remoto
+  - 100% remoto
