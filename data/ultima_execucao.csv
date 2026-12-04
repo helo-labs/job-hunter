@@ -1,36 +1,13 @@
 data_coleta,primeira_vez,site,titulo,empresa,local,remoto,nivel_detectado,salario_min,salario_max,moeda,intervalo_salario,data_publicacao,link,descricao_curta
-2026-12-02,2026-12-02,linkedin,Junior Forward Deployed AI Engineer - Business Consultant - Remote - Latin America,FullStack,"Salvador, Bahia, Brazil",True,júnior,,,,,2026-12-02,https://www.linkedin.com/jobs/view/4497857550,
-2026-12-02,2026-12-02,linkedin,Cientista de Dados Júnior | Data & AI,Avex AI,"Goiânia, Goiás, Brazil",False,júnior,,,,,2026-12-02,https://www.linkedin.com/jobs/view/4495195463,
-2026-12-02,2026-12-02,linkedin,Fullstack Software Engineer (Remote),Joblet-AI,Brazil,True,não informado,,,,,2026-12-02,https://www.linkedin.com/jobs/view/4496904661,
-2026-12-02,2026-12-02,linkedin,🚀 Banco de Talentos: Data Engineer,DOJO - Smart Ways,"São Paulo, São Paulo, Brazil",False,não informado,,,,,2026-12-02,https://www.linkedin.com/jobs/view/4495421121,
-2026-12-02,2026-12-02,linkedin,Engenheiro de Dados Júnior,Mult-e Engenharia Digital,"São José dos Campos, São Paulo, Brazil",False,júnior,,,,,2026-12-02,https://www.linkedin.com/jobs/view/4495433051,
-2026-12-02,2026-12-02,linkedin,Pessoa Desenvolvedora RPA (Trainee/Júnior),Kogui Tecnologia,"Santo André, São Paulo, Brazil",False,estágio,,,,,2026-12-02,https://www.linkedin.com/jobs/view/4495114447,
-2026-12-02,2026-12-02,linkedin,2027 University Graduate - Research Scientist/Engineer,Adobe,"California, Pará, Brazil",False,não informado,,,,,2026-12-02,https://www.linkedin.com/jobs/view/4496984524,
-2026-12-02,2026-12-02,linkedin,Analista de Dados Júnior,Instituto Ponte,"Vitória, Espírito Santo, Brazil",False,júnior,,,,,2026-12-02,https://www.linkedin.com/jobs/view/4495425478,
-2026-12-02,2026-12-02,linkedin,Software Engineer II: AI Agents Hardware Verification,Cadence,"Belo Horizonte, Minas Gerais, Brazil",False,não informado,,,,,2026-12-02,https://www.linkedin.com/jobs/view/4471914907,
-2026-12-02,2026-12-02,linkedin,Full Stack AI Engineer - Remote Work,BairesDev,"Minas Gerais, Brazil",True,não informado,,,,,2026-12-02,https://www.linkedin.com/jobs/view/4496906642,
-2026-12-02,2026-12-02,linkedin,Join our Talent Community,Shopfully,Greater São Paulo Area,False,não informado,,,,,2026-12-02,https://www.linkedin.com/jobs/view/4473019980,
-2026-12-02,2026-12-02,linkedin,Mid Level Software Engineer (AI Engineer),CESAR,"Recife, Pernambuco, Brazil",False,pleno,,,,,2026-12-02,https://www.linkedin.com/jobs/view/4497851764,
-2026-12-02,2026-12-02,linkedin,AI Automation Specialist – Green Tech,Virtustant,Brazil,False,não informado,,,,,2026-12-02,https://www.linkedin.com/jobs/view/4495408545,
-2026-12-02,2026-12-02,linkedin,Analista de IA,Polimold,"São Bernardo do Campo, São Paulo, Brazil",False,não informado,,,,,2026-12-02,https://www.linkedin.com/jobs/view/4495157575,
-2026-12-02,2026-12-02,linkedin,Desenvolvedor(a) Júnior de Inteligência Artificial,Ecossistema 300 Franchising,"Joinville, Santa Catarina, Brazil",False,júnior,,,,,2026-12-01,https://www.linkedin.com/jobs/view/4494887193,
-2026-12-02,2026-12-02,linkedin,Programa Trainee Qaracter Academy - Engenheiros de IA,Qaracter Brasil,"São Paulo, Brazil",False,estágio,,,,,2026-12-01,https://www.linkedin.com/jobs/view/4495102262,
-2026-12-02,2026-12-02,linkedin,2027 University Graduate - Machine Learning Engineer,Adobe,"California, Pará, Brazil",False,não informado,,,,,2026-12-01,https://www.linkedin.com/jobs/view/4487692665,
-2026-12-02,2026-12-02,linkedin,ANALISTA P&D JUNIOR,MV,"Fortaleza, Ceará, Brazil",False,júnior,,,,,2026-12-01,https://www.linkedin.com/jobs/view/4496544965,
-2026-12-02,2026-12-02,linkedin,Junior Data Scientist - QuantumBlack Studio,"QuantumBlack, AI by McKinsey","São Paulo, São Paulo, Brazil",False,júnior,,,,,2026-12-01,https://www.linkedin.com/jobs/view/4497031567,
-2026-12-02,2026-12-02,linkedin,Junior Data Engineer - QuantumBlack Studio,"QuantumBlack, AI by McKinsey","São Paulo, São Paulo, Brazil",False,júnior,,,,,2026-12-01,https://www.linkedin.com/jobs/view/4497044049,
-2026-12-02,2026-12-02,linkedin,Engenharia Dados JR,Nestlé,"Araras, São Paulo, Brazil",False,júnior,,,,,2026-12-01,https://www.linkedin.com/jobs/view/4496543903,
-2026-12-02,2026-12-02,linkedin,Desenvolvedor de IA e Chatbots (Java/Python),DXC Technology,"São Bernardo do Campo, São Paulo, Brazil",False,não informado,,,,,2026-12-01,https://www.linkedin.com/jobs/view/4473084058,
-2026-12-02,2026-12-02,linkedin,Estágio em Aprendizado de Máquina,Samsung Brasil,Greater Campinas,False,estágio,,,,,2026-12-01,https://www.linkedin.com/jobs/view/4497034708,
-2026-12-02,2026-12-02,linkedin,Software Engineer,Google,"Belo Horizonte, Minas Gerais, Brazil",False,não informado,,,,,2026-12-01,https://www.linkedin.com/jobs/view/4487446885,
-2026-12-02,2026-12-02,linkedin,Perception Data Engineer,Set2Recruit,"São Paulo, São Paulo, Brazil",False,não informado,,,,,2026-12-01,https://www.linkedin.com/jobs/view/4496741264,
-2026-12-02,2026-12-02,linkedin,"Analistas e Consultores: AI, Data Engineering & Media Growth",Accenture Brasil,"São Paulo, São Paulo, Brazil",False,não informado,,,,,2026-11-30,https://www.linkedin.com/jobs/view/4427220741,
-2026-12-02,2026-12-02,indeed,Engenheiro(a) Fullstack Java & Angular Júnior,Experian,"São Paulo, SP, Brazil",True,júnior,,,,,2026-12-02,https://br.indeed.com/viewjob?jk=c187882b1facf673,"**Company Description**
+2026-12-04,2026-12-02,linkedin,Junior Forward Deployed AI Engineer - Business Consultant - Remote - Latin America,FullStack,"Recife, Pernambuco, Brazil",True,júnior,,,,,2026-12-03,https://www.linkedin.com/jobs/view/4497864262,
+2026-12-04,2026-12-04,indeed,Analista de Processos e Automação Jr.,QUERO PASSAGEM,"Remoto, Brazil",True,júnior,,,,,2026-12-03,https://br.indeed.com/viewjob?jk=2bf20c7a975a8529,"### **Sobre a Quero Passagem**
 
-A Experian é uma empresa global de dados e tecnologia que impulsiona oportunidades para pessoas e empresas ao redor do mundo. Atuamos em diversos mercados, como serviços financeiros, saúde, automotivo, agronegócio, seguros, entre outros. A Experian investe em pessoas e em novas tecnologias avançadas para liberar o poder dos dados. Contamos com uma equipe incrível de 25.200 colaboradores em 32 países.
+Somos um marketplace digital de passagens e viagens com a missão de conectar pessoas a destinos de forma prática, segura e ágil em todo o Brasil. Inovamos constantemente para oferecer a melhor experiência aos nossos clientes, estimulando a criatividade como motor de transformação no setor de turismo.
 
-Nossa singularidade é valorizar a sua. A cultura da Experian, centrada"
-2026-12-02,2026-12-02,indeed,Engenheiro(a) de Software Júnior (Python/Node.js/IA/automação),Carreiras SoftExpert,"Remoto, Brazil",True,júnior,,,,,2026-12-01,https://br.indeed.com/viewjob?jk=e43fe70006b57a9a,"A **SoftExpert** é a empresa líder de mercado em soluções de software para a gestão integrada da conformidade, inovação e transformação digital de processos. E uma grande empresa possui grandes números: são mais de 900 colaboradores, mais de 3 mil clientes e 3 milhões de usuários, em mais de 50 países ao redor do mundo!
+### **A Oportunidade**
+
+Estamos em busca de um viajante curioso e organizado para embarcar com o nosso time de Processos e Qualidade! Você vai trabalhar apoiando des"
+2026-12-04,2026-12-02,indeed,Engenheiro(a) de Software Júnior (Python/Node.js/IA/automação),Carreiras SoftExpert,"Remoto, Brazil",True,júnior,,,,,2026-12-01,https://br.indeed.com/viewjob?jk=e43fe70006b57a9a,"A **SoftExpert** é a empresa líder de mercado em soluções de software para a gestão integrada da conformidade, inovação e transformação digital de processos. E uma grande empresa possui grandes números: são mais de 900 colaboradores, mais de 3 mil clientes e 3 milhões de usuários, em mais de 50 países ao redor do mundo!
 
 Completamos 30 anos e nosso sonho é atingir todos os países do globo com nossas soluções.
 
@@ -41,152 +18,41 @@ Por isso o nosso lema é **#WeAreExpertsAndGlobal**
 **A Oportunidade**
 
 Estamos em"
-2026-12-02,2026-12-02,indeed,Analista de Logística JR. - Jundiaí/SP,MadeiraMadeira,"Jundiaí, SP, Brazil",True,júnior,,,,,2026-12-01,https://br.indeed.com/viewjob?jk=df3432ece2e3f0f7,"Sobre a vaga::
+2026-12-04,2026-12-04,linkedin,Software Engineer - Laravel & Agentic AI - Remote - Latin America,FullStack,"Recife, Pernambuco, Brazil",True,associate,,,,,2026-12-03,https://www.linkedin.com/jobs/view/4489980538,"**About FullStack**
+FullStack is your AI-native engineering partner, built to turn AI capability into certainty. Most companies can demo AI; few can get it to production and prove what it produced. We close that gap with three capabilities, AI built into your products from the start, elite vetted talent who apply it, and transparent execution that shows value every step of the way. With now over 600 customers in North America, FullStack is one integrated partner for all your AI engineering needs"
+2026-12-04,2026-12-02,linkedin,AI Engineer - Remote Work,INDI Staffing Services,"Duque de Caxias, Rio de Janeiro, Brazil",True,não informado,,,,,2026-12-02,https://www.linkedin.com/jobs/view/4497661279,
+2026-12-04,2026-12-04,linkedin,Agentic AI Engineer - Remote Work | REF#306426,BairesDev,Brazil,True,não informado,,,,,2026-12-01,https://www.linkedin.com/jobs/view/4497019315,
+2026-12-04,2026-12-04,indeed,22768-Cientista de Dados,HITSS,"Remoto, Brazil",True,não informado,,,,,2026-12-04,https://br.indeed.com/viewjob?jk=483886e2a9ae4a5c,"Na Hitss, a inovação é o nosso combustível, a curiosidade é o nosso motor e o respeito pelo cliente é o nosso guia. Se você é movido pela paixão em criar soluções tecnológicas disruptivas, se busca constantemente desafios que ampliem os limites do possível e se acredita que colocar o cliente em primeiro lugar é a chave para o sucesso, então você está no lugar certo.
 
-**VEM PRA MADEIRA!!!**
+Queremos pessoas que se destaquem, que pensem fora da caixa e estejam dispostas a desbravar novos horizontes. Aqui, cada ideia é v"
+2026-12-04,2026-12-04,indeed,Tecnologia - Analista de Qualidade - QA,finx,"Remoto, Brazil",True,não informado,,,,,2026-12-04,https://br.indeed.com/viewjob?jk=6e0f3c27ce8be7ce,"Você vai ser a referência de qualidade do app PixBack, um app fintech feito em Flutter (iOS e Android). Não estamos procurando alguém para ""testar no final da sprint"". Queremos uma pessoa que desenhe a estratégia de qualidade do app e da API, automatize o que for possível e ajude o time a entregar rápido sem quebrar nada, num produto que mexe com dinheiro.
 
-Na MadeiraMadeira, acreditamos no poder de reinventar: reinventar casas, histórias e, principalmente, pessoas.
-
-Aqui, crescer é parte da jornada. Se você quer ser protagonista, aprender na prática, colaborar ao lado pessoas incríveis e construir projetos que deixem um legado significativo na nossa história: seu lugar é aqui com a gente.
-
-**Sobre a vaga**
-
-Na Bulkylog, nossa operação logística é mais do que transporte — é parte essencial da experiência que "
-2026-12-02,2026-12-02,indeed,Analista de qualidade | Júnior,VHSYS,"Remoto, Brazil",True,júnior,,,,,2026-11-30,https://br.indeed.com/viewjob?jk=e9cfbe5996557e82,"Buscamos um(a) Analista de Qualidade Júnior com olhar analítico e mentalidade focada no cliente para se juntar ao nosso time de Tecnologia. Sua missão será garantir a excelência das nossas aplicações, atuando desde a criação de planos de testes e automação até a validação da experiência do usuário (UI/UX). Esta posição é ideal para quem tem visão de produto, gosta de colaborar ativamente com o time, questionar critérios e propor melhorias contínuas para entregar um software cada vez mais confiáv"
-2026-12-02,2026-12-02,indeed,Security Operations Jr - DevSecOps,Frete,"Remoto, Brazil",True,júnior,,,,,2026-11-30,https://br.indeed.com/viewjob?jk=a4891c5eae6fbe96,"**VemSerFrete.com**
-===================
-
-  
-
-Mova o futuro da logística com a gente
-
-  
-
-Estamos construindo a plataforma digital que potencializa o transporte na América Latina. Na Frete, seu trabalho tem um impacto real e diário na vida de milhões de pessoas.
-
-A Frete.com é a maior plataforma de fretes da América Latina e conta com as marcas Fretebras, Cargo X e Intersite.
-
-  
-
-Vem ser Frete.com e conhecer mais sobre o desafio no time de CyberSecurity
-
-  
-
-**Responsabilidades e Atribuições**
-
-"
-2026-12-02,2026-12-02,linkedin,Estagiário em Engenharia de Inteligência Artificial,Hubble inc,"Belo Horizonte, Minas Gerais, Brazil",False,estágio,,,,,2026-12-02,https://www.linkedin.com/jobs/view/4495199304,
-2026-12-02,2026-12-02,linkedin,Estágio em Desenvolvimento de Software,Samsung Brasil,Greater Campinas,False,estágio,,,,,2026-12-02,https://www.linkedin.com/jobs/view/4490546410,
-2026-12-02,2026-12-02,linkedin,Estagiário de pesquisa,VLI Logística,"Belo Horizonte, Minas Gerais, Brazil",False,estágio,,,,,2026-12-02,https://www.linkedin.com/jobs/view/4497804170,
-2026-12-02,2026-12-02,linkedin,Intern - Requirements Engineer,Swiss Re,Greater São Paulo Area,False,estágio,,,,,2026-12-02,https://www.linkedin.com/jobs/view/4489007953,
-2026-12-02,2026-12-02,linkedin,Estágio Engenharia de Processos e Inteligência de Dados | Catalão/GO,HPE Automotores do Brasil Ltda.,"Catalão, Goiás, Brazil",False,estágio,,,,,2026-12-02,https://www.linkedin.com/jobs/view/4495439451,
-2026-12-02,2026-12-02,linkedin,Operations Intern,Brex,"São Paulo, São Paulo, Brazil",False,estágio,,,,,2026-12-02,https://www.linkedin.com/jobs/view/4489665295,
-2026-12-02,2026-12-02,linkedin,Estagiário(a) Tecnologia,Oliveira Trust,"Rio de Janeiro, Rio de Janeiro, Brazil",False,estágio,,,,,2026-12-02,https://www.linkedin.com/jobs/view/4495445231,
-2026-12-02,2026-12-02,linkedin,Estagiário(a) de Inteligência Artificial / Vibe Coding,MJV Technology & Innovation,"São Paulo, São Paulo, Brazil",False,estágio,,,,,2026-12-01,https://www.linkedin.com/jobs/view/4496638952,
-2026-12-02,2026-12-02,linkedin,2027 Intern - Machine Learning Engineer,Adobe,"California, Pará, Brazil",False,estágio,,,,,2026-12-01,https://www.linkedin.com/jobs/view/4487695621,
-2026-12-02,2026-12-02,linkedin,2027 Intern - Applied and Research Scientist/Engineer,Adobe,"California, Pará, Brazil",False,estágio,,,,,2026-12-01,https://www.linkedin.com/jobs/view/4487901360,
-2026-12-02,2026-12-02,linkedin,Bolsista - (Inteligência Artificial) - RP 20754,Sistema Fiep,"Londrina, Paraná, Brazil",False,não informado,,,,,2026-12-01,https://www.linkedin.com/jobs/view/4487932786,
-2026-12-02,2026-12-02,linkedin,Estagiário(a) de Performance e Eficiência Operacional,Philips,"Barueri, São Paulo, Brazil",False,estágio,,,,,2026-12-01,https://www.linkedin.com/jobs/view/4487927995,
-2026-12-02,2026-12-02,linkedin,Bolsista - (Inteligência Artificial) - RP 20752,Sistema Fiep,"Londrina, Paraná, Brazil",False,não informado,,,,,2026-12-01,https://www.linkedin.com/jobs/view/4487946476,
-2026-12-02,2026-12-02,linkedin,Fraud Operations Intern (Estágio em Prevenção a Fraudes),Sezzle,"São Paulo, São Paulo, Brazil",False,estágio,,,,,2026-12-01,https://www.linkedin.com/jobs/view/4487948659,
-2026-12-02,2026-12-02,linkedin,Pessoa Estagiária de Indicadores (Inteligência de Dados e Operações),ALLOS,Greater São Paulo Area,False,estágio,,,,,2026-12-01,https://www.linkedin.com/jobs/view/4494865515,
-2026-12-02,2026-12-02,linkedin,Estagiário de Engenharia de Dados,DHL Supply Chain,"Campinas, São Paulo, Brazil",False,estágio,,,,,2026-12-01,https://www.linkedin.com/jobs/view/4497060429,
-2026-12-02,2026-12-02,linkedin,Faculty Fellowship – Data Science – Brazil – March 2027,Faculty,"São Paulo, São Paulo, Brazil",False,não informado,,,,,2026-12-01,https://www.linkedin.com/jobs/view/4494890181,
-2026-12-02,2026-12-02,linkedin,Estagiário,Algar,"Uberlândia, Minas Gerais, Brazil",False,estágio,,,,,2026-12-01,https://www.linkedin.com/jobs/view/4496671774,
-2026-12-02,2026-12-02,linkedin,Programa de Estágio ABGi - Banco de Currículos 2027,ABGi Brasil,"Belo Horizonte, Minas Gerais, Brazil",False,estágio,,,,,2026-12-01,https://www.linkedin.com/jobs/view/4496654465,
-2026-12-02,2026-12-02,linkedin,Estagiário na área de Ciência da Computação,Jobbol,"Brasília, Federal District, Brazil",False,estágio,,,,,2026-12-01,https://www.linkedin.com/jobs/view/4496543334,
-2026-12-02,2026-12-02,linkedin,Bolsista Doutor (Ciência de Dados e Otimização de Pricing com IA) | Inova Talentos,Cielo,Brazil,False,não informado,,,,,2026-11-30,https://www.linkedin.com/jobs/view/4494553560,
-2026-12-02,2026-12-02,linkedin,Estagiário (a) de Dados - Central de Vendas,Ibeu - Inglês Global,"Rio de Janeiro, Rio de Janeiro, Brazil",False,estágio,,,,,2026-11-30,https://www.linkedin.com/jobs/view/4494553699,
-2026-12-02,2026-12-02,linkedin,Estágio em Dados,Bemobi,Greater Rio de Janeiro,False,estágio,,,,,2026-11-30,https://www.linkedin.com/jobs/view/4493648571,
-2026-12-02,2026-12-02,linkedin,Estágio em Inteligência e Governança de Dados (Atuária e Resseguro),Porto,"São Paulo, São Paulo, Brazil",False,estágio,,,,,2026-11-30,https://www.linkedin.com/jobs/view/4496008056,
-2026-12-02,2026-12-02,indeed,Programa de Estágio - Marketing,SolvePlan,"Remoto, Brazil",True,estágio,,,,,2026-12-02,https://br.indeed.com/viewjob?jk=08ef1456cbe91267,"A **SolvePlan é a principal consultoria SAP da América Latina especializada em Planejamento Orçamentário, Consolidação Societária e Analytics**, com foco nas soluções SAP Analytics Cloud, SAP Business Data Cloud e Group Reporting.  
-Somos reconhecidos pelos clientes como uma **consultoria de nicho altamente especializada**, que entrega valor estratégico por meio de tecnologia, conhecimento de negócio e soluções SAP.
-
- **Responsabilidades e atribuições**
-
-Durante o estágio, você poderá apoiar o t"
-2026-12-02,2026-12-02,indeed,Analista de Customer Success Operations/ Customer Success Operations Analyst,Systemic Bilingual,"Remoto, Brazil",True,não informado,,,,,2026-12-01,https://br.indeed.com/viewjob?jk=0ba01598a87c57d9,"Nossas fundadoras, Vanessa e Fátima Tenório, começaram na sala de aula, ensinando inglês, aos 14 anos. Não satisfeitas com métodos tradicionais do ensino do inglês, tiveram como propósito inovar o que é feito em sala de aula. Muito mais do que ensinar o inglês, elas colocaram como objetivo criar uma metodologia que possibilitasse educar em inglês. Foi assim que, em 2002, nasceu o Systemic, o primeiro programa bilíngue do Brasil.
-
-Aqui, acreditamos no trabalho colaborativo. Nós somos o Systeam, o"
-2026-12-02,2026-12-02,linkedin,AI Engineer | DC - AMP,Alvarez & Marsal,"Recife, Pernambuco, Brazil",False,não informado,,,,,2026-12-03,https://www.linkedin.com/jobs/view/4497872271,
-2026-12-02,2026-12-02,linkedin,AI Engineer,Kobre & Kim,"São Paulo, São Paulo, Brazil",False,não informado,,,,,2026-12-02,https://www.linkedin.com/jobs/view/4496931506,
-2026-12-02,2026-12-02,linkedin,Artificial Intelligence Engineer,Delly's,"São Paulo, Brazil",False,não informado,,,,,2026-12-02,https://www.linkedin.com/jobs/view/4497817288,
-2026-12-02,2026-12-02,linkedin,AI Engineer - Remote Work,INDI Staffing Services,"Duque de Caxias, Rio de Janeiro, Brazil",True,não informado,,,,,2026-12-02,https://www.linkedin.com/jobs/view/4497661279,
-2026-12-02,2026-12-02,linkedin,Analista de Modern Work,L3,"São Paulo, São Paulo, Brazil",False,não informado,,,,,2026-12-02,https://www.linkedin.com/jobs/view/4495188606,
-2026-12-02,2026-12-02,linkedin,"Data Scientist, Analytics & AI",Mercado Livre Brasil,"São Paulo, São Paulo, Brazil",False,não informado,,,,,2026-12-01,https://www.linkedin.com/jobs/view/4494868336,
-2026-12-02,2026-12-02,linkedin,AI Engineer (Agents) - Remote Work,BairesDev,"Salvador, Bahia, Brazil",True,não informado,,,,,2026-11-30,https://www.linkedin.com/jobs/view/4495980550,
-2026-12-02,2026-12-02,linkedin,Agentforce Sales Specialist - CBU Brazil,Salesforce,"São Paulo, São Paulo, Brazil",False,não informado,,,,,2026-11-30,https://www.linkedin.com/jobs/view/4493911908,
-2026-12-02,2026-12-02,linkedin,Forward Deployed Engineer,Salesforce,"São Paulo, São Paulo, Brazil",False,não informado,,,,,2026-11-30,https://www.linkedin.com/jobs/view/4429743495,
-2026-12-02,2026-12-02,linkedin,Engenheiro(a) de IA Generativa,Accenture Brasil,"São Paulo, São Paulo, Brazil",False,não informado,,,,,2026-11-30,https://www.linkedin.com/jobs/view/4409763108,
-2026-12-02,2026-12-02,linkedin,Desenvolvedor de IA Pleno,CostaFoods Brasil,"Divinópolis, Minas Gerais, Brazil",False,pleno,,,,,2026-11-30,https://www.linkedin.com/jobs/view/4494582554,
-2026-12-02,2026-12-02,indeed,Desenvolvedor Back-end,DALTEZ COMERCIO E LOGISTICA DE ALIMENTOS LTDA.,"Valinhos, SP, Brazil",True,não informado,4000.0,4000.0,BRL,monthly,2026-12-02,https://br.indeed.com/viewjob?jk=f4891fc341915859,"Desenvolvedor Back-end
-
-**Conecte seu talento ao futuro da tecnologia!**
-
-A Daltez busca profissionais apaixonados por desenvolvimento, Inteligência Artificial e inovação, que desejam construir soluções inteligentes e transformar desafios em oportunidades.
-
-**Principais atividades**
-
-* Desenvolvimento de aplicações em PHP e Laravel;
-
-* Desenvolvimento de agentes de Inteligência Artificial;
-
-* Arquitetura de soluções e integrações de sistemas;
-
-* Criação de APIs e automações inteligentes;
-
-* Dese"
-2026-12-02,2026-12-02,indeed,"[Job - 32794] Software Architect, Brazil",Ci&T,"Remoto, Brazil",True,não informado,,,,,2026-12-02,https://br.indeed.com/viewjob?jk=508976041ceec8eb,"At CI&T, we help large enterprises transform the potential of AI into real business impact with AI Deployment, AI-native execution, and tech-integrated business solutions.
+Nosso time trabalha AI-first: o repositório do app já tem agentes de IA que revisam código, aplicam quality gates e automatizam jornadas de "
+2026-12-04,2026-12-02,indeed,"[Job - 32794] Software Architect, Brazil",Ci&T,"Remoto, Brazil",True,não informado,,,,,2026-12-02,https://br.indeed.com/viewjob?jk=508976041ceec8eb,"At CI&T, we help large enterprises transform the potential of AI into real business impact with AI Deployment, AI-native execution, and tech-integrated business solutions.
 
 With 30 years of experience in technological transformation, we accelerate innovation with expertise in Agentic SDLC, Application modernization, Data & AI, Martech and Business strategy.
 
 We are 8,000 CI&Ters across more than 25 countries, collaborating to build solutions with real impact. AI is already part of how we work, e"
-2026-12-02,2026-12-02,indeed,"AI Automation Developer (Python, Paid Media APIs)",Threshold Agency,"Remoto, Brazil",True,não informado,8600.0,9900.0,BRL,monthly,2026-12-01,https://br.indeed.com/viewjob?jk=89eae020e4ae9776,"Threshold Agency is seeking an experienced **AI Automation Developer (Python, Paid Media APIs)** to design, develop, and maintain traditional and AI-powered automation solutions that improve the efficiency, scalability, and performance of our paid digital advertising operations.
+2026-12-04,2026-12-02,indeed,"AI Automation Developer (Python, Paid Media APIs)",Threshold Agency,"Remoto, Brazil",True,não informado,8600.0,9900.0,BRL,monthly,2026-12-01,https://br.indeed.com/viewjob?jk=89eae020e4ae9776,"Threshold Agency is seeking an experienced **AI Automation Developer (Python, Paid Media APIs)** to design, develop, and maintain traditional and AI-powered automation solutions that improve the efficiency, scalability, and performance of our paid digital advertising operations.
 
 This role combines software development, paid media expertise, and automation technologies to streamline campaign launches, automate repetitive tasks, optimize advertising workflows, and improve campaign performance acr"
-2026-12-02,2026-12-02,indeed,Fullstack Engineer - UI,pasito,"Rio de Janeiro, RJ, Brazil",True,não informado,,,,,2026-12-01,https://br.indeed.com/viewjob?jk=2e19ea9aed641977,"**About Pasito**
-----------------
+2026-12-04,2026-12-02,linkedin,Forward Deployed Business Consultant - AI Implementation & Workflow Optimization - Remote - Latin America,FullStack,"Manaus, Amazonas, Brazil",True,não informado,,,,,2026-12-02,https://www.linkedin.com/jobs/view/4497858594,
+2026-12-04,2026-12-04,indeed,"[Job-32924] AI Orchestrator , Brazil",Ci&T,"Remoto, Brazil",True,não informado,,,,,2026-12-04,https://br.indeed.com/viewjob?jk=ab8d67e6b02b4933,"Na CI&T , ajudamos grandes empresas a transformar o potencial da AI em impacto real nos negócios com AI Deployment, execução AI-native e tech-integrated business solutions.
 
-Pasito is the AI workspace for employee benefits.
+Com 30 anos de experiência em transformação tecnológica, aceleramos inovação com expertise em agentic SDLC, application modernization, Data & AI, martech e business strategy.
 
-We’re rethinking how group insurance and benefits are underwritten, delivered, used and measured - by the people who design them and the people who depend on them. Instead of static PDFs, disconnected systems, and manual workflows, Pasito brings plan design, payroll and benefits data, claims, and financial context into a single, AI‑native workspace that helps benefits actually work for the 178 million Americans"
-2026-12-02,2026-12-02,indeed,Full stack engineer,pasito,"Rio de Janeiro, RJ, Brazil",True,não informado,,,,,2026-12-01,https://br.indeed.com/viewjob?jk=553d5b5a7618f1d2,"**About Pasito**
-----------------
+Somos 8.000 CI&Ters em mais de 25 países, colaborando para construir soluções com impacto real. AI já faz parte da forma como trabalhamos, evoluímos e"
+2026-12-04,2026-12-04,indeed,Pessoa Fullstack Developer PL,Zallpy Digital,"Remoto, Brazil",True,pleno,,,,,2026-12-03,https://br.indeed.com/viewjob?jk=1b00c9e1a1f4281f,"Aqui na Zallpy, tecnologia nasce de pessoas curiosas, colaborativas e com vontade de fazer bem feito. Se você gosta de ambientes onde existe espaço para perguntar, testar, aprender e evoluir junto, se liga nessa oportunidade!
 
-Pasito is the AI workspace for employee benefits.
-
-We're rethinking how group insurance and benefits are underwritten, delivered, used and measured - by the people who design them and the people who depend on them. Instead of static PDFs, disconnected systems, and manual workflows, Pasito brings plan design, payroll and benefits data, claims, and financial context into a single, AI‑native workspace that helps benefits actually work for the 178 million Americans"
-2026-12-02,2026-12-02,indeed,Arquiteto(a) de Software | AI-Native Engineering,Conta Azul,"Remoto, Brazil",True,não informado,,,,,2026-11-30,https://br.indeed.com/viewjob?jk=6fe4f38f3074e1f3,"Como **Arquiteto(a) de Software**, você terá o desafio de desenhar, evoluir e implementar as arquiteturas que sustentam a próxima geração da plataforma Conta Azul, contribuindo diretamente para nossa transformação tecnológica e para a adoção de um modelo de desenvolvimento de software AI-Native.
-
-Buscamos uma pessoa com sólida experiência em arquitetura de software, sistemas distribuídos e engenharia moderna, que combine profundidade técnica, visão sistêmica e capacidade prática de transformar d"
-2026-12-02,2026-12-02,linkedin,Forward Deployed Business Consultant - AI Implementation & Workflow Optimization - Remote - Latin America,FullStack,"Manaus, Amazonas, Brazil",True,não informado,,,,,2026-12-02,https://www.linkedin.com/jobs/view/4497858594,
-2026-12-02,2026-12-02,linkedin,"Desenvolvedor Python, Automação e Agentes de IA",FCamara,"Belo Horizonte, Minas Gerais, Brazil",False,não informado,,,,,2026-12-02,https://www.linkedin.com/jobs/view/4497275967,
-2026-12-02,2026-12-02,linkedin,Manager of Artificial Intelligence,Delly's,"São Paulo, Brazil",False,não informado,,,,,2026-12-02,https://www.linkedin.com/jobs/view/4497814247,
-2026-12-02,2026-12-02,linkedin,Software Developer – Solar Energy,Virtustant,Brazil,False,não informado,,,,,2026-12-02,https://www.linkedin.com/jobs/view/4495417170,
-2026-12-02,2026-12-02,linkedin,AI Engineer (Azure Logic Apps) - Remote Work | REF#311648,BairesDev,Brazil,True,não informado,,,,,2026-12-01,https://www.linkedin.com/jobs/view/4497038449,
-2026-12-02,2026-12-02,linkedin,Analista de TI - Inteligência Artificial | Presencial | Porto Alegre/RS,InterOp,Greater Porto Alegre,False,não informado,,,,,2026-12-01,https://www.linkedin.com/jobs/view/4496690608,
-2026-12-02,2026-12-02,linkedin,Intelligent Automation and Operational Effectiveness Manager,IQVIA,"São Paulo, São Paulo, Brazil",False,não informado,,,,,2026-11-30,https://www.linkedin.com/jobs/view/4496240367,
-2026-12-02,2026-12-02,linkedin,Analista de Transformação Agêntica | IA,VUNOX,"São José dos Campos, São Paulo, Brazil",False,não informado,,,,,2026-11-30,https://www.linkedin.com/jobs/view/4496340871,
-2026-12-02,2026-12-02,linkedin,"Consultor de IA, Automação e Transformação Digital",Vivo (Telefônica Brasil),"São Paulo, São Paulo, Brazil",False,não informado,,,,,2026-11-30,https://www.linkedin.com/jobs/view/4496539853,
-2026-12-02,2026-12-02,linkedin,Tech Manager | IA,Solfácil,"São Paulo, São Paulo, Brazil",False,não informado,,,,,2026-11-30,https://www.linkedin.com/jobs/view/4495992285,
-2026-12-02,2026-12-02,indeed,QA Automação Pleno - Segmento Financeiro,DB,"Remoto, Brazil",True,pleno,,,,,2026-12-03,https://br.indeed.com/viewjob?jk=de7f8fb2e5d30bc1,"**O que vamos construir juntos?**
+Valorizamos ambientes onde cada pessoa se sinta respeitada, ouvida e pertencente. Por isso, todas as nossas vagas são abertas e incentivam a candidatura de pessoas com deficiência, pessoas negras (pretas e pardas), mulheres, pessoas da comunidade LGBTQIA+ e pessoas de dife"
+2026-12-04,2026-12-02,indeed,QA Automação Pleno - Segmento Financeiro,DB,"Remoto, Brazil",True,pleno,,,,,2026-12-03,https://br.indeed.com/viewjob?jk=de7f8fb2e5d30bc1,"**O que vamos construir juntos?**
 
 Nesse projeto, trabalharemos juntos na transformação digital em um projeto financeiro focado em inovação. Nosso time é preocupado em propor as melhores soluções baseado em excelência técnica, pensando em alternativas que agreguem valor, com mindset ágil e cultura de colaboração. Nós respeitamos a diversidade e acreditamos que times diversos contribuem para construir ideias mais inovadoras.
 
  **Responsabilidades e atribuições**
 
 **Nos ajude a desenhar a solução!"
-2026-12-02,2026-12-02,indeed,ANALISTA DE CONTABILIDADE JR - CONTROLADORIA,Bernoulli Educação,"Belo Horizonte, MG, Brazil",True,júnior,,,,,2026-12-03,https://br.indeed.com/viewjob?jk=1b0fea0ae624e58a,"**Se o olho brilha, vem ser Bernoulli**
-
-  
-
-Somos feitos de pessoas que acreditam no poder transformador da educação. Gente criativa, determinada e que gosta de aprender. Profissionais que enxergam os desafios como oportunidades para inovar, gerar ideias, soluções e impulsionar o conhecimento.
-
-  
-  
-
-Tudo isso em um ambiente onde as diferenças se encontram, dialogam e trabalham em equipe. Um ambiente acolhedor, plural e dinâmico, onde as pessoas são motivadas a se desenvolver para evoluir, pro"
-2026-12-02,2026-12-02,indeed,[Cyber] Analista em Segurança de Aplicações Pleno - AppSec | Corporativo (Remoto),TOTVS,"Remoto, Brazil",True,pleno,,,,,2026-12-02,https://br.indeed.com/viewjob?jk=2c2cd9f79297041f,"**[Cyber] Analista em Segurança de Aplicações Pleno - AppSec | Corporativo (Remoto)**
+2026-12-04,2026-12-02,indeed,[Cyber] Analista em Segurança de Aplicações Pleno - AppSec | Corporativo (Remoto),TOTVS,"Remoto, Brazil",True,pleno,,,,,2026-12-02,https://br.indeed.com/viewjob?jk=2c2cd9f79297041f,"**[Cyber] Analista em Segurança de Aplicações Pleno - AppSec | Corporativo (Remoto)**
 =====================================================================================
 
 TOTVS | Remoto
@@ -194,11 +60,7 @@ TOTVS | Remoto
 Descrição da vaga
 
 Buscamos um Analista de Security By Design para atuar de forma estratégica e operacional na gestão de vulnerabilidades em aplicações, na análise de reportes externos (Bug Bounty / divulgação responsável) e na comunicação de riscos de Security by Design, apoiando os times de produto na preven"
-2026-12-02,2026-12-02,indeed,Analista Planejamento Comercial Pleno- Eficiência,iFood,"São Paulo, SP, Brazil",True,pleno,,,,,2026-12-01,https://br.indeed.com/viewjob?jk=6d649b360ca172f5,"**Nosso modo de fazer no time**
--------------------------------
-
-Transforme sua carreira com o iFood! Somos uma empresa brasileira de tecnologia referência na América Latina. Por meio de soluções inovadoras, conectamos milhares de restaurantes a milhões de consumidores diariamente com uma média de 100 milhões de pedidos mensais. Além do delivery de comida, também somos Mercado, Farmácia e Pet. Temos também o iFood Pago, nossa Fintech, que engloba o iFood Benefícios, o vale alimentação e refeição"
-2026-12-02,2026-12-02,indeed,QA Pleno,ASC SOLUTIONS,"Remoto, Brazil",True,pleno,,,,,2026-12-01,https://br.indeed.com/viewjob?jk=ed627a54fc44c97a,"**Analista de Qualidade (QA) Pleno**
+2026-12-04,2026-12-02,indeed,QA Pleno,ASC SOLUTIONS,"Remoto, Brazil",True,pleno,,,,,2026-12-01,https://br.indeed.com/viewjob?jk=ed627a54fc44c97a,"**Analista de Qualidade (QA) Pleno**
 ====================================
 
 ### **Descrição**
@@ -206,86 +68,39 @@ Transforme sua carreira com o iFood! Somos uma empresa brasileira de tecnologia 
 Buscamos um(a) profissional para atuar como Analista de Qualidade (QA) Pleno/Sênior, com experiência sólida em processos de testes de software e visão analítica para garantir a qualidade das entregas em todas as etapas do desenvolvimento.
 
 No dia a dia, você vai planejar, elaborar e executar cenários de testes manuais e automatizados, validar requisitos, identificar inconsistências e acompanhar a correç"
-2026-12-02,2026-12-02,indeed,Business Strategy Specialist | Analytics,Skeelo,"Remoto, Brazil",True,não informado,,,,,2026-12-01,https://br.indeed.com/viewjob?jk=79b27bfb09501818,"**SKEELO: EMBARQUE NA JORNADA QUE COLOCA A LEITURA NO CENTRO DE TUDO.**
+2026-12-04,2026-12-02,indeed,Business Strategy Specialist | Analytics,Skeelo,"Remoto, Brazil",True,não informado,,,,,2026-12-01,https://br.indeed.com/viewjob?jk=79b27bfb09501818,"**SKEELO: EMBARQUE NA JORNADA QUE COLOCA A LEITURA NO CENTRO DE TUDO.**
 
 **QUEM SOMOS**
 
 O Skeelo é uma plataforma digital de leitura que conecta pessoas a e-books, audiobooks e minibooks em uma experiência acessível e personalizada. Desde 2019, usamos a tecnologia como um meio para democratizar o acesso à leitura e ampliar seu impacto no desenvolvimento das pessoas.
 
 Acreditamos que ler vai além do lazer: é uma ferramenta poderosa para expandir repertórios, fortalecer o pensamento crítico e imp"
-2026-12-02,2026-12-02,indeed,Engenheiro(a) de Integração de Dados Pl. - Brasil,Prophix Latam,"Remoto, Brazil",True,pleno,,,,,2026-12-01,https://br.indeed.com/viewjob?jk=7672e3ed31c66f82,"**Aqui você encontra:**
-
-**Pessoas que querem ver você crescer**
-
-Valorizamos a colaboração, a troca de conhecimento e a construção de resultados em conjunto. O seu desenvolvimento faz parte da nossa jornada.
-
-**Espaço para ser quem você é**
-
-Diversidade, inclusão e respeito fazem parte da nossa cultura. Queremos que você contribua com autenticidade e traga sua melhor versão.
-
-**Uma empresa global com espírito de comunidade**
-
-Estamos presentes em diferentes partes do mundo, conectando talentos,"
-2026-12-02,2026-12-02,indeed,Estagiário(a) em SDR | MEETIME,Sankhya,"São Paulo, SP, Brazil",True,estágio,,,,,2026-11-30,https://br.indeed.com/viewjob?jk=830bd74be5ad9a13,"O seu desafio será ajudar a construir, na prática, nossa operação de prospecção ativa com foco em cross-sell na base de clientes do Ecossistema Sankhya, conectando ações de marketing e pré-vendas em um momento de transição para um novo produto e abertura de novos canais. No dia a dia, você vai atuar diretamente em contato com clientes da base Sankhya para mapear oportunidades de expansão, além de trabalhar leads de eventos e fortalecer o relacionamento com canais parceiros, garantindo que oportu"
-2026-12-02,2026-12-02,indeed,Engenheiro de Dados Pleno,Frete,"Remoto, Brazil",True,pleno,,,,,2026-11-30,https://br.indeed.com/viewjob?jk=78a26077041bf70f,"**VemSerFrete.com**
-===================
-
+2026-12-04,2026-12-02,linkedin,Backend Engineer (Node) - Remote Work | REF#300879,BairesDev,"Minas Gerais, Brazil",True,entry level,,,,,2026-12-01,https://www.linkedin.com/jobs/view/4487014811,"At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley.
   
-
-Mova o futuro da logística com a gente
-
   
-
-Estamos construindo a plataforma digital que potencializa o transporte na América Latina. Na Frete, seu trabalho tem um impacto real e diário na vida de milhões de pessoas.
-
-A Frete.com é a maior plataforma de fretes da América Latina e conta com as marcas Fretebras, Cargo X e Intersite.
-
+Our diverse 4,000+ team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide.
   
-
-Vem ser Frete.com e conhecer mais sobre o desafio no time de **Analytics** **Engineering**.
-
   
-
-**Responsabilidades "
-2026-12-02,2026-12-02,indeed,Desenvolvedor de Software Full Cycle - Pleno,Montreal | Tecnologia e Inovação,"Remoto, Brazil",True,pleno,,,,,2026-11-30,https://br.indeed.com/viewjob?jk=3e2eb6cf9e151311,"Como **Desenvolvedor de Software Full Cycle Pleno** na Montreal, você fará parte de uma das melhores empresas de tecnologia do Brasil. Nossa trajetória iniciou há mais de trinta anos com uma pequena equipe de engenharia apaixonada por inovação. Em 1986, pessoas visionárias fizeram um compromisso com a tecnologia e sua capacidade de transformar o mundo. Aquele, seria apenas o começo de uma trajetória que nos tornou referência sólida no mercado e uma das melhores empresas para se trabalhar.
-
- **Re"
-2026-12-02,2026-12-02,linkedin,Python AI Engineer - Remote Work,BairesDev,"Minas Gerais, Brazil",True,não informado,,,,,2026-12-02,https://www.linkedin.com/jobs/view/4496952726,
-2026-12-02,2026-12-02,linkedin,Artificial Intelligence (AI),Hays,"São Paulo, São Paulo, Brazil",False,não informado,,,,,2026-12-02,https://www.linkedin.com/jobs/view/4497644775,
-2026-12-02,2026-12-02,linkedin,GenAI Engineer - Remote Work | REF#299906,BairesDev,Brazil,True,não informado,,,,,2026-12-01,https://www.linkedin.com/jobs/view/4449093335,
-2026-12-02,2026-12-02,linkedin,AI Engineer - COM INGLÊS,Capco,"São Paulo, São Paulo, Brazil",False,não informado,,,,,2026-11-30,https://www.linkedin.com/jobs/view/4463611411,
-2026-12-02,2026-12-02,linkedin,AI/ML Engineer,Perform,"São Paulo, São Paulo, Brazil",False,não informado,,,,,2026-11-30,https://www.linkedin.com/jobs/view/4415690659,
-2026-12-02,2026-12-02,linkedin,Associate Developer,ADP,Greater Porto Alegre,False,não informado,,,,,2026-12-03,https://www.linkedin.com/jobs/view/4495440549,
-2026-12-02,2026-12-02,linkedin,Software Engineer I,Capacity,Brazil,False,não informado,,,,,2026-12-03,https://www.linkedin.com/jobs/view/4497873296,
-2026-12-02,2026-12-02,linkedin,Desenvolvedor(a) Backend,Jump,Brazil,False,não informado,,,,,2026-12-02,https://www.linkedin.com/jobs/view/4496948661,
-2026-12-02,2026-12-02,linkedin,Engenheiro(a) Fullstack Java & Angular Júnior,Serasa Experian,"São Paulo, São Paulo, Brazil",False,júnior,,,,,2026-12-02,https://www.linkedin.com/jobs/view/4495187044,
-2026-12-02,2026-12-02,linkedin,Desenvolvedor(a) Backend Golang Júnior ( Novo Portal do Parceiro),Serasa Experian,"São Paulo, São Paulo, Brazil",False,júnior,,,,,2026-12-02,https://www.linkedin.com/jobs/view/4482039093,
-2026-12-02,2026-12-02,linkedin,Desenvolvedor(a) ServiceNow júnior | Vagas a nível Brasil,Deloitte,"São Paulo, São Paulo, Brazil",False,júnior,,,,,2026-12-02,https://www.linkedin.com/jobs/view/4481593575,
-2026-12-02,2026-12-02,linkedin,Desenvolvedor .NET Júnior,Innvo Labs,"São Paulo, Brazil",False,júnior,,,,,2026-12-02,https://www.linkedin.com/jobs/view/4497818411,
-2026-12-02,2026-12-02,linkedin,ANALISTA DE DESENVOLVIMENTO DE SISTEMAS FULLSTACK PL.,B. GROB do Brasil S.A.,"São Bernardo do Campo, São Paulo, Brazil",False,pleno,,,,,2026-12-02,https://www.linkedin.com/jobs/view/4496941476,
-2026-12-02,2026-12-02,linkedin,Engenheiro de Software,Arko,"Nova Lima, Minas Gerais, Brazil",False,não informado,,,,,2026-12-02,https://www.linkedin.com/jobs/view/4495191691,
-2026-12-02,2026-12-02,linkedin,Backend Engineer (Node) - Remote Work | REF#300879,BairesDev,"Minas Gerais, Brazil",True,não informado,,,,,2026-12-01,https://www.linkedin.com/jobs/view/4487014811,
-2026-12-02,2026-12-02,linkedin,Software Engineer Backend |  IT Offshore Platform US,BTG Pactual,"São Paulo, São Paulo, Brazil",False,não informado,,,,,2026-12-01,https://www.linkedin.com/jobs/view/4467425252,
-2026-12-02,2026-12-02,linkedin,Fullstack Developer Jr .Net C#  | Sustentação,trinks.com,Brazil,False,júnior,,,,,2026-12-01,https://www.linkedin.com/jobs/view/4494886537,
-2026-12-02,2026-12-02,linkedin,Engenheiro(a) de Software (Back-end Node.js)  - INVESTMENT PRODUCTS,BTG Pactual,"São Paulo, São Paulo, Brazil",False,não informado,,,,,2026-12-01,https://www.linkedin.com/jobs/view/4467237835,
-2026-12-02,2026-12-02,linkedin,Desenvolvedor PHP/Laravel Junior,Nava | Tech for Business,Brazil,False,júnior,,,,,2026-12-01,https://www.linkedin.com/jobs/view/4494870253,
-2026-12-02,2026-12-02,linkedin,Junior Software Engineer with Accounting Experience (Brazil),Sezzle,"Brasília, Federal District, Brazil",False,júnior,,,,,2026-12-01,https://www.linkedin.com/jobs/view/4487931937,
-2026-12-02,2026-12-02,linkedin,"Associate Software Engineer, PWD",Pismo,Greater São Paulo Area,False,não informado,,,,,2026-12-01,https://www.linkedin.com/jobs/view/4496557127,
-2026-12-02,2026-12-02,linkedin,Desenvolvedor(a) Mulesoft Pleno,Deloitte,"Recife, Pernambuco, Brazil",False,pleno,,,,,2026-12-01,https://www.linkedin.com/jobs/view/4409102886,
-2026-12-02,2026-12-02,linkedin,Software Engineer II with Accounting Experience (Brazil),Sezzle,"Brasília, Federal District, Brazil",False,não informado,,,,,2026-12-01,https://www.linkedin.com/jobs/view/4487950477,
-2026-12-02,2026-12-02,linkedin,Desenvolvedor(a) Fullstack + AWS | Júnior e Pleno | Exclusiva para PcD,Accenture Brasil,"São Paulo, São Paulo, Brazil",False,júnior,,,,,2026-11-30,https://www.linkedin.com/jobs/view/4454443099,
-2026-12-02,2026-12-02,linkedin,Node.js Software Engineer - Remote Work,BairesDev,Brazil,True,não informado,,,,,2026-11-30,https://www.linkedin.com/jobs/view/4495972676,
-2026-12-02,2026-12-02,linkedin,Desenvolvedor Full-Stack Júnior,Jobbol,"Timbó, Santa Catarina, Brazil",False,júnior,,,,,2026-11-30,https://www.linkedin.com/jobs/view/4496378140,
-2026-12-02,2026-12-02,linkedin,Analista Desenvolvedor de Dados Jr,Grupo Ric Paraná,"Curitiba, Paraná, Brazil",False,júnior,,,,,2026-11-30,https://www.linkedin.com/jobs/view/4496539606,
-2026-12-02,2026-12-02,linkedin,Data Scientist I,Banco Bradesco,"Osasco, São Paulo, Brazil",False,não informado,,,,,2026-12-02,https://www.linkedin.com/jobs/view/4497246581,
-2026-12-02,2026-12-02,linkedin,Analista de Inteligência Artificial - Júnior,Falconi,"Belo Horizonte, Minas Gerais, Brazil",False,júnior,,,,,2026-12-01,https://www.linkedin.com/jobs/view/4485370289,
-2026-12-02,2026-12-02,linkedin,Engenheiro (a) de Dados Júnior (Vaga Exclusiva PCD) - Banco de Talentos,EY,"Campinas, São Paulo, Brazil",False,júnior,,,,,2026-12-01,https://www.linkedin.com/jobs/view/4462693758,
-2026-12-02,2026-12-02,linkedin,Junior Data Engineer,Sigma Software,Greater São Paulo Area,False,júnior,,,,,2026-12-01,https://www.linkedin.com/jobs/view/4494881107,
-2026-12-02,2026-12-02,linkedin,ANALISTA DE ENGENHARIA DE DADOS I,Orizon,"Rio de Janeiro, Rio de Janeiro, Brazil",False,não informado,,,,,2026-11-30,https://www.linkedin.com/jobs/view/4496222041,
-2026-12-02,2026-12-02,linkedin,Platform Engineering Specialist,SAP,"São Leopoldo, Rio Grande do Sul, Brazil",False,não informado,,,,,2026-11-30,https://www.linkedin.com/jobs/view/4494569792,
-2026-12-02,2026-12-02,linkedin,Analista de Engenharia de Dados Junior (Microsoft Azure),DXC Technology,"São Bernardo do Campo, São Paulo, Brazil",False,júnior,,,,,2026-12-02,https://www.linkedin.com/jobs/view/4473076265,
-2026-12-02,2026-12-02,linkedin,ML Engineer - Remote Work,BairesDev,Brazil,True,não informado,,,,,2026-11-30,https://www.linkedin.com/jobs/view/4496210879,
-2026-12-02,2026-12-02,linkedin,Engenheiro(a) de Machine Learning (AI/ML),AB InBev,"Campinas, São Paulo, Brazil",False,não informado,,,,,2026-12-02,https://www.linkedin.com/jobs/view/4495181868,
-2026-12-02,2026-12-02,linkedin,Analista de Engenharia de Machine Learning Pleno,Junto Seguros,"Curitiba, Paraná, Brazil",False,pleno,,,,,2026-12-01,https://www.linkedin.com/jobs/view/4494870984,
-2026-12-02,2026-12-02,linkedin,AI Engineer 4,Adobe,"California, Pará, Brazil",False,não informado,,,,,2026-12-01,https://www.linkedin.com/jobs/view/4487686747,
-2026-12-02,2026-12-02,linkedin,AI Platform Engineer,Docusign,"São Paulo, São Paulo, Brazil",False,não informado,,,,,2026-11-30,https://www.linkedin.com/jobs/view/4496215200,
+When you apply for this position, you're taking the first step in a process that goes beyond the ordinary. We aim to align your passions and skills with our va"
+2026-12-04,2026-12-04,linkedin,Integration Engineer (Node.js & Shopify) - Remote Work | REF#311635,BairesDev,Brazil,True,entry level,,,,,2026-12-01,https://www.linkedin.com/jobs/view/4497004901,"At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley.
+  
+  
+Our diverse 4,000+ team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide.
+  
+  
+When you apply for this position, you're taking the first step in a process that goes beyond the ordinary. We aim to align your passions and skills with our va"
+2026-12-04,2026-12-04,linkedin,Machine Learning Engineer - Remote,YO HR Consultancy,Brazil,True,não informado,,,,,2026-12-03,https://www.linkedin.com/jobs/view/4493816519,
+2026-12-04,2026-12-02,linkedin,Full Stack AI Engineer - Remote Work,BairesDev,"Minas Gerais, Brazil",True,não informado,,,,,2026-12-02,https://www.linkedin.com/jobs/view/4496906642,
+2026-12-04,2026-12-04,linkedin,Computer Vision Engineer (PyTorch & YOLO) - Remote Work | REF#311835,BairesDev,"Belo Horizonte, Minas Gerais, Brazil",True,entry level,,,,,2026-12-01,https://www.linkedin.com/jobs/view/4497021257,"At BairesDev®, we've been building technology projects for over 17 years, for clients that range from Google to the most innovative startups in Silicon Valley.
+  
+  
+Our team of 4,000+ people, the Top 1% of tech talent, works 100% remotely from all over the world.
+  
+  
+Apply once and you'll be considered for this role and for every new one that fits your profile.
+  
+  
+Computer Vision Engineer (PyTorch & YOLO) at BairesDev
+  
+  
+We are looking for a Computer Vision Engineer to build and deploy "
