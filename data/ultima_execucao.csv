@@ -1,96 +1,77 @@
 data_coleta,primeira_vez,site,titulo,empresa,local,remoto,nivel_detectado,salario_min,salario_max,moeda,intervalo_salario,data_publicacao,link,descricao_curta
-2026-12-04,2026-12-02,linkedin,Junior Forward Deployed AI Engineer - Business Consultant - Remote - Latin America,FullStack,"Fortaleza, Ceará, Brazil",True,júnior,,,,,2026-12-02,https://www.linkedin.com/jobs/view/4497867081,"**About FullStack**
+2026-12-05,2026-12-02,linkedin,Junior Forward Deployed AI Engineer - Business Consultant - Remote - Latin America,FullStack,"Salvador, Bahia, Brazil",True,júnior,,,,,2026-12-02,https://www.linkedin.com/jobs/view/4497857550,"**About FullStack**
 FullStack is your AI-native engineering partner, built to turn AI capability into certainty. Most companies can demo AI; few can get it to production and prove what it produced. We close that gap with three capabilities, AI built into your products from the start, elite vetted talent who apply it, and transparent execution that shows value every step of the way. With now over 600 customers in North America, FullStack is one integrated partner for all your AI engineering needs"
-2026-12-04,2026-12-02,linkedin,Full Stack AI Engineer - Remote Work,BairesDev,"Minas Gerais, Brazil",True,não informado,,,,,2026-12-02,https://www.linkedin.com/jobs/view/4496906642,
-2026-12-04,2026-12-04,indeed,Analista de Processos e Automação Jr.,QUERO PASSAGEM,"Remoto, Brazil",True,júnior,,,,,2026-12-03,https://br.indeed.com/viewjob?jk=2bf20c7a975a8529,"### **Sobre a Quero Passagem**
+2026-12-05,2026-12-04,linkedin,Machine Learning Engineer - Remote,YO HR Consultancy,Brazil,True,não informado,,,,,2026-12-05,https://www.linkedin.com/jobs/view/4493816519,
+2026-12-05,2026-12-04,indeed,Analista de Processos e Automação Jr.,QUERO PASSAGEM,"Remoto, Brazil",True,júnior,,,,,2026-12-03,https://br.indeed.com/viewjob?jk=2bf20c7a975a8529,"### **Sobre a Quero Passagem**
 
 Somos um marketplace digital de passagens e viagens com a missão de conectar pessoas a destinos de forma prática, segura e ágil em todo o Brasil. Inovamos constantemente para oferecer a melhor experiência aos nossos clientes, estimulando a criatividade como motor de transformação no setor de turismo.
 
 ### **A Oportunidade**
 
 Estamos em busca de um viajante curioso e organizado para embarcar com o nosso time de Processos e Qualidade! Você vai trabalhar apoiando des"
-2026-12-04,2026-12-04,indeed,Estágio em Automação e Inteligência Artificial,Ramos & Sutério Advogados Associados,"Remoto, Brazil",True,estágio,1000.0,1000.0,BRL,monthly,2026-12-03,https://br.indeed.com/viewjob?jk=b33d4917dc9b1372,"**Ramos & Sutério Advogados Associados**
+2026-12-05,2026-12-05,indeed,"VAGA | ESTÁGIO EM TI — DADOS, AUTOMAÇÃO E INTELIGÊNCIA ARTIFICIAL",Marcelo Consultoria,"Remoto, Brazil",True,estágio,900.0,900.0,BRL,monthly,2026-12-05,https://br.indeed.com/viewjob?jk=a5cdb2084a0ae81c,"O que você vai fazer
 
-Somos um escritório de advocacia da Bahia que usa tecnologia para cuidar melhor das pessoas. Nossa missão é garantir que cada pessoa, em especial o servidor público, tenha seus direitos reconhecidos, respeitados e efetivados. Queremos um(a) estagiário(a) para manter nossos sistemas internos e criar automações com inteligência artificial.
+⦁ Manter e melhorar rotinas automáticas de coleta de dados na web.
 
-**O que você vai fazer**
+⦁ Organizar, limpar e cruzar dados em banco de dados (PostgreSQL / Supabase).
 
-* Manter e melhorar sistemas internos em Python e Node.js
-* Criar automações com IA: leitur"
-2026-12-04,2026-12-04,linkedin,Software Engineer - Laravel & Agentic AI - Remote - Latin America,FullStack,"Recife, Pernambuco, Brazil",True,associate,,,,,2026-12-03,https://www.linkedin.com/jobs/view/4489980538,"**About FullStack**
-FullStack is your AI-native engineering partner, built to turn AI capability into certainty. Most companies can demo AI; few can get it to production and prove what it produced. We close that gap with three capabilities, AI built into your products from the start, elite vetted talent who apply it, and transparent execution that shows value every step of the way. With now over 600 customers in North America, FullStack is one integrated partner for all your AI engineering needs"
-2026-12-04,2026-12-02,linkedin,Python AI Engineer - Remote Work,BairesDev,"Minas Gerais, Brazil",True,mid senior level,,,,,2026-12-02,https://www.linkedin.com/jobs/view/4496952726,"At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley.
+⦁ Acompanhar as execuções agendadas, identificar falhas e corrigir o que parou.
+
+⦁ Apoiar a criação e o ajuste de agentes de inteligência artificial que analisam textos e imagens.
+
+⦁ Manter as integrações de envio automático pelo WhatsApp.
+
+⦁ Criar e publicar páginas web simples a partir dos dados da operação.
+
+⦁ Tratar imagens e"
+2026-12-05,2026-12-05,linkedin,AI Machine Learning Engineer - Remote - Latin America,FullStack,"Manaus, Amazonas, Brazil",True,não informado,,,,,2026-12-05,https://www.linkedin.com/jobs/view/4475029965,
+2026-12-05,2026-12-05,linkedin,Full-stack Python AI Engineer - Remote Work,BairesDev,"Minas Gerais, Brazil",True,mid senior level,,,,,2026-12-03,https://www.linkedin.com/jobs/view/4497310224,"At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley.
 
 Our diverse 4,000+ team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide.
 
 When you apply for this position, you're taking the first step in a process that goes beyond the ordinary. We aim to align your passions and skills with our vacancies, s"
-2026-12-04,2026-12-04,linkedin,AI Engineer (RAG) - Remote Work | REF#299954,BairesDev,Brazil,True,mid senior level,,,,,2026-12-01,https://www.linkedin.com/jobs/view/4497036509,"At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley.
-  
-  
-Our diverse 4,000+ team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide.
-  
-  
-When you apply for this position, you're taking the first step in a process that goes beyond the ordinary. We aim to align your passions and skills with our va"
-2026-12-04,2026-12-04,indeed,22768-Cientista de Dados,HITSS,"Remoto, Brazil",True,não informado,,,,,2026-12-04,https://br.indeed.com/viewjob?jk=483886e2a9ae4a5c,"Na Hitss, a inovação é o nosso combustível, a curiosidade é o nosso motor e o respeito pelo cliente é o nosso guia. Se você é movido pela paixão em criar soluções tecnológicas disruptivas, se busca constantemente desafios que ampliem os limites do possível e se acredita que colocar o cliente em primeiro lugar é a chave para o sucesso, então você está no lugar certo.
+2026-12-05,2026-12-04,indeed,22768-Cientista de Dados,HITSS,"Remoto, Brazil",True,não informado,,,,,2026-12-04,https://br.indeed.com/viewjob?jk=483886e2a9ae4a5c,"Na Hitss, a inovação é o nosso combustível, a curiosidade é o nosso motor e o respeito pelo cliente é o nosso guia. Se você é movido pela paixão em criar soluções tecnológicas disruptivas, se busca constantemente desafios que ampliem os limites do possível e se acredita que colocar o cliente em primeiro lugar é a chave para o sucesso, então você está no lugar certo.
 
 Queremos pessoas que se destaquem, que pensem fora da caixa e estejam dispostas a desbravar novos horizontes. Aqui, cada ideia é v"
-2026-12-04,2026-12-04,indeed,Tecnologia - Analista de Qualidade - QA,finx,"Remoto, Brazil",True,não informado,,,,,2026-12-04,https://br.indeed.com/viewjob?jk=6e0f3c27ce8be7ce,"Você vai ser a referência de qualidade do app PixBack, um app fintech feito em Flutter (iOS e Android). Não estamos procurando alguém para ""testar no final da sprint"". Queremos uma pessoa que desenhe a estratégia de qualidade do app e da API, automatize o que for possível e ajude o time a entregar rápido sem quebrar nada, num produto que mexe com dinheiro.
+2026-12-05,2026-12-04,indeed,Tecnologia - Analista de Qualidade - QA,finx,"Remoto, Brazil",True,não informado,,,,,2026-12-04,https://br.indeed.com/viewjob?jk=6e0f3c27ce8be7ce,"Você vai ser a referência de qualidade do app PixBack, um app fintech feito em Flutter (iOS e Android). Não estamos procurando alguém para ""testar no final da sprint"". Queremos uma pessoa que desenhe a estratégia de qualidade do app e da API, automatize o que for possível e ajude o time a entregar rápido sem quebrar nada, num produto que mexe com dinheiro.
 
 Nosso time trabalha AI-first: o repositório do app já tem agentes de IA que revisam código, aplicam quality gates e automatizam jornadas de "
-2026-12-04,2026-12-02,indeed,"[Job - 32794] Software Architect, Brazil",Ci&T,"Remoto, Brazil",True,não informado,,,,,2026-12-02,https://br.indeed.com/viewjob?jk=508976041ceec8eb,"At CI&T, we help large enterprises transform the potential of AI into real business impact with AI Deployment, AI-native execution, and tech-integrated business solutions.
+2026-12-05,2026-12-05,indeed,"CONSTRUA UMA CARREIRA INTERNACIONAL EM NEGÓCIOS, CIÊNCIA E TECNOLOGIA",Vertebrar,"Remoto, Brazil",True,não informado,5.0,7.0,BRL,hourly,2026-12-05,https://br.indeed.com/viewjob?jk=3057799627b343ed,"*Não estamos apenas procurando vendedores. Estamos procurando pessoas com ambição profissional, capacidade de aprender e desejo de construir um futuro extraordinário.*
 
-With 30 years of experience in technological transformation, we accelerate innovation with expertise in Agentic SDLC, Application modernization, Data & AI, Martech and Business strategy.
+Uma oportunidade diferente
 
-We are 8,000 CI&Ters across more than 25 countries, collaborating to build solutions with real impact. AI is already part of how we work, e"
-2026-12-04,2026-12-02,indeed,"AI Automation Developer (Python, Paid Media APIs)",Threshold Agency,"Remoto, Brazil",True,não informado,8600.0,9900.0,BRL,monthly,2026-12-01,https://br.indeed.com/viewjob?jk=89eae020e4ae9776,"Threshold Agency is seeking an experienced **AI Automation Developer (Python, Paid Media APIs)** to design, develop, and maintain traditional and AI-powered automation solutions that improve the efficiency, scalability, and performance of our paid digital advertising operations.
+Digpatho está desenvolvendo um ambiente de negócios que integra ciência, tecnologia, inteligência artificial e serviços especializados para profissionais e instituições dos setores médico e veterinário. Buscamos incorporar colaboradores comerciais capazes de crescer com o projeto e contribuir para sua "
+2026-12-05,2026-12-02,indeed,Desenvolvedor de Software Full Cycle - Pleno,Montreal | Tecnologia e Inovação,"Remoto, Brazil",True,pleno,,,,,2026-12-05,https://br.indeed.com/viewjob?jk=87ead2b3d3934f0a,"Como **Desenvolvedor de Software Full Cycle Pleno** na Montreal, você fará parte de uma das melhores empresas de tecnologia do Brasil. Nossa trajetória iniciou há mais de trinta anos com uma pequena equipe de engenharia apaixonada por inovação. Em 1986, pessoas visionárias fizeram um compromisso com a tecnologia e sua capacidade de transformar o mundo. Aquele, seria apenas o começo de uma trajetória que nos tornou referência sólida no mercado e uma das melhores empresas para se trabalhar.
 
-This role combines software development, paid media expertise, and automation technologies to streamline campaign launches, automate repetitive tasks, optimize advertising workflows, and improve campaign performance acr"
-2026-12-04,2026-12-02,linkedin,AI Engineer (Azure Logic Apps) - Remote Work | REF#311648,BairesDev,Brazil,True,entry level,,,,,2026-12-01,https://www.linkedin.com/jobs/view/4497038449,"At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley.
-  
-  
-Our diverse 4,000+ team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide.
-  
-  
-When you apply for this position, you're taking the first step in a process that goes beyond the ordinary. We aim to align your passions and skills with our va"
-2026-12-04,2026-12-04,indeed,"[Job-32924] AI Orchestrator , Brazil",Ci&T,"Remoto, Brazil",True,não informado,,,,,2026-12-04,https://br.indeed.com/viewjob?jk=ab8d67e6b02b4933,"Na CI&T , ajudamos grandes empresas a transformar o potencial da AI em impacto real nos negócios com AI Deployment, execução AI-native e tech-integrated business solutions.
+ **Re"
+2026-12-05,2026-12-04,indeed,"[Job-32924] AI Orchestrator , Brazil",Ci&T,"Remoto, Brazil",True,não informado,,,,,2026-12-04,https://br.indeed.com/viewjob?jk=ab8d67e6b02b4933,"Na CI&T , ajudamos grandes empresas a transformar o potencial da AI em impacto real nos negócios com AI Deployment, execução AI-native e tech-integrated business solutions.
 
 Com 30 anos de experiência em transformação tecnológica, aceleramos inovação com expertise em agentic SDLC, application modernization, Data & AI, martech e business strategy.
 
 Somos 8.000 CI&Ters em mais de 25 países, colaborando para construir soluções com impacto real. AI já faz parte da forma como trabalhamos, evoluímos e"
-2026-12-04,2026-12-04,indeed,Pessoa Fullstack Developer PL,Zallpy Digital,"Remoto, Brazil",True,pleno,,,,,2026-12-03,https://br.indeed.com/viewjob?jk=1b00c9e1a1f4281f,"Aqui na Zallpy, tecnologia nasce de pessoas curiosas, colaborativas e com vontade de fazer bem feito. Se você gosta de ambientes onde existe espaço para perguntar, testar, aprender e evoluir junto, se liga nessa oportunidade!
+2026-12-05,2026-12-04,indeed,Pessoa Fullstack Developer PL,Zallpy Digital,"Remoto, Brazil",True,pleno,,,,,2026-12-03,https://br.indeed.com/viewjob?jk=1b00c9e1a1f4281f,"Aqui na Zallpy, tecnologia nasce de pessoas curiosas, colaborativas e com vontade de fazer bem feito. Se você gosta de ambientes onde existe espaço para perguntar, testar, aprender e evoluir junto, se liga nessa oportunidade!
 
 Valorizamos ambientes onde cada pessoa se sinta respeitada, ouvida e pertencente. Por isso, todas as nossas vagas são abertas e incentivam a candidatura de pessoas com deficiência, pessoas negras (pretas e pardas), mulheres, pessoas da comunidade LGBTQIA+ e pessoas de dife"
-2026-12-04,2026-12-02,indeed,QA Automação Pleno - Segmento Financeiro,DB,"Remoto, Brazil",True,pleno,,,,,2026-12-03,https://br.indeed.com/viewjob?jk=de7f8fb2e5d30bc1,"**O que vamos construir juntos?**
+2026-12-05,2026-12-02,indeed,QA Automação Pleno - Segmento Financeiro,DB,"Remoto, Brazil",True,pleno,,,,,2026-12-03,https://br.indeed.com/viewjob?jk=de7f8fb2e5d30bc1,"**O que vamos construir juntos?**
 
 Nesse projeto, trabalharemos juntos na transformação digital em um projeto financeiro focado em inovação. Nosso time é preocupado em propor as melhores soluções baseado em excelência técnica, pensando em alternativas que agreguem valor, com mindset ágil e cultura de colaboração. Nós respeitamos a diversidade e acreditamos que times diversos contribuem para construir ideias mais inovadoras.
 
  **Responsabilidades e atribuições**
 
 **Nos ajude a desenhar a solução!"
-2026-12-04,2026-12-02,indeed,[Cyber] Analista em Segurança de Aplicações Pleno - AppSec | Corporativo (Remoto),TOTVS,"Remoto, Brazil",True,pleno,,,,,2026-12-02,https://br.indeed.com/viewjob?jk=2c2cd9f79297041f,"**[Cyber] Analista em Segurança de Aplicações Pleno - AppSec | Corporativo (Remoto)**
-=====================================================================================
-
-TOTVS | Remoto
-
-Descrição da vaga
-
-Buscamos um Analista de Security By Design para atuar de forma estratégica e operacional na gestão de vulnerabilidades em aplicações, na análise de reportes externos (Bug Bounty / divulgação responsável) e na comunicação de riscos de Security by Design, apoiando os times de produto na preven"
-2026-12-04,2026-12-02,indeed,QA Pleno,ASC SOLUTIONS,"Remoto, Brazil",True,pleno,,,,,2026-12-01,https://br.indeed.com/viewjob?jk=ed627a54fc44c97a,"**Analista de Qualidade (QA) Pleno**
-====================================
-
-### **Descrição**
-
-Buscamos um(a) profissional para atuar como Analista de Qualidade (QA) Pleno/Sênior, com experiência sólida em processos de testes de software e visão analítica para garantir a qualidade das entregas em todas as etapas do desenvolvimento.
-
-No dia a dia, você vai planejar, elaborar e executar cenários de testes manuais e automatizados, validar requisitos, identificar inconsistências e acompanhar a correç"
-2026-12-04,2026-12-04,linkedin,Software Developer – Remote Staffing,Virtustant,Brazil,True,entry level,,,,,2026-12-04,https://www.linkedin.com/jobs/view/4496129439,"To apply, you will only have to fill a short form on our website that will take you less than 5 minutes.
+2026-12-05,2026-12-05,linkedin,Forward Deployed Engineer (TypeScript + AI) - Remote - Latin America,FullStack,"Manaus, Amazonas, Brazil",True,mid senior level,,,,,2026-12-04,https://www.linkedin.com/jobs/view/4482172819,"**About FullStack**
+FullStack is your AI-native engineering partner, built to turn AI capability into certainty. Most companies can demo AI; few can get it to production and prove what it produced. We close that gap with three capabilities, AI built into your products from the start, elite vetted talent who apply it, and transparent execution that shows value every step of the way. With now over 600 customers in North America, FullStack is one integrated partner for all your AI engineering needs"
+2026-12-05,2026-12-05,linkedin,Graduate Engineer (remote work),TuxCare,"Montenegro, Rio Grande do Sul, Brazil",True,estágio,,,,,2026-12-04,https://www.linkedin.com/jobs/view/4496131509,"**Description**
+We’re looking for
+**high-potential final-year students and recent graduates**
+with strong problem-solving skills who can grow into outstanding technical contributors at
+**TuxCare**
+. This is a paid, full-time graduate role and a first step into professional engineering. You’ll work on real products, learn alongside experienced engineers and deepen your technical skills in areas such as Linux, open-source software and security.
   
   
-**Job Title: Software Developer**
-**About Virtustant**
-Virtustant is a remote staffing company that connects talented professionals in Latin America and South Africa with growing US businesses. We recruit, vet and support our team members so they can build long-term remote careers with international clients.
+We’re looking for people who combine strong ind"
+2026-12-05,2026-12-05,indeed,Software Engineer (DevOps / Infra),Looqbox,"Remoto, Brazil",True,não informado,,,,,2026-12-05,https://br.indeed.com/viewjob?jk=dce43a52573ea8bd,"O Looqbox é uma ferramenta de inteligência artificial que transforma os dados das empresas em ação.  
   
+Como Software Engineer (DevOps / Infra), você será responsável por garantir que toda essa inteligência rode de forma estável, escalável e segura. Seu papel será evoluir nossa infraestrutura em cloud, construir e manter pipelines e ambientes e apoiar decisões técnicas que assegurem a performance e a confiabilidade da plataforma.  
   
-**About The Role**
-Build and maintain the web applications, integrations "
-2026-12-04,2026-12-04,linkedin,AI Engineer (Prompt) - Remote Work,BairesDev,"Rio de Janeiro, Brazil",True,não informado,,,,,2026-12-01,https://www.linkedin.com/jobs/view/4496679244,
+Buscamos alguém apaixonado por tecnologia, com olhar para bo"
