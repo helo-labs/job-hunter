@@ -1,52 +1,74 @@
 data_coleta,primeira_vez,site,titulo,empresa,local,remoto,nivel_detectado,salario_min,salario_max,moeda,intervalo_salario,data_publicacao,link,descricao_curta
-2026-12-07,2026-12-02,linkedin,ML Engineer - Remote Work,BairesDev,Brazil,True,não informado,,,,,2026-12-07,https://www.linkedin.com/jobs/view/4498624715,
-2026-12-07,2026-12-07,linkedin,AI Engineer (RAG) - Remote Work,BairesDev,Brazil,True,não informado,,,,,2026-12-07,https://www.linkedin.com/jobs/view/4498439948,
-2026-12-07,2026-12-05,linkedin,AI Machine Learning Engineer - Remote - Latin America,FullStack,"Belo Horizonte, Minas Gerais, Brazil",True,não informado,,,,,2026-12-06,https://www.linkedin.com/jobs/view/4475043377,
-2026-12-07,2026-12-04,linkedin,Machine Learning Engineer - Remote,YO HR Consultancy,Brazil,True,não informado,,,,,2026-12-05,https://www.linkedin.com/jobs/view/4493816519,
-2026-12-07,2026-12-02,linkedin,Python AI Engineer - Remote Work,BairesDev,"Minas Gerais, Brazil",True,não informado,,,,,2026-12-07,https://www.linkedin.com/jobs/view/4498611075,
-2026-12-07,2026-12-07,indeed,AI Engineer | Remoto,NSTECH,"Remoto, Brazil",True,não informado,,,,,2026-12-07,https://br.indeed.com/viewjob?jk=752a8b49bdb6491c,"A nstech é a maior plataforma de tecnologia e softwares para logística e supply chain da América Latina. Ela conecta toda a cadeia de transporte (embarcadores, transportadoras, corretores e motoristas) em um único ecossistema digital para tornar as operações mais eficientes, seguras e econômicas.
+2026-12-08,2026-12-04,linkedin,Machine Learning Engineer - Remote,YO HR Consultancy,Brazil,True,mid senior level,50.0,150.0,USD,hourly,2026-12-08,https://www.linkedin.com/jobs/view/4493816519,"**Job Description: Junior Machine Learning Engineer**
+**Location:**
+Global, Fully Remote
+  
+  
+**Job Type:**
+Contractor
+  
+  
+**Time Commitment:**
+Approximately 15 hours per week
+  
+  
+**Schedule:**
+Flexible choose your preferred working days and hours, including weekends.
+  
+  
+**About The Role**
+We are seeking skilled Machine Learning Engineers to contribute to an AI training project focused on model development, training and inference systems, numerical computing, performance optimization, an"
+2026-12-08,2026-12-02,linkedin,ML Engineer - Remote Work,BairesDev,Brazil,True,não informado,,,,,2026-12-07,https://www.linkedin.com/jobs/view/4498624715,
+2026-12-08,2026-12-07,linkedin,AI Engineer (RAG) - Remote Work,BairesDev,Brazil,True,mid senior level,,,,,2026-12-07,https://www.linkedin.com/jobs/view/4498439948,"At BairesDev®, we've been building technology projects for over 17 years, for clients that range from Google to the most innovative startups in Silicon Valley.
+
+Our team of 4,000+ people, the Top 1% of tech talent, works 100% remotely from all over the world.
+
+Apply once and you'll be considered for this role and for every new one that fits your profile.
+
+AI Engineer (RAG) at BairesDev
+
+As an AI Engineer specialized in RAG, you will design and implement advanced retrieval-augmented generation sy"
+2026-12-08,2026-12-05,linkedin,AI Machine Learning Engineer - Remote - Latin America,FullStack,"Salvador, Bahia, Brazil",True,associate,,,,,2026-12-07,https://www.linkedin.com/jobs/view/4475037565,"**About FullStack**
+FullStack is your AI-native engineering partner, built to turn AI capability into certainty. Most companies can demo AI; few can get it to production and prove what it produced. We close that gap with three capabilities, AI built into your products from the start, elite vetted talent who apply it, and transparent execution that shows value every step of the way. With now over 600 customers in North America, FullStack is one integrated partner for all your AI engineering needs"
+2026-12-08,2026-12-02,linkedin,Python AI Engineer - Remote Work,BairesDev,"Minas Gerais, Brazil",True,mid senior level,,,,,2026-12-07,https://www.linkedin.com/jobs/view/4498611075,"At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley.
+
+Our diverse 4,000+ team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide.
+
+When you apply for this position, you're taking the first step in a process that goes beyond the ordinary. We aim to align your passions and skills with our vacancies, s"
+2026-12-08,2026-12-07,indeed,AI Engineer | Remoto,NSTECH,"Remoto, Brazil",True,não informado,,,,,2026-12-07,https://br.indeed.com/viewjob?jk=752a8b49bdb6491c,"A nstech é a maior plataforma de tecnologia e softwares para logística e supply chain da América Latina. Ela conecta toda a cadeia de transporte (embarcadores, transportadoras, corretores e motoristas) em um único ecossistema digital para tornar as operações mais eficientes, seguras e econômicas.
 
 A nstech está estruturando sua área de IA para levar essa escala para dentro dos produtos e da operação: agentes e modelos que resolvem problemas reais de quem move carga, com valor medido. São quatro "
-2026-12-07,2026-12-07,indeed,Pessoa Arquiteta de Software,Way2 Technology,"Remoto, Brazil",True,não informado,,,,,2026-12-07,https://br.indeed.com/viewjob?jk=e17f221c5daf5510,"A missão da pessoa que buscamos para ocupar a posição de Pessoa Arquiteta de Software é conduzir as decisões de arquitetura de novos projetos e produtos da Plataforma Integrada de Medição (PIM), da concepção à produção. Você vai atuar com soluções em .NET, garantindo segurança, escalabilidade e desempenho desde o desenho inicial.
+2026-12-08,2026-12-07,indeed,Pessoa Arquiteta de Software,Way2 Technology,"Remoto, Brazil",True,não informado,,,,,2026-12-07,https://br.indeed.com/viewjob?jk=e17f221c5daf5510,"A missão da pessoa que buscamos para ocupar a posição de Pessoa Arquiteta de Software é conduzir as decisões de arquitetura de novos projetos e produtos da Plataforma Integrada de Medição (PIM), da concepção à produção. Você vai atuar com soluções em .NET, garantindo segurança, escalabilidade e desempenho desde o desenho inicial.
 
 Você também vai conduzir a adoção de inteligência artificial no ciclo de desenvolvimento, estruturando e evoluindo o harness de engenharia que reúne contexto, ferramen"
-2026-12-07,2026-12-05,indeed,"CONSTRUA UMA CARREIRA INTERNACIONAL EM NEGÓCIOS, CIÊNCIA E TECNOLOGIA",Vertebrar,"Remoto, Brazil",True,não informado,5.0,6.0,BRL,hourly,2026-12-07,https://br.indeed.com/viewjob?jk=b12a042a7e87b99b,"*Não estamos apenas procurando vendedores. Estamos procurando pessoas com ambição profissional, capacidade de aprender e desejo de construir um futuro extraordinário.*
+2026-12-08,2026-12-07,indeed,"Fornecedor Tutor em Comunicação Empresarial, Produtividade Digital e IA",Dot Digital Group,"Remoto, Brazil",True,não informado,,,,,2026-12-07,https://br.indeed.com/viewjob?jk=92ce478a57c0f93a,"Buscamos um(a) profissional com experiência em comunicação empresarial, tecnologias digitais e inteligência artificial para atuar como tutor(a), acompanhando alunos, esclarecendo dúvidas e apoiando a aprendizagem de conteúdos relacionados à comunicação no ambiente profissional e ao uso de ferramentas digitais para otimização das atividades de trabalho.
+  
+  
+Procuramos alguém com conhecimento técnico na área, boa comunicação, capacidade didática e facilidade no uso de tecnologias educacionais pa"
+2026-12-08,2026-12-05,indeed,"CONSTRUA UMA CARREIRA INTERNACIONAL EM NEGÓCIOS, CIÊNCIA E TECNOLOGIA",Vertebrar,"Remoto, Brazil",True,não informado,5.0,6.0,BRL,hourly,2026-12-07,https://br.indeed.com/viewjob?jk=b12a042a7e87b99b,"*Não estamos apenas procurando vendedores. Estamos procurando pessoas com ambição profissional, capacidade de aprender e desejo de construir um futuro extraordinário.*
 
 Uma oportunidade diferente
 
 Digpatho está desenvolvendo um ambiente de negócios que integra ciência, tecnologia, inteligência artificial e serviços especializados para profissionais e instituições dos setores médico e veterinário. Buscamos incorporar colaboradores comerciais capazes de crescer com o projeto e contribuir para sua "
-2026-12-07,2026-12-07,indeed,"Fornecedor Tutor em Comunicação Empresarial, Produtividade Digital e IA",Dot Digital Group,"Remoto, Brazil",True,não informado,,,,,2026-12-07,https://br.indeed.com/viewjob?jk=92ce478a57c0f93a,"Buscamos um(a) profissional com experiência em comunicação empresarial, tecnologias digitais e inteligência artificial para atuar como tutor(a), acompanhando alunos, esclarecendo dúvidas e apoiando a aprendizagem de conteúdos relacionados à comunicação no ambiente profissional e ao uso de ferramentas digitais para otimização das atividades de trabalho.
-  
-  
-Procuramos alguém com conhecimento técnico na área, boa comunicação, capacidade didática e facilidade no uso de tecnologias educacionais pa"
-2026-12-07,2026-12-07,indeed,"[Job - 32666] Specialist, AWS Data Developer, Brasil",Ci&T,"Remoto, Brazil",True,não informado,,,,,2026-12-07,https://br.indeed.com/viewjob?jk=5dee6859ec090ebd,"Na CI&T , ajudamos grandes empresas a transformar o potencial da AI em impacto real nos negócios com AI Deployment, execução AI-native e tech-integrated business solutions.
+2026-12-08,2026-12-07,indeed,"[Job - 32666] Specialist, AWS Data Developer, Brasil",Ci&T,"Remoto, Brazil",True,não informado,,,,,2026-12-07,https://br.indeed.com/viewjob?jk=5dee6859ec090ebd,"Na CI&T , ajudamos grandes empresas a transformar o potencial da AI em impacto real nos negócios com AI Deployment, execução AI-native e tech-integrated business solutions.
 
 Com 30 anos de experiência em transformação tecnológica, aceleramos inovação com expertise em agentic SDLC, application modernization, Data & AI, martech e business strategy.
 
 Somos 8.000 CI&Ters em mais de 25 países, colaborando para construir soluções com impacto real. AI já faz parte da forma como trabalhamos, evoluímos e"
-2026-12-07,2026-12-07,indeed,Engenheiro Devops,Ituran,"Remoto, Brazil",True,não informado,,,,,2026-12-07,https://br.indeed.com/viewjob?jk=2397b86e310ce79f,"Há **mais de 25 anos no Brasil, a Ituran é uma empresa de referência mundial** **em tecnologia, telemetria avançada e mobilidade urbana**. Nosso propósito é proporcionar conforto, tranquilidade, segurança e inclusão por meio de soluções tecnológicas.
+2026-12-08,2026-12-07,indeed,Engenheiro Devops,Ituran,"Remoto, Brazil",True,não informado,,,,,2026-12-07,https://br.indeed.com/viewjob?jk=2397b86e310ce79f,"Há **mais de 25 anos no Brasil, a Ituran é uma empresa de referência mundial** **em tecnologia, telemetria avançada e mobilidade urbana**. Nosso propósito é proporcionar conforto, tranquilidade, segurança e inclusão por meio de soluções tecnológicas.
 
 **Confiança, empatia, encantamento, engajamento, inovação e integridade estão em nosso DNA.** Esses são os **Valores** que nos motivam diariamente a transformar a vida dos nossos colaboradores e clientes.
 
 Para nos ajudar a construir um mundo mais "
-2026-12-07,2026-12-07,gupy,"Desenvolvedor(a) Fullstack Pleno — Produto, IA e Automações",ValidareMED,"Remoto, Brasil",True,pleno,,,,,2026-12-07,https://vaga-ja.com/vagas/telemed-academy/desenvolvedora-fullstack-pleno-produto-ia-e-automacoes?jobBoardSource=gupy_portal,"Faixa salarial: R$ 6.000,00 a R$ 8.000,00
+2026-12-08,2026-12-08,glassdoor,Engenheiro Devops,Ituran Brasil,"Trabalho remoto, Brazil",True,não informado,,,,,2026-12-07,https://www.glassdoor.com.br/job-listing/j?jl=1010347213695,
+2026-12-08,2026-12-07,gupy,"Desenvolvedor(a) Fullstack Pleno — Produto, IA e Automações",ValidareMED,"Remoto, Brasil",True,pleno,,,,,2026-12-07,https://vaga-ja.com/vagas/telemed-academy/desenvolvedora-fullstack-pleno-produto-ia-e-automacoes?jobBoardSource=gupy_portal,"Faixa salarial: R$ 6.000,00 a R$ 8.000,00
 
-Sobre a ValidareMED
+Sobre a Validare
 
 A Validare ajuda médicos brasileiros a construir carreira na Europa por meio de educação e assessoria. Somos uma empresa pequena, em crescimento acelerado, e buscamos transformar a experiência dos clientes e o dia a dia do time com produtos digitais, inteligência artificial e automações.
 
 Sobre a oportunidade
 
-Esta será nossa primeira contratação de tecnologia e produto. Você trabalhará diretamente com o sócio responsável pela área,"
-2026-12-07,2026-12-02,linkedin,Node.js Software Engineer - Remote Work,BairesDev,Brazil,True,mid senior level,,,,,2026-12-07,https://www.linkedin.com/jobs/view/4498480362,"At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley.
-
-Our diverse 4,000+ team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide.
-
-When you apply for this position, you're taking the first step in a process that goes beyond the ordinary. We aim to align your passions and skills with our vacancies, s"
-2026-12-07,2026-12-07,linkedin,Desenvolvedor React Junior - Trabalho Remoto,BairesDev,Brazil,False,júnior,,,,,2026-12-07,https://www.linkedin.com/jobs/view/4498472619,
-2026-12-07,2026-12-07,linkedin,Desenvolvedor Back-End Pleno - Home Office,Jobgether,Brazil,False,pleno,,,,,2026-12-07,https://www.linkedin.com/jobs/view/4498083295,
-2026-12-07,2026-12-05,indeed,Software Engineer (DevOps / Infra),Looqbox,"Remoto, Brazil",True,não informado,,,,,2026-12-05,https://br.indeed.com/viewjob?jk=dce43a52573ea8bd,"O Looqbox é uma ferramenta de inteligência artificial que transforma os dados das empresas em ação.  
-  
-Como Software Engineer (DevOps / Infra), você será responsável por garantir que toda essa inteligência rode de forma estável, escalável e segura. Seu papel será evoluir nossa infraestrutura em cloud, construir e manter pipelines e ambientes e apoiar decisões técnicas que assegurem a performance e a confiabilidade da plataforma.  
-  
-Buscamos alguém apaixonado por tecnologia, com olhar para bo"
+Esta será nossa primeira contratação de tecnologia e produto. Você trabalhará diretamente com o sócio responsável pela área, pa"
+2026-12-08,2026-12-02,linkedin,Node.js Software Engineer - Remote Work,BairesDev,Brazil,True,não informado,,,,,2026-12-07,https://www.linkedin.com/jobs/view/4498480362,
+2026-12-08,2026-12-07,linkedin,Desenvolvedor React Junior - Trabalho Remoto,BairesDev,Brazil,False,júnior,,,,,2026-12-07,https://www.linkedin.com/jobs/view/4498472619,
