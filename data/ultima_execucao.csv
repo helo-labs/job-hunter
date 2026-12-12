@@ -1,74 +1,109 @@
 data_coleta,primeira_vez,site,titulo,empresa,local,remoto,nivel_detectado,salario_min,salario_max,moeda,intervalo_salario,data_publicacao,link,descricao_curta
-2026-12-11,2026-12-09,linkedin,CIENTISTA DE DADOS JÚNIOR - 100% HOME OFFICE,THS Tecnologia,"Brasília, Federal District, Brazil",False,júnior,,,,,2026-12-09,https://www.linkedin.com/jobs/view/4500229925,
-2026-12-11,2026-12-11,indeed,Desenvolvedor Dynamics 365 CRM Pleno - 100% remota,CashMe,"Remoto, Brazil",True,pleno,,,,,2026-12-10,https://br.indeed.com/viewjob?jk=ea7264b23bf5abe5,"**Desenvolvedor Dynamics 365 CRM Junior - 100% remota**
+2026-12-12,2026-12-09,linkedin,CIENTISTA DE DADOS JÚNIOR - 100% HOME OFFICE,THS Tecnologia,"Brasília, Federal District, Brazil",False,júnior,10001.0,15000.0,R$,monthly,2026-12-09,https://www.linkedin.com/jobs/view/4500229925,"Realizar análises descritivas, preditivas e prescritivas;
+  
+  
+Pesquisar e desenvolver modelos estatísticos e novas técnicas analíticas;
+  
+  
+Manipular e extrair informações de grandes volumes de dados, provenientes de diferentes fontes e formatos;
+  
+  
+Apresentar resultados analíticos que respondam às necessidades da equipe;
+  
+  
+Construir e analisar relatórios estatísticos;
+  
+  
+Automatizar análises recorrentes. Experiência na área de Dados;
+  
+  
+Experiência com programação e pacotes est"
+2026-12-12,2026-12-11,indeed,Desenvolvedor Dynamics 365 CRM Pleno - 100% remota,CashMe,"Remoto, Brazil",True,pleno,,,,,2026-12-10,https://br.indeed.com/viewjob?jk=ea7264b23bf5abe5,"**Desenvolvedor Dynamics 365 CRM Junior - 100% remota**
 
 Estamos buscando um(a) **Desenvolvedor(a) Dynamics 365 CRM Junior** para atuar em modelo **100% remoto**. O objetivo é apoiar a equipe na implementação de soluções funcionais no ecossistema Microsoft, contribuindo para a expansão dos produtos financeiros da CashMe. Buscamos uma pessoa com interesse em tecnologia, que esteja disposta a aprender e desenvolver suas habilidades, preferencialmente com alguma noção de C# e APIs.
 
 **Como Desenvol"
-2026-12-11,2026-12-09,linkedin,Analista de Machine Learning - Remote Work | REF#308300,BairesDev,"Minas Gerais, Brazil",True,não informado,,,,,2026-12-09,https://www.linkedin.com/jobs/view/4487024248,
-2026-12-11,2026-12-11,linkedin,Full Stack AI Engineer - Go & TypeScript - Remote - Latin America,FullStack,"Manaus, Amazonas, Brazil",True,associate,,,,,2026-12-10,https://www.linkedin.com/jobs/view/4492228666,"**About FullStack**
+2026-12-12,2026-12-12,linkedin,Full Stack Engineer - Python & React - Remote - Latin America,FullStack,"Manaus, Amazonas, Brazil",True,não informado,,,,,2026-12-11,https://www.linkedin.com/jobs/view/4501388740,
+2026-12-12,2026-12-11,linkedin,Full Stack AI Engineer - Go & TypeScript - Remote - Latin America,FullStack,"Manaus, Amazonas, Brazil",True,associate,,,,,2026-12-10,https://www.linkedin.com/jobs/view/4492228666,"**About FullStack**
 FullStack is your AI-native engineering partner, built to turn AI capability into certainty. Most companies can demo AI; few can get it to production and prove what it produced. We close that gap with three capabilities, AI built into your products from the start, elite vetted talent who apply it, and transparent execution that shows value every step of the way. With now over 600 customers in North America, FullStack is one integrated partner for all your AI engineering needs"
-2026-12-11,2026-12-11,linkedin,AI Engineer | PL (Remote),Compass UOL,Brazil,True,pleno,,,,,2026-12-09,https://www.linkedin.com/jobs/view/4500478019,
-2026-12-11,2026-12-11,linkedin,AI Engineer | PL (Remote),AI/R,Brazil,True,pleno,,,,,2026-12-09,https://www.linkedin.com/jobs/view/4500477836,"Descrição da vaga
-  
-  
-Responsabilidades e atribuições
-  
+2026-12-12,2026-12-11,linkedin,AI Engineer | PL (Remote),Compass UOL,Brazil,True,pleno,,,,,2026-12-09,https://www.linkedin.com/jobs/view/4500478019,
+2026-12-12,2026-12-11,linkedin,AI Engineer | PL (Remote),AI/R,Brazil,True,pleno,,,,,2026-12-09,https://www.linkedin.com/jobs/view/4500477836,
+2026-12-12,2026-12-05,linkedin,Full-stack Python AI Engineer - Remote Work,BairesDev,"Minas Gerais, Brazil",True,mid senior level,,,,,2026-12-09,https://www.linkedin.com/jobs/view/4499349772,"At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley.
+
+Our diverse 4,000+ team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide.
+
+When you apply for this position, you're taking the first step in a process that goes beyond the ordinary. We aim to align your passions and skills with our vacancies, s"
+2026-12-12,2026-12-02,linkedin,AI Engineer - Remote Work,INDI Staffing Services,"Rio de Janeiro, Brazil",True,mid senior level,,,,,2026-12-09,https://www.linkedin.com/jobs/view/4500263978,"At INDI, we're passionate about empowering individuals and businesses worldwide. Our cutting-edge recruiters connect leading companies with top talent, fostering a dynamic environment where innovation thrives. Join us in shaping the future of work.
+
+Overview of the role
+
+The AI Engineer will build and deploy AI-powered applications using model APIs and orchestration frameworks. This role focuses on integrating artificial intelligence into existing workflows, ensuring generative models deliver me"
+2026-12-12,2026-12-12,indeed,Analista de Segurança de IA,MJV Innovation,"Remoto, Brazil",True,não informado,,,,,2026-12-11,https://br.indeed.com/viewjob?jk=caeae3974036398a,"**Descrição da Vaga:**  
+Buscamos uma pessoa **Analista de Segurança de IA** para proteger aplicações, modelos, agentes, dados e fluxos de trabalho baseados em Inteligência Artificial e IA Generativa em produção. Você atuará junto a Arquitetos(as) de IA, Engenheiros(as) de IA, Engenharia de Software, Dados e Governança/Jurídico para identificar ameaças específicas de IA, implementar controles preventivos e detectivos e garantir conformidade sem travar a velocidade de entrega.
+
   
 
-* Propor melhorias ou modernização na arquitetura de solução (Azure & AWS);
-* Responsável por projetar, desenvolver e implantar soluções de inteligência artificial em escala, combinando expertise em LLMs, LLMops e arquiteturas de IA generativa para entregar aplicações robustas, seguras e integradas ao ecossistema tecnológico da organização.
-* Trabalhar com frameworks como LangChain, LangFlow, n8n;
-* Utilização de plataformas cloud co"
-2026-12-11,2026-12-09,linkedin,Generative AI Engineer (RAG) - Remote Work | REF#312451,BairesDev,Brazil,True,associate,,,,,2026-12-08,https://www.linkedin.com/jobs/view/4500077818,"At BairesDev®, we've been building technology projects for over 17 years, for clients that range from Google to the most innovative startups in Silicon Valley.
+**Responsabili"
+2026-12-12,2026-12-12,indeed,AI Full-Stack Engineer (Platform team),Improvado,"Remoto, Brazil",True,não informado,,,,,2026-12-11,https://br.indeed.com/viewjob?jk=78075ec16a4919e2,"**Job Overview**
+
+The Full-Stack Developer will join a small, AI-focused team at Improvado, working on core product features and AI agents within a complex, data-intensive marketing analytics SaaS platform. This role involves building and maintaining both backend and frontend components, improving system architecture for scalability and performance, and delivering reliable solutions that handle large volumes of data.
+
+The position offers strong ownership and high impact: you will influence techn"
+2026-12-12,2026-12-12,indeed,Pessoa Engenheira de IA,MJV Innovation,"Remoto, Brazil",True,não informado,,,,,2026-12-11,https://br.indeed.com/viewjob?jk=48b6896e425ee207,"**De****scrição da Vaga:**  
+Buscamos uma **Pessoa Engenheira de IA** para construir, integrar e operar aplicações e serviços baseados em Inteligência Artificial e IA Generativa em produção. Você trabalhará próximo a Arquitetos(as) de IA, Cientistas/Engenheiros(as) de Dados, Engenharia de Software e Produto para transformar protótipos em sistemas confiáveis, rápidos, testáveis e fáceis de manter.
+
+**Responsabilidades:**
+
   
+
+* **Desenvolvimento de aplicações de IA:** Implementar e manter serviço"
+2026-12-12,2026-12-12,indeed,Pessoa Arquiteta de IA,MJV Innovation,"Remoto, Brazil",True,não informado,,,,,2026-12-11,https://br.indeed.com/viewjob?jk=bde41b51523a30f5,"**Descrição da Vaga:**  
+Buscamos uma **Pessoa Arquiteta de IA** para liderar o desenho, a governança e a evolução das soluções de Inteligência Artificial e IA Generativa da empresa. Você atuará na interseção entre estratégia de negócio, engenharia de software e ciência de dados, garantindo arquiteturas seguras, escaláveis, auditáveis e com controle de custo e latência em produção.
+
+**Responsabilidades:**
+
   
-Our team of 4,000+ people, the Top 1% of tech talent, works 100% remotely from all over the world.
+
+* **Arquitetura e soluções de IA:** Desenhar arquiteturas de ponta a ponta para casos "
+2026-12-12,2026-12-12,indeed,Product Manager de IA,MJV Innovation,"Remoto, Brazil",True,não informado,,,,,2026-12-11,https://br.indeed.com/viewjob?jk=765895a5dd6723c1,"**Descrição da Vaga:**  
+Buscamos um(a) **Product Manager de IA** para liderar a descoberta, definição, priorização e evolução de produtos e funcionalidades baseadas em Inteligência Artificial e IA Generativa. Você trabalhará próximo a Arquitetos(as) de IA, Engenheiros(as) de IA, Cientistas/Engenheiros(as) de Dados, UX/Design, Segurança e áreas de negócio para transformar problemas reais em soluções úteis, confiáveis e com retorno mensurável.
+
+**Responsabilidades:**
+
   
-  
-Apply once and you'll be considered for this role and for every new one that fits your profile.
-  
-  
-Generative AI Engineer (RAG) at BairesDev
-  
-  
-As a Generative AI Engineer specializing in RAG, you will design and implement "
-2026-12-11,2026-12-11,linkedin,Agentic AI Engineer - Remote Work | REF#312374,BairesDev,Brazil,True,não informado,,,,,2026-12-08,https://www.linkedin.com/jobs/view/4500095205,
-2026-12-11,2026-12-11,indeed,AI Engineer | PL (Remote),AIR COMPANY,"Remoto, Brazil",True,pleno,,,,,2026-12-11,https://br.indeed.com/viewjob?jk=8c39ca2ac60acbb2,"**SOMOS A AI/R, ESPECIALISTAS EM AGENTIC AI**
+
+* **Estratégia e descobe"
+2026-12-12,2026-12-11,indeed,AI Engineer | PL (Remote),AIR COMPANY,"Remoto, Brazil",True,pleno,,,,,2026-12-11,https://br.indeed.com/viewjob?jk=8c39ca2ac60acbb2,"**SOMOS A AI/R, ESPECIALISTAS EM AGENTIC AI**
 
 A AI/R é uma empresa de tecnologia que leva Agentic AI para o centro das operações de grandes players do mercado. Somos mais de 5.000 profissionais e unimos profundidade técnica e estratégia de negócio para entregar resultados mensuráveis em mais de 16 setores.
 
 Aqui, desenvolvimento faz parte do trabalho de todo dia. Cada profissional tem acesso a trilhas de aprendizado, certificações pagas pela empresa, mentoria e oportunidades de carreira interna"
-2026-12-11,2026-12-11,indeed,AI Platform Architect,EPAM Systems,"Remoto, Brazil",True,não informado,,,,,2026-12-10,https://br.indeed.com/viewjob?jk=5b22b1f411c14564,"We are seeking an experienced **AI Platform Architect** to support a global information services provider in the property data and analytics space, helping shape and lead the technical direction of an enterprise AI platform during a large-scale AI transformation.
-
-In this role, you will define the architecture for critical components such as the AI Gateway, observability stack, and evaluation framework, ensuring the platform is reliable, scalable, and secure as it sits in the path of every LLM c"
-2026-12-11,2026-12-09,indeed,Desenvolvedor Full Stack – Agentes LLM / AI,EcommIT,"Remoto, Brazil",True,não informado,,,,,2026-12-09,https://br.indeed.com/viewjob?jk=21de4d35d0208fcb,"**Desenvolvedor Full Stack – Agentes LLM / AI | PJ | Remoto**
-
-A ecomm|it está em busca de **Desenvolvedores Full Stack – Agentes LLM / AI**, em nível Sênior ou Especialista, para atuar em um projeto estratégico voltado ao desenvolvimento de soluções de Inteligência Artificial, agentes LLM e integração de tecnologias avançadas.
-
-Esta é uma excelente oportunidade para profissionais que desejam atuar com tecnologias inovadoras, contribuindo para a construção de soluções inteligentes, arquiteturas "
-2026-12-11,2026-12-09,indeed,AI Product Manager,QuinStreet,"Remoto, Brazil",True,não informado,,,,,2026-12-09,https://br.indeed.com/viewjob?jk=b8bdfb282629f707,"**Powering Performance Marketplaces in Digital Media**
+2026-12-12,2026-12-09,indeed,AI Product Manager,QuinStreet,"Remoto, Brazil",True,não informado,,,,,2026-12-09,https://br.indeed.com/viewjob?jk=b8bdfb282629f707,"**Powering Performance Marketplaces in Digital Media**
 
 QuinStreet is a pioneer in powering decentralized online **marketplaces that match searchers and ""research and compare"" consumers with brands**. We run these virtual- and private-label marketplaces in one of the nation's largest media networks.
 
 Our industry leading segmentation and AI-driven **matching technologies help consumers find better solutions and brands faster.** They allow brands to target and reach in-market customer prospects w"
-2026-12-11,2026-12-09,indeed,"Solutions Engineer, LATAM",GLEAN,"Remoto, Brazil",True,não informado,,,,,2026-12-09,https://br.indeed.com/viewjob?jk=a4f104d6fe64e1f6,"**About Glean:**
+2026-12-12,2026-12-12,indeed,Product Builder Specialist | IA & Business Systems,Skeelo,"Remoto, Brazil",True,não informado,,,,,2026-12-11,https://br.indeed.com/viewjob?jk=fe8bf87713ad1059,"**SKEELO: EMBARQUE NA JORNADA QUE COLOCA A LEITURA NO CENTRO DE TUDO.**
 
-Glean is the Work AI platform that helps everyone work smarter with AI. What began as the industry's most advanced enterprise search has evolved into a full-scale Work AI ecosystem, powering intelligent Search, an AI Assistant, and scalable AI agents on one secure, open platform. With over 100 enterprise SaaS connectors, flexible LLM choice, and robust APIs, Glean gives organizations the infrastructure to govern, scale, and customize AI across their entire business - without ve"
-2026-12-11,2026-12-09,indeed,Engenheiro de Software (Node.js/TypeScript) | Perfil Forward Deployed | IA agêntica,ENVOLTI SISTEMAS DE INFORMACAOENVOLTI SISTEMAS DE INFORMACAO,"Remoto, Brazil",True,não informado,,,,,2026-12-08,https://br.indeed.com/viewjob?jk=63a782803658d392,"Buscamos um Engenheiro de Software com base técnica sólida para desenvolver e integrar soluções, trabalhando próximo às áreas de negócio do cliente e realizando entregas em ciclos curtos. Esse profissional utilizará agentes de IA para apoiar a escrita de código, sendo responsável pela especificação, revisão, validação e operação das soluções em produção.
+**QUEM SOMOS**
 
-**Responsabilidades:**
+O Skeelo é uma plataforma digital de leitura que conecta pessoas a e-books, audiobooks e minibooks em uma experiência acessível e personalizada. Desde 2019, usamos a tecnologia como um meio para democratizar o acesso à leitura e ampliar seu impacto no desenvolvimento das pessoas.
 
-* Compreender as necessidades do negócio e transformá-las em especificações que possam ser executadas por agentes de c"
-2026-12-11,2026-12-11,indeed,Estágio em Qualidade (QA) - Vaga afirmativa para pessoas negras,WayCarbon,"Remoto, Brazil",True,estágio,1750.0,1750.0,BRL,monthly,2026-12-10,https://br.indeed.com/viewjob?jk=8400e48d20659de7,"Na WayCarbon, atuamos para catalisar globalmente a transição justa e resiliente para uma economia Net-Zero. Somos referência nacional e latino-americana em consultoria e no desenvolvimento de soluções de tecnologia e inovação para a sustentabilidade.
+Acreditamos que ler vai além do lazer: é uma ferramenta poderosa para expandir repertórios, fortalecer o pensamento crítico e imp"
+2026-12-12,2026-12-12,indeed,[Job 33028] [MID AI Engineer] Foco em Criação e Orquestração de Agentes (Agentic SDLC),Ci&T,"Remoto, Brazil",True,pleno,,,,,2026-12-11,https://br.indeed.com/viewjob?jk=eca2a7eee24f9f74,"Na CI&T , ajudamos grandes empresas a transformar o potencial da AI em impacto real nos negócios com AI Deployment, execução AI-native e tech-integrated business solutions.
+
+Com 30 anos de experiência em transformação tecnológica, aceleramos inovação com expertise em agentic SDLC, application modernization, Data & AI, martech e business strategy.
+
+Somos 8.000 CI&Ters em mais de 25 países, colaborando para construir soluções com impacto real. AI já faz parte da forma como trabalhamos, evoluímos e"
+2026-12-12,2026-12-11,indeed,Estágio em Qualidade (QA) - Vaga afirmativa para pessoas negras,WayCarbon,"Remoto, Brazil",True,estágio,1750.0,1750.0,BRL,monthly,2026-12-10,https://br.indeed.com/viewjob?jk=8400e48d20659de7,"Na WayCarbon, atuamos para catalisar globalmente a transição justa e resiliente para uma economia Net-Zero. Somos referência nacional e latino-americana em consultoria e no desenvolvimento de soluções de tecnologia e inovação para a sustentabilidade.
 
 Somos movidos pelo propósito de impactar positivamente a sociedade e acreditamos que **diferentes experiências, histórias e perspectivas fortalecem nossas relações e contribuem para soluções mais inovadoras e inclusivas.**
 
 Como parte do nosso comp"
-2026-12-11,2026-12-09,indeed,Analista de Cibersegurança Pleno (Blue Team),ASAAS,"Remoto, Brazil",True,pleno,,,,,2026-12-10,https://br.indeed.com/viewjob?jk=bb6a9f4a25fb143d,"Se você tem paixão por inovação e busca trabalhar em um ambiente ágil, colaborativo e desafiador, esta pode ser a sua oportunidade!
+2026-12-12,2026-12-09,indeed,Analista de Cibersegurança Pleno (Blue Team),ASAAS,"Remoto, Brazil",True,pleno,,,,,2026-12-10,https://br.indeed.com/viewjob?jk=bb6a9f4a25fb143d,"Se você tem paixão por inovação e busca trabalhar em um ambiente ágil, colaborativo e desafiador, esta pode ser a sua oportunidade!
 
 Nosso **time de Cibersegurança** busca uma pessoa analítica, organizada e com autonomia para integrar o **Blue Team** como **Pleno**. O time previne e responde a ameaças cibernéticas para proteger a operação e os dados do Asaas e de seus clientes. Neste papel, você vai conduzir incidentes de segurança e investigações, administrar controles de proteção de endpoints,"
-2026-12-11,2026-12-09,indeed,Devops Pleno - 100% Remota - São Paulo,Vivo (Telefônica Brasil),"Remoto, Brazil",True,pleno,,,,,2026-12-09,https://br.indeed.com/viewjob?jk=97db56a708fff006,"VP Engenharia e Serviços ao Cliente
+2026-12-12,2026-12-09,indeed,Devops Pleno - 100% Remota - São Paulo,Vivo (Telefônica Brasil),"Remoto, Brazil",True,pleno,,,,,2026-12-09,https://br.indeed.com/viewjob?jk=97db56a708fff006,"VP Engenharia e Serviços ao Cliente
 
 Diretoria: Transformação de Redes
 
@@ -77,7 +112,7 @@ Local de Trabalho: São Paulo
 Para que o cliente tenha uma melhor experiência com os nossos serviços, temos o time de Transformação Digital na VP de Engenharia e Serviços ao Cliente. A equipe de Engenharia tem a missão de buscar novas tecnologias, planejar a rede da telefônica e buscar a expansão tecnológica dos nossos produtos e da nossa rede.
 
 É o time de DEVOPS de Redes atua nos projetos de transformação digital atuando n"
-2026-12-11,2026-12-11,indeed,[POS e Meios de Pagamento] Quality Assurance Engineer - Pleno,Stone - LinkedIn,"Remoto, Brazil",True,pleno,,,,,2026-12-09,https://br.indeed.com/viewjob?jk=9a2d256fffffee3e,"**Sobre a Stone:**
+2026-12-12,2026-12-11,indeed,[POS e Meios de Pagamento] Quality Assurance Engineer - Pleno,Stone - LinkedIn,"Remoto, Brazil",True,pleno,,,,,2026-12-09,https://br.indeed.com/viewjob?jk=9a2d256fffffee3e,"**Sobre a Stone:**
 ------------------
 
 Somos muito mais do que uma empresa de maquininhas! A Stone é uma empresa de tecnologia e serviços financeiros focada no(a) cliente.
@@ -85,25 +120,9 @@ Somos muito mais do que uma empresa de maquininhas! A Stone é uma empresa de te
 Nascemos com o propósito de ser protagonistas na transformação da indústria de pagamentos, servindo o(a) empreendedor(a) brasileiro(a) e transformando seus sonhos em resultados.
 
 Somos a maior empresa independente de meios de pagamentos do Brasil, com mais de quinze mil pessoas espalhadas pelas cinco regiões do país, em um ce"
-2026-12-11,2026-12-09,linkedin,"Junior Software Engineer with Accounting Experience (Brazil)
-Brazil, Remote",Sezzle LA,Brazil,True,júnior,,,,,2026-12-09,https://www.linkedin.com/jobs/view/4500439071,
-2026-12-11,2026-12-09,linkedin,Node.js Software Engineer - Remote Work | REF#308196,BairesDev,Brazil,True,não informado,,,,,2026-12-08,https://www.linkedin.com/jobs/view/4500096082,
-2026-12-11,2026-12-11,linkedin,Node Fullstack Developer - Remote Work | REF#305589,BairesDev,"Santa Catarina, Brazil",True,entry level,,,,,2026-12-08,https://www.linkedin.com/jobs/view/4500075875,"At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley.
-  
-  
-Our diverse 4,000+ team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide.
-  
-  
-When you apply for this position, you're taking the first step in a process that goes beyond the ordinary. We aim to align your passions and skills with our va"
-2026-12-11,2026-12-04,linkedin,AI Engineer (RAG) - Remote Work | REF#299954,BairesDev,Brazil,True,mid senior level,,,,,2026-12-09,https://www.linkedin.com/jobs/view/4497036509,"At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley.
-  
-  
-Our diverse 4,000+ team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide.
-  
-  
-When you apply for this position, you're taking the first step in a process that goes beyond the ordinary. We aim to align your passions and skills with our va"
-2026-12-11,2026-12-02,linkedin,AI Engineer - Remote Work,INDI Staffing Services,"São Paulo, Brazil",True,mid senior level,,,,,2026-12-09,https://www.linkedin.com/jobs/view/4500262980,"At INDI, we're passionate about empowering individuals and businesses worldwide. Our cutting-edge recruiters connect leading companies with top talent, fostering a dynamic environment where innovation thrives. Join us in shaping the future of work.
-
-Overview of the role
-
-The AI Engineer will build and deploy AI-powered applications using model APIs and orchestration frameworks. This role focuses on integrating artificial intelligence into existing workflows, ensuring generative models deliver me"
+2026-12-12,2026-12-12,linkedin,Forward Deployed Engineer (AI) - Remote Work,BairesDev,"Salvador, Bahia, Brazil",True,não informado,,,,,2026-12-09,https://www.linkedin.com/jobs/view/4499397990,
+2026-12-12,2026-12-09,linkedin,"Junior Software Engineer with Accounting Experience (Brazil)
+Brazil, Remote",Sezzle LA,Brazil,True,júnior,,,,,2026-12-09,https://www.linkedin.com/jobs/view/4500439071,"**The salary range for this role is $1,500 - $4,000 per month (Gross in USD)**
+**About Sezzle**
+With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interest-free installment plans that make shopping smarter and more accessible. We’re not just transforming payments; we’re redefining how people discover, interact with, and purchase the things they love while driving real impact on me"
+2026-12-12,2026-12-12,linkedin,AI Benchmark Engineer | Native Language Specialist - Portuguese (Brazil) - Remote,LILT AI,Brazil,True,não informado,,,,,2026-12-10,https://www.linkedin.com/jobs/view/4498733664,
