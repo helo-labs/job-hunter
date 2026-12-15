@@ -1,98 +1,88 @@
 data_coleta,primeira_vez,site,titulo,empresa,local,remoto,nivel_detectado,salario_min,salario_max,moeda,intervalo_salario,data_publicacao,link,descricao_curta
-2026-12-13,2026-12-13,linkedin,Junior Forward Deployed AI Engineer - AI/ML & Data Track - Remote - Latin America,FullStack,"Recife, Pernambuco, Brazil",True,júnior,,,,,2026-12-12,https://www.linkedin.com/jobs/view/4493232094,
-2026-12-13,2026-12-13,linkedin,Junior Forward Deployed AI Engineer - Application Engineering - Remote - Latin America,FullStack,"Manaus, Amazonas, Brazil",True,júnior,,,,,2026-12-12,https://www.linkedin.com/jobs/view/4493225271,
-2026-12-13,2026-12-13,linkedin,Engenheiro de IA Generativa (REMOTO),Softtek,Brazil,False,não informado,,,,,2026-12-13,https://www.linkedin.com/jobs/view/4499921688,
-2026-12-13,2026-12-13,linkedin,"AI/ML Engineer, Internal Platforms (Remote)",Crewlia,Brazil,True,entry level,,,,,2026-12-12,https://www.linkedin.com/jobs/view/4501724622,"Role: AI/ML Engineer, Internal Platforms
-  
-  
-Location: Remote (eligible applicants in supported countries)
-  
-  
-Type: Full Time
-  
-  
-**Overview**
-Build and improve an AI recruiting agent using modern LLMs, reliable backend services, and practical experimentation. The listed base salary range is $130,000 $160,000 USD. The source also lists equity eligibility, possible performance-based bonuses under company policy, and benefits including health-insurance premium reimbursement, paid time off, "
-2026-12-13,2026-12-13,linkedin,Forward Deployed Engineer (Remote),Crewlia,Brazil,True,entry level,,,,,2026-12-12,https://www.linkedin.com/jobs/view/4501707243,"Role: Forward Deployed Engineer
-  
-  
-Location: Remote, Travel Required
-  
-  
-Type: Full Time
-  
-  
-**Overview**
-Work directly with AI labs and enterprise partners to turn complex research questions into reliable applied-AI systems. You will combine hands-on engineering, data intelligence, ML infrastructure, and partner collaboration. The listed base salary range is $180,000-$250,000 USD.
-  
-  
-Role Responsibilities
-  
-  
+2026-12-15,2026-12-02,linkedin,AI Engineer (Agents) - Remote Work,BairesDev,Brazil,True,não informado,,,,,2026-12-14,https://www.linkedin.com/jobs/view/4501249052,
+2026-12-15,2026-12-15,linkedin,Agentic AI Engineer - Remote Work,BairesDev,Brazil,True,não informado,,,,,2026-12-14,https://www.linkedin.com/jobs/view/4501248113,
+2026-12-15,2026-12-13,linkedin,Junior Forward Deployed AI Engineer - AI/ML & Data Track - Remote - Latin America,FullStack,"Manaus, Amazonas, Brazil",True,júnior,,,,,2026-12-12,https://www.linkedin.com/jobs/view/4493217970,"**About FullStack**
+FullStack is your AI-native engineering partner, built to turn AI capability into certainty. Most companies can demo AI; few can get it to production and prove what it produced. We close that gap with three capabilities, AI built into your products from the start, elite vetted talent who apply it, and transparent execution that shows value every step of the way. With now over 600 customers in North America, FullStack is one integrated partner for all your AI engineering needs"
+2026-12-15,2026-12-15,indeed,AI Engineer (Generative AI & LLMOps) | MID | (Remote),AIR COMPANY,"Remoto, Brazil",True,pleno,,,,,2026-12-15,https://br.indeed.com/viewjob?jk=a2486b324e992f63,"**SOMOS A AI/R, ESPECIALISTAS EM AGENTIC AI**
 
-* Partner with AI labs and enterprises to define research goals and techn"
-2026-12-13,2026-12-12,indeed,Analista de Segurança de IA,MJV Innovation,"Remoto, Brazil",True,não informado,,,,,2026-12-11,https://br.indeed.com/viewjob?jk=caeae3974036398a,"**Descrição da Vaga:**  
-Buscamos uma pessoa **Analista de Segurança de IA** para proteger aplicações, modelos, agentes, dados e fluxos de trabalho baseados em Inteligência Artificial e IA Generativa em produção. Você atuará junto a Arquitetos(as) de IA, Engenheiros(as) de IA, Engenharia de Software, Dados e Governança/Jurídico para identificar ameaças específicas de IA, implementar controles preventivos e detectivos e garantir conformidade sem travar a velocidade de entrega.
+A AI/R é uma empresa de tecnologia que leva Agentic AI para o centro das operações de grandes players do mercado. Somos mais de 5.000 profissionais e unimos profundidade técnica e estratégia de negócio para entregar resultados mensuráveis em mais de 16 setores.
 
+Aqui, desenvolvimento faz parte do trabalho de todo dia. Cada profissional tem acesso a trilhas de aprendizado, certificações pagas pela empresa, mentoria e oportunidades de carreira interna"
+2026-12-15,2026-12-15,indeed,3805: Desenvolvedor(a) Contractor – Builder: Equipe de Suporte à Entrega de Soluções em IA,Mazzatech,"Remoto, Brazil",True,não informado,,,,,2026-12-14,https://br.indeed.com/viewjob?jk=14f16527e2f5a8b8,"Principais responsabilidades
   
-
-**Responsabili"
-2026-12-13,2026-12-12,indeed,AI Full-Stack Engineer (Platform team),Improvado,"Remoto, Brazil",True,não informado,,,,,2026-12-11,https://br.indeed.com/viewjob?jk=78075ec16a4919e2,"**Job Overview**
-
-The Full-Stack Developer will join a small, AI-focused team at Improvado, working on core product features and AI agents within a complex, data-intensive marketing analytics SaaS platform. This role involves building and maintaining both backend and frontend components, improving system architecture for scalability and performance, and delivering reliable solutions that handle large volumes of data.
-
-The position offers strong ownership and high impact: you will influence techn"
-2026-12-13,2026-12-12,indeed,Pessoa Engenheira de IA,MJV Innovation,"Remoto, Brazil",True,não informado,,,,,2026-12-11,https://br.indeed.com/viewjob?jk=48b6896e425ee207,"**De****scrição da Vaga:**  
-Buscamos uma **Pessoa Engenheira de IA** para construir, integrar e operar aplicações e serviços baseados em Inteligência Artificial e IA Generativa em produção. Você trabalhará próximo a Arquitetos(as) de IA, Cientistas/Engenheiros(as) de Dados, Engenharia de Software e Produto para transformar protótipos em sistemas confiáveis, rápidos, testáveis e fáceis de manter.
-
-**Responsabilidades:**
-
+Desenvolver soluções de IA e automação para as áreas Jurídica e de Recursos Humanos, utilizando a plataforma central da empresa, por exemplo, o ambiente sandbox do GCP, o AI Gateway e o Google Workspace.
   
+Integrar sistemas corporativos quando necessário para atender aos casos de uso, como Workday, Greenhouse, Peakon e Salesforce.
+  
+Trabalhar em conjunto com os stakeholders de cada área para compreender os problemas, definir o escopo das soluções e estabelecer p"
+2026-12-15,2026-12-15,indeed,AI Solution Architect (Remote),AIR COMPANY,"Remoto, Brazil",True,não informado,,,,,2026-12-14,https://br.indeed.com/viewjob?jk=9e0e6c31cf2c375b,"**SOMOS A AI/R, ESPECIALISTAS EM AGENTIC AI**
 
-* **Desenvolvimento de aplicações de IA:** Implementar e manter serviço"
-2026-12-13,2026-12-12,indeed,Pessoa Arquiteta de IA,MJV Innovation,"Remoto, Brazil",True,não informado,,,,,2026-12-11,https://br.indeed.com/viewjob?jk=bde41b51523a30f5,"**Descrição da Vaga:**  
-Buscamos uma **Pessoa Arquiteta de IA** para liderar o desenho, a governança e a evolução das soluções de Inteligência Artificial e IA Generativa da empresa. Você atuará na interseção entre estratégia de negócio, engenharia de software e ciência de dados, garantindo arquiteturas seguras, escaláveis, auditáveis e com controle de custo e latência em produção.
+A AI/R é uma empresa de tecnologia que leva Agentic AI para o centro das operações de grandes players do mercado. Somos mais de 5.000 profissionais e unimos profundidade técnica e estratégia de negócio para entregar resultados mensuráveis em mais de 16 setores.
 
-**Responsabilidades:**
+Aqui, desenvolvimento faz parte do trabalho de todo dia. Cada profissional tem acesso a trilhas de aprendizado, certificações pagas pela empresa, mentoria e oportunidades de carreira interna"
+2026-12-15,2026-12-13,linkedin,Junior Forward Deployed AI Engineer - Application Engineering - Remote - Latin America,FullStack,"Manaus, Amazonas, Brazil",True,júnior,,,,,2026-12-12,https://www.linkedin.com/jobs/view/4493225271,"**About FullStack**
+FullStack is your AI-native engineering partner, built to turn AI capability into certainty. Most companies can demo AI; few can get it to production and prove what it produced. We close that gap with three capabilities, AI built into your products from the start, elite vetted talent who apply it, and transparent execution that shows value every step of the way. With now over 600 customers in North America, FullStack is one integrated partner for all your AI engineering needs"
+2026-12-15,2026-12-15,indeed,Product Designer (foco em IA e Inovação),Clicksign,"Remoto, Brazil",True,não informado,,,,,2026-12-15,https://br.indeed.com/viewjob?jk=7042f313c36e24a7,"**Sobre a Clicksign**
 
-  
+Somos uma empresa brasileira líder em assinaturas eletrônicas. Em essência, facilitamos relações entre pessoas e empresas no ambiente digital. Por trás da nossa tecnologia de ponta e foco em segurança, temos a missão de fazer o mundo crescer, tornando as relações digitais cada vez mais inteligentes.
 
-* **Arquitetura e soluções de IA:** Desenhar arquiteturas de ponta a ponta para casos "
-2026-12-13,2026-12-12,indeed,Product Manager de IA,MJV Innovation,"Remoto, Brazil",True,não informado,,,,,2026-12-11,https://br.indeed.com/viewjob?jk=765895a5dd6723c1,"**Descrição da Vaga:**  
-Buscamos um(a) **Product Manager de IA** para liderar a descoberta, definição, priorização e evolução de produtos e funcionalidades baseadas em Inteligência Artificial e IA Generativa. Você trabalhará próximo a Arquitetos(as) de IA, Engenheiros(as) de IA, Cientistas/Engenheiros(as) de Dados, UX/Design, Segurança e áreas de negócio para transformar problemas reais em soluções úteis, confiáveis e com retorno mensurável.
+**Como trabalhamos:**
 
-**Responsabilidades:**
+Nossa essência é o Trust. Trabalhamos com foco, ritmo, comunicação clara e dados para nos apoiar. Trabalhamos com capricho; colocamos cuidado e qualidad"
+2026-12-15,2026-12-15,indeed,Analista de Qualidade de Software Pleno (Com IA),Insi,"Remoto, Brazil",True,pleno,,,,,2026-12-14,https://br.indeed.com/viewjob?jk=3c134a5342f47b46,"**O que buscamos?**
 
-  
+**Atribuições principais:**
 
-* **Estratégia e descobe"
-2026-12-13,2026-12-12,indeed,Product Builder Specialist | IA & Business Systems,Skeelo,"Remoto, Brazil",True,não informado,,,,,2026-12-11,https://br.indeed.com/viewjob?jk=fe8bf87713ad1059,"**SKEELO: EMBARQUE NA JORNADA QUE COLOCA A LEITURA NO CENTRO DE TUDO.**
+Executar casos de teste (manuais ou automatizados) e analisar os resultados;
 
-**QUEM SOMOS**
+Avaliar o código do produto de acordo com as especificações;
 
-O Skeelo é uma plataforma digital de leitura que conecta pessoas a e-books, audiobooks e minibooks em uma experiência acessível e personalizada. Desde 2019, usamos a tecnologia como um meio para democratizar o acesso à leitura e ampliar seu impacto no desenvolvimento das pessoas.
+Criar logs para documentar as fases de teste e defeitos;
 
-Acreditamos que ler vai além do lazer: é uma ferramenta poderosa para expandir repertórios, fortalecer o pensamento crítico e imp"
-2026-12-13,2026-12-13,linkedin,"Software Engineer, New Grad (Zara) (Remote)",Crewlia,Brazil,True,não informado,,,,,2026-12-12,https://www.linkedin.com/jobs/view/4501703511,
-2026-12-13,2026-12-13,linkedin,"Software Engineer, New Grad (Remote)",Crewlia,Brazil,True,não informado,,,,,2026-12-12,https://www.linkedin.com/jobs/view/4501712225,
-2026-12-13,2026-12-13,linkedin,"Software Engineer, Data Platforms (Remote)",Crewlia,Brazil,True,não informado,,,,,2026-12-12,https://www.linkedin.com/jobs/view/4501593947,
-2026-12-13,2026-12-13,linkedin,Associate Forward Deployed Engineer (aFDE) (Remote),Crewlia,Brazil,True,não informado,,,,,2026-12-12,https://www.linkedin.com/jobs/view/4501713150,
-2026-12-13,2026-12-13,linkedin,Junior Machine Learning Engineer (Remote),Crewlia,Brazil,True,júnior,,,,,2026-12-12,https://www.linkedin.com/jobs/view/4501723627,"Role: Junior Machine Learning Engineer
-  
-  
-Location: Global, fully remote
-  
-  
-Type: Contract (~15 hours per week)
-  
-  
-**Overview**
-We are looking for machine-learning engineers to create, solve, review, and validate coding-heavy AI training tasks. You will work on models, training and inference workflows, numerical computing, and performance optimization.
-  
-  
-Role Responsibilities
-  
-  
+Reportar bugs e erros às equipes de desenvolvimento;
 
-* Develop and validate models, training pipelines, and inference systems.
-* Implement model component"
+Ajudar a solucionar problemas;
+
+Realizar testes pós-lançamento / pós-implementação.
+
+**Requisitos:**
+
+Experiência sólida em testes manuais: funcional, regressão, integração, E2E e exploratório.
+
+Exp"
+2026-12-15,2026-12-15,indeed,Desenvolvedor .Net e Agentes de IA,Insi,"Remoto, Brazil",True,não informado,,,,,2026-12-14,https://br.indeed.com/viewjob?jk=562276c498a2ab97,"**O que procuramos?**
+
+**Atribuições principais:**
+
+Definir as melhores práticas de desenvolvimento;
+
+Programar, codificar e testar sistemas na linguagem, transitando entre projetos de desenvolvimento Front-End e Back-End;
+
+Executar o desenvolvimento das funcionalidades complexas;
+
+Propor evoluções tecnológicas nos sistemas.
+
+Monitorar a execução das boas práticas de desenvolvimento de sistemas.
+
+Validar o nível de testes existentes nos projetos;
+
+Validar as novas funcionalidades das aplicações;"
+2026-12-15,2026-12-12,linkedin,Forward Deployed Engineer (AI) - Remote Work,BairesDev,"Minas Gerais, Brazil",True,não informado,,,,,2026-12-14,https://www.linkedin.com/jobs/view/4501285229,
+2026-12-15,2026-12-13,linkedin,Engenheiro de IA Generativa (REMOTO),Softtek,Brazil,False,mid senior level,,,,,2026-12-13,https://www.linkedin.com/jobs/view/4499921688,"A Softtek está buscando um(a) profissional para atuar na camada de IA generativa corporativa de um de seus clientes. A missão é construir e colocar em produção um assistente de IA corporativo multi-modelo e a camada que dá aos LLMs acesso seguro aos dados da empresa, substituindo gradualmente ferramentas de IA licenciadas por assento e reduzindo o custo por usuário.
+
+Você será responsável por entregar, operar e evoluir assistentes, infraestrutura e acesso seguro a dados, com foco em qualidade, s"
+2026-12-15,2026-12-13,linkedin,"Software Engineer, New Grad (Zara) (Remote)",Crewlia,Brazil,True,não informado,,,,,2026-12-14,https://www.linkedin.com/jobs/view/4501991760,
+2026-12-15,2026-12-02,linkedin,Node.js Software Engineer - Remote Work,BairesDev,Brazil,True,mid senior level,,,,,2026-12-14,https://www.linkedin.com/jobs/view/4501217993,"At BairesDev®, we've been building technology projects for over 17 years, for clients that range from Google to the most innovative startups in Silicon Valley.
+
+Our team of 4,000+ people, the Top 1% of tech talent, works 100% remotely from all over the world.
+
+Apply once and you'll be considered for this role and for every new one that fits your profile.
+
+Node.js Software Engineer at BairesDev
+
+Develop and maintain backend applications using Node.js to deliver efficient and scalable solutions. T"
+2026-12-15,2026-12-15,linkedin,"Software Engineer, Internal Platforms (Remote)",Crewlia,Brazil,True,não informado,,,,,2026-12-14,https://www.linkedin.com/jobs/view/4501992796,
+2026-12-15,2026-12-07,linkedin,Desenvolvedor React Junior - Trabalho Remoto,BairesDev,Brazil,False,júnior,,,,,2026-12-14,https://www.linkedin.com/jobs/view/4501232269,
+2026-12-15,2026-12-07,linkedin,AI Engineer (RAG) - Remote Work,BairesDev,"Belo Horizonte, Minas Gerais, Brazil",True,não informado,,,,,2026-12-14,https://www.linkedin.com/jobs/view/4501247154,
+2026-12-15,2026-12-13,linkedin,Forward Deployed Engineer (Remote),Crewlia,Brazil,True,não informado,,,,,2026-12-14,https://www.linkedin.com/jobs/view/4502206066,
+2026-12-15,2026-12-15,linkedin,Applied Research Engineer - Model Training (Remote),Crewlia,Brazil,True,não informado,,,,,2026-12-14,https://www.linkedin.com/jobs/view/4501972345,
