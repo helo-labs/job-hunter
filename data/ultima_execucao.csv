@@ -1,24 +1,16 @@
 data_coleta,primeira_vez,site,titulo,empresa,local,remoto,nivel_detectado,salario_min,salario_max,moeda,intervalo_salario,data_publicacao,link,descricao_curta
-2026-12-16,2026-12-02,linkedin,AI Engineer - Remote Work,INDI Staffing Services,Brazil,True,mid senior level,,,,,2026-12-16,https://www.linkedin.com/jobs/view/4503094266,"At INDI, we're passionate about empowering individuals and businesses worldwide. Our cutting-edge recruiters connect leading companies with top talent, fostering a dynamic environment where innovation thrives. Join us in shaping the future of work.
-
-Overview of the role
-
-The AI Engineer will contribute to backend AI features alongside a team of engineers. This role offers hands-on work with AI systems, helping build workflows and pipelines while supporting the quality of what ships and how it is"
-2026-12-16,2026-12-16,indeed,Assistente de Data Science,Cortex Intelligence,"Remoto, Brazil",True,não informado,,,,,2026-12-16,https://br.indeed.com/viewjob?jk=213a623ea915c3a3,"**#Conheça um pouco sobre a área:**
+2026-12-17,2026-12-02,linkedin,AI Engineer - Remote Work,INDI Staffing Services,Brazil,True,não informado,,,,,2026-12-16,https://www.linkedin.com/jobs/view/4503094266,
+2026-12-17,2026-12-17,linkedin,AI Engineer (Generative AI & LLMOps) | MID | (Remote),AI/R,Brazil,True,pleno,,,,,2026-12-16,https://www.linkedin.com/jobs/view/4502188462,
+2026-12-17,2026-12-16,indeed,Assistente de Data Science,Cortex Intelligence,"Remoto, Brazil",True,não informado,,,,,2026-12-16,https://br.indeed.com/viewjob?jk=213a623ea915c3a3,"**#Conheça um pouco sobre a área:**
 
 Bora fazer parte de um time brilhante em uma das maiores empresas de inteligência de dados do Brasil?
 
 Temos vaga no time de Data Science da Cortex!
 
 Como Assistente de Data Science , você trabalhará na nossa oferta de inteligência de localização, atuando na construção de modelos de Machine Learning diversos. Nossa carteira conta com empresas grandes como McDonald's, Heineken, O Boticário, Natura, Nestlé, Burguer King, Oxxo, Gol, Cacau Show e centenas de outr"
-2026-12-16,2026-12-16,linkedin,GenAI Engineer - Remote Work | REF#312799,BairesDev,Brazil,True,não informado,,,,,2026-12-15,https://www.linkedin.com/jobs/view/4502794532,
-2026-12-16,2026-12-02,linkedin,AI Engineer (Agents) - Remote Work,BairesDev,Brazil,True,not applicable,,,,,2026-12-14,https://www.linkedin.com/jobs/view/4501249052,"At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley.
-
-Our diverse 4,000+ team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide.
-
-When you apply for this position, you're taking the first step in a process that goes beyond the ordinary. We aim to align your passions and skills with our vacancies, s"
-2026-12-16,2026-12-16,indeed,Analista SecOps III - Resposta a Incidentes (Automações e IA),Grupo Boticário,"Remoto, Brazil",True,não informado,,,,,2026-12-15,https://br.indeed.com/viewjob?jk=eb98eade21a42135,"Um dos maiores grupos de beleza do mundo, o Grupo Boticário é uma empresa brasileira presente em mais de 40 países. É dono das marcas O Boticário, Eudora, Quem Disse, Berenice?, Vult, O.U.i, Dr. JONES, Tô.que.tô, TRUSS, e do marketplace Beleza na Web, além de atuar com produtos licenciados como Australian Gold, Bio Oil, Nuxe, e Pampers e sua divisão para o mercado B2B. Essa interação entre diferentes marcas, ativos, plataformas, rede de franqueados, representantes, distribuidores, varejistas, se"
-2026-12-16,2026-12-16,indeed,3816: Desenvolvedor Python Pleno IA,Mazzatech,"Remoto, Brazil",True,pleno,,,,,2026-12-15,https://br.indeed.com/viewjob?jk=8ea5ee1ff29291aa,"*Atuar de forma presencial - Morumbi (SP) e PJ.*
+2026-12-17,2026-12-17,glassdoor,Assistente de Data Science,Cortex,"Trabalho remoto, Brazil",True,não informado,,,,,2026-12-16,https://www.glassdoor.com.br/job-listing/j?jl=1010355242037,
+2026-12-17,2026-12-16,indeed,Analista SecOps III - Resposta a Incidentes (Automações e IA),Grupo Boticário,"Remoto, Brazil",True,não informado,,,,,2026-12-15,https://br.indeed.com/viewjob?jk=eb98eade21a42135,"Um dos maiores grupos de beleza do mundo, o Grupo Boticário é uma empresa brasileira presente em mais de 40 países. É dono das marcas O Boticário, Eudora, Quem Disse, Berenice?, Vult, O.U.i, Dr. JONES, Tô.que.tô, TRUSS, e do marketplace Beleza na Web, além de atuar com produtos licenciados como Australian Gold, Bio Oil, Nuxe, e Pampers e sua divisão para o mercado B2B. Essa interação entre diferentes marcas, ativos, plataformas, rede de franqueados, representantes, distribuidores, varejistas, se"
+2026-12-17,2026-12-16,indeed,3816: Desenvolvedor Python Pleno IA,Mazzatech,"Remoto, Brazil",True,pleno,,,,,2026-12-15,https://br.indeed.com/viewjob?jk=8ea5ee1ff29291aa,"*Atuar de forma presencial - Morumbi (SP) e PJ.*
 
 *Inicio imediato preferencialmente em Dez2026.*
 
@@ -31,47 +23,92 @@ When you apply for this position, you're taking the first step in a process that
 * Implementar soluções de RAG e bases de conhecimento.
 * Desenvolver e aprimorar prompts.
 * Realizar testes e avaliaç"
-2026-12-16,2026-12-15,indeed,AI Engineer (Generative AI & LLMOps) | MID | (Remote),AIR COMPANY,"Remoto, Brazil",True,pleno,,,,,2026-12-15,https://br.indeed.com/viewjob?jk=a2486b324e992f63,"**SOMOS A AI/R, ESPECIALISTAS EM AGENTIC AI**
+2026-12-17,2026-12-15,indeed,AI Engineer (Generative AI & LLMOps) | MID | (Remote),AIR COMPANY,"Remoto, Brazil",True,pleno,,,,,2026-12-15,https://br.indeed.com/viewjob?jk=a2486b324e992f63,"**SOMOS A AI/R, ESPECIALISTAS EM AGENTIC AI**
 
 A AI/R é uma empresa de tecnologia que leva Agentic AI para o centro das operações de grandes players do mercado. Somos mais de 5.000 profissionais e unimos profundidade técnica e estratégia de negócio para entregar resultados mensuráveis em mais de 16 setores.
 
 Aqui, desenvolvimento faz parte do trabalho de todo dia. Cada profissional tem acesso a trilhas de aprendizado, certificações pagas pela empresa, mentoria e oportunidades de carreira interna"
-2026-12-16,2026-12-15,indeed,3805: Desenvolvedor(a) Contractor – Builder: Equipe de Suporte à Entrega de Soluções em IA,Mazzatech,"Remoto, Brazil",True,não informado,,,,,2026-12-14,https://br.indeed.com/viewjob?jk=14f16527e2f5a8b8,"Principais responsabilidades
+2026-12-17,2026-12-15,indeed,3805: Desenvolvedor(a) Contractor – Builder: Equipe de Suporte à Entrega de Soluções em IA,Mazzatech,"Remoto, Brazil",True,não informado,,,,,2026-12-14,https://br.indeed.com/viewjob?jk=14f16527e2f5a8b8,"Principais responsabilidades
   
 Desenvolver soluções de IA e automação para as áreas Jurídica e de Recursos Humanos, utilizando a plataforma central da empresa, por exemplo, o ambiente sandbox do GCP, o AI Gateway e o Google Workspace.
   
 Integrar sistemas corporativos quando necessário para atender aos casos de uso, como Workday, Greenhouse, Peakon e Salesforce.
   
 Trabalhar em conjunto com os stakeholders de cada área para compreender os problemas, definir o escopo das soluções e estabelecer p"
-2026-12-16,2026-12-15,indeed,AI Solution Architect (Remote),AIR COMPANY,"Remoto, Brazil",True,não informado,,,,,2026-12-14,https://br.indeed.com/viewjob?jk=9e0e6c31cf2c375b,"**SOMOS A AI/R, ESPECIALISTAS EM AGENTIC AI**
+2026-12-17,2026-12-15,indeed,AI Solution Architect (Remote),AIR COMPANY,"Remoto, Brazil",True,não informado,,,,,2026-12-14,https://br.indeed.com/viewjob?jk=9e0e6c31cf2c375b,"**SOMOS A AI/R, ESPECIALISTAS EM AGENTIC AI**
 
 A AI/R é uma empresa de tecnologia que leva Agentic AI para o centro das operações de grandes players do mercado. Somos mais de 5.000 profissionais e unimos profundidade técnica e estratégia de negócio para entregar resultados mensuráveis em mais de 16 setores.
 
 Aqui, desenvolvimento faz parte do trabalho de todo dia. Cada profissional tem acesso a trilhas de aprendizado, certificações pagas pela empresa, mentoria e oportunidades de carreira interna"
-2026-12-16,2026-12-16,gupy,(Banco de Talentos) Cientista de Dados Pleno (Foco em agentes de IA/LLM),"Minerva Foods Tecnologia – Inovação que conecta, tecnologia que transforma.","Remoto, Brasil",True,pleno,,,,,2026-12-16,https://minervatech.gupy.io/job/eyJqb2JJZCI6MTI5NzAzODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal,"A Minerva Foods é líder na exportação de carne bovina na América do Sul e atua no segmento de carnes processadas, comercializando seus produtos em mais de 100 países. Além do Brasil, a Minerva Foods está presente na Argentina, Colômbia, Paraguai, Uruguai e possui plantas especializadas em ovinos na Austrália e Chile. &nbsp;A área de Business Analytics tem como propósito resolver problemas de negócio complexos. Em outras palavras, a equipe de Business Analytics utiliza técnicas de estatística, al"
-2026-12-16,2026-12-15,indeed,Product Designer (foco em IA e Inovação),Clicksign,"Remoto, Brazil",True,não informado,,,,,2026-12-15,https://br.indeed.com/viewjob?jk=7042f313c36e24a7,"**Sobre a Clicksign**
+2026-12-17,2026-12-16,gupy,(Banco de Talentos) Cientista de Dados Pleno (Foco em agentes de IA/LLM),"Minerva Foods Tecnologia – Inovação que conecta, tecnologia que transforma.","Remoto, Brasil",True,pleno,,,,,2026-12-16,https://minervatech.gupy.io/job/eyJqb2JJZCI6MTI5NzAzODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal,"A Minerva Foods é líder na exportação de carne bovina na América do Sul e atua no segmento de carnes processadas, comercializando seus produtos em mais de 100 países. Além do Brasil, a Minerva Foods está presente na Argentina, Colômbia, Paraguai, Uruguai e possui plantas especializadas em ovinos na Austrália e Chile. &nbsp;A área de Business Analytics tem como propósito resolver problemas de negócio complexos. Em outras palavras, a equipe de Business Analytics utiliza técnicas de estatística, al"
+2026-12-17,2026-12-17,indeed,AI Product Analyst Pleno,ASAAS,"Remoto, Brazil",True,pleno,,,,,2026-12-17,https://br.indeed.com/viewjob?jk=63b28ed17c3af640,"Se você tem paixão por inovação e busca trabalhar em um ambiente ágil, colaborativo e desafiador, esta pode ser a sua oportunidade!
+
+Como **AI Product Analyst Pleno**, você será responsável pelo resultado dos nossos agentes de IA e pela construção de novos produtos inteligentes na Mutuus. Inserido(a) em uma unidade de negócio acelerada e com mentalidade de startup, você vai decidir o que os agentes fazem e por quê, da descoberta à produção.
+
+Aqui, não esperamos alguém que apenas escreva requisit"
+2026-12-17,2026-12-17,indeed,Prompt Engineer Pleno,ASAAS,"Remoto, Brazil",True,pleno,,,,,2026-12-17,https://br.indeed.com/viewjob?jk=4f205de1489f7f69,"Se você tem paixão por inovação e busca trabalhar em um ambiente ágil, colaborativo e desafiador, esta pode ser a sua oportunidade!
+
+Como **Prompt Engineer Pleno,** você vai construir, orquestrar e escalar os nossos agentes de IA para atender todos os produtos de seguros da Mutuus, cuidando da inteligência e da qualidade deles no dia a dia. Vai atuar em uma unidade de negócio acelerada, transformando o jeito que os times trabalham em fluxos, instruções e raciocínios claros para que os agentes op"
+2026-12-17,2026-12-17,indeed,ASSISTENTE JR. DE IMPLEMENTAÇÃO DE IA E AUTOMAÇÃO - EMPRESA CONFIDENCIAL,GRUPO FN,"Remoto, Brazil",True,júnior,,,,,2026-12-16,https://br.indeed.com/viewjob?jk=1a5cf444d307f740,"**Local de trabalho:**
+
+100% Remoto.
+
+**Tipo de contratação:**
+
+CLT — Efetivo (proposta inicial, com possibilidade de alinhamento conforme o perfil).
+
+**Benefícios:**
+
+* Vale-Refeição ou Vale-Alimentação;
+* Assistência médica conforme convenção coletiva aplicável.
+
+**Salário:**
+
+A combinar — será alinhado diretamente com a empresa, considerando experiência e pretensão salarial.
+
+**Jornada de trabalho:**
+
+40 horas semanais, com flexibilidade na organização dos horários, respeitando os prazos das "
+2026-12-17,2026-12-15,indeed,Product Designer (foco em IA e Inovação),Clicksign,"Remoto, Brazil",True,não informado,,,,,2026-12-15,https://br.indeed.com/viewjob?jk=7042f313c36e24a7,"**Sobre a Clicksign**
 
 Somos uma empresa brasileira líder em assinaturas eletrônicas. Em essência, facilitamos relações entre pessoas e empresas no ambiente digital. Por trás da nossa tecnologia de ponta e foco em segurança, temos a missão de fazer o mundo crescer, tornando as relações digitais cada vez mais inteligentes.
 
 **Como trabalhamos:**
 
 Nossa essência é o Trust. Trabalhamos com foco, ritmo, comunicação clara e dados para nos apoiar. Trabalhamos com capricho; colocamos cuidado e qualidad"
-2026-12-16,2026-12-16,indeed,Pessoa Desenvolvedora PEGA PL,banco BV,"Remoto, Brazil",True,pleno,,,,,2026-12-15,https://br.indeed.com/viewjob?jk=c7718c0dc6a9cede,"### **Dá uma olhada nos desafios que te esperam como Pessoa Desenvolvedora PEGA PL no BV:**
-
-* Projetar e desenvolver soluções na plataforma PEGA, garantindo alinhamento com os requisitos de negócio e arquitetura da empresa;
-* Definir e implementar estruturas de dados, integrações e regras de decisão dentro do PEGA;
-* Colaborar com Business Architects (BA), Lead System Architects (LSA) e Product Owners para traduzir requisitos funcionais em soluções técnicas eficazes;
-* Criar e manter serviços e"
-2026-12-16,2026-12-16,linkedin,NLP Engineer - Remote Work | REF#310145,BairesDev,"Cuiabá, Mato Grosso, Brazil",True,não informado,,,,,2026-12-16,https://www.linkedin.com/jobs/view/4491712688,
-2026-12-16,2026-12-16,indeed,Pessoa Desenvolvedora Fullstack Pleno - React/Node.js/Chatbots,AKROSS,"Remoto, Brazil",True,pleno,,,,,2026-12-15,https://br.indeed.com/viewjob?jk=4bec51bf0b38002f,"A **Akross** é uma Tech Boutique que desenvolve e monetiza soluções para diversas empresas. Aqui você pode atuar em 4 frentes diferentes:
+2026-12-17,2026-12-17,indeed,3804: Desenvolvedor(a) Contractor – Builder: Equipe de Suporte à Entrega de Soluções em IA,Mazzatech,"Remoto, Brazil",True,não informado,,,,,2026-12-14,https://br.indeed.com/viewjob?jk=d51b33132bb5c5a3,"**Desenvolvedor(a) Contractor – Builder:** Equipe de Suporte à Entrega de Soluções em IA
+  
+  
+100% Remoto
+  
+  
+Inglês Avançado
+  
+  
+Principais responsabilidades
+  
+Desenvolver soluções de IA e automação para as áreas Jurídica e de Recursos Humanos, utilizando a plataforma central da empresa, por exemplo, o ambiente sandbox do GCP, o AI Gateway e o Google Workspace.
+  
+Integrar sistemas corporativos quando necessário para atender aos casos de uso, como Workday, Greenhouse, Peakon e Salesforce."
+2026-12-17,2026-12-16,linkedin,NLP Engineer - Remote Work | REF#310145,BairesDev,"Cuiabá, Mato Grosso, Brazil",True,mid senior level,,,,,2026-12-16,https://www.linkedin.com/jobs/view/4491712688,"At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley.
+  
+  
+Our diverse 4,000+ team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide.
+  
+  
+When you apply for this position, you're taking the first step in a process that goes beyond the ordinary. We aim to align your passions and skills with our va"
+2026-12-17,2026-12-12,linkedin,Forward Deployed Engineer (AI) - Remote Work,BairesDev,"Minas Gerais, Brazil",True,não informado,,,,,2026-12-14,https://www.linkedin.com/jobs/view/4501285229,
+2026-12-17,2026-12-16,indeed,Pessoa Desenvolvedora Fullstack Pleno - React/Node.js/Chatbots,AKROSS,"Remoto, Brazil",True,pleno,,,,,2026-12-15,https://br.indeed.com/viewjob?jk=4bec51bf0b38002f,"A **Akross** é uma Tech Boutique que desenvolve e monetiza soluções para diversas empresas. Aqui você pode atuar em 4 frentes diferentes:
 
 * **Profit Place:** Nosso Service Delivery Platform realiza gestão de serviços em todo seu ciclo de vida. Garantimos que as empresas oferecem assinaturas através de integração rápida e estruturação da jornada do cliente, em que todos os serviços integrados passam pela solução e possuem estratégia de rentabilização através de dashboards e time de Negócios foca"
-2026-12-16,2026-12-02,linkedin,Node.js Software Engineer - Remote Work,BairesDev,Brazil,True,não informado,,,,,2026-12-14,https://www.linkedin.com/jobs/view/4501217993,
-2026-12-16,2026-12-07,linkedin,AI Engineer (RAG) - Remote Work,BairesDev,"Belo Horizonte, Minas Gerais, Brazil",True,mid senior level,,,,,2026-12-14,https://www.linkedin.com/jobs/view/4501247154,"At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley.
-
+2026-12-17,2026-12-17,linkedin,Full Stack Engineer (Node.js and React) (Remote),Crewlia,Brazil,True,não informado,,,,,2026-12-17,https://www.linkedin.com/jobs/view/4503488280,
+2026-12-17,2026-12-17,linkedin,TypeScript Engineer (Remote),Crewlia,Brazil,True,não informado,,,,,2026-12-17,https://www.linkedin.com/jobs/view/4503473849,
+2026-12-17,2026-12-17,linkedin,Engineering Manager (Remote),Crewlia,Brazil,True,não informado,,,,,2026-12-17,https://www.linkedin.com/jobs/view/4503481629,
+2026-12-17,2026-12-17,linkedin,AI Engineer (RAG) - Remote Work,INDI Staffing Services,Brazil,True,não informado,,,,,2026-12-16,https://www.linkedin.com/jobs/view/4503081756,
+2026-12-17,2026-12-16,linkedin,GenAI Engineer - Remote Work | REF#312799,BairesDev,Brazil,True,mid senior level,,,,,2026-12-15,https://www.linkedin.com/jobs/view/4502794532,"At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley.
+  
+  
 Our diverse 4,000+ team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide.
-
-When you apply for this position, you're taking the first step in a process that goes beyond the ordinary. We aim to align your passions and skills with our vacancies, s"
-2026-12-16,2026-12-13,linkedin,Engenheiro de IA Generativa (REMOTO),Softtek,Brazil,False,mid senior level,,,,,2026-12-13,https://www.linkedin.com/jobs/view/4499921688,"A Softtek está buscando um(a) profissional para atuar na camada de IA generativa corporativa de um de seus clientes. A missão é construir e colocar em produção um assistente de IA corporativo multi-modelo e a camada que dá aos LLMs acesso seguro aos dados da empresa, substituindo gradualmente ferramentas de IA licenciadas por assento e reduzindo o custo por usuário.
-
-Você será responsável por entregar, operar e evoluir assistentes, infraestrutura e acesso seguro a dados, com foco em qualidade, s"
+  
+  
+When you apply for this position, you're taking the first step in a process that goes beyond the ordinary. We aim to align your passions and skills with our va"
