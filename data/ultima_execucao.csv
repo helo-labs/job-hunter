@@ -1,52 +1,115 @@
 data_coleta,primeira_vez,site,titulo,empresa,local,remoto,nivel_detectado,salario_min,salario_max,moeda,intervalo_salario,data_publicacao,link,descricao_curta
-2026-12-21,2026-12-02,linkedin,Full Stack AI Engineer - Remote Work,BairesDev,"Minas Gerais, Brazil",True,mid senior level,,,,,2026-12-21,https://www.linkedin.com/jobs/view/4504074165,"At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley.
+2026-12-22,2026-12-22,linkedin,Engenheiro de ML - Trabalho Remoto,BairesDev,Greater Curitiba,False,não informado,,,,,2026-12-22,https://www.linkedin.com/jobs/view/4504488215,
+2026-12-22,2026-12-13,linkedin,Junior Machine Learning Engineer (Remote),Crewlia,Brazil,True,júnior,,,,,2026-12-22,https://www.linkedin.com/jobs/view/4505414274,"Role: Junior Machine Learning Engineer
+  
+  
+Location: Global, fully remote
+  
+  
+Type: Contract (~15 hours per week)
+  
+  
+**Overview**
+We are looking for machine-learning engineers to create, solve, review, and validate coding-heavy AI training tasks. You will work on models, training and inference workflows, numerical computing, and performance optimization.
+  
+  
+Role Responsibilities
+  
+  
 
-Our diverse 4,000+ team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide.
+* Develop and validate models, training pipelines, and inference systems.
+* Implement model component"
+2026-12-22,2026-12-22,linkedin,"Civil Engineer, AI Trainer (Python) - Remote",Kake,Brazil,True,mid senior level,,,,,2026-12-22,https://www.linkedin.com/jobs/view/4503505922,"Kake is a remote-first company and a people-first global community of senior engineers. Kake engineers are behind some of the world's most innovative products (brands you've heard of!), from Fortune 500 to fast-growing companies. We believe it's not where your table is, but what you bring to the table that matters. Our community spans 45,000+ engineers across 55+ countries; join a culture where great people stay, grow, and thrive (and love eating kake!).
 
-When you apply for this position, you're taking the first step in a process that goes beyond the ordinary. We aim to align your passions and skills with our vacancies, s"
-2026-12-21,2026-12-21,linkedin,Internal AI Automation Specialist (Claude) | Remote,360Dialog,Brazil,True,mid senior level,,,,,2026-12-21,https://www.linkedin.com/jobs/view/4504874756,"**About Us**
+We're building a talent pool of Civil En"
+2026-12-22,2026-12-02,linkedin,Full Stack AI Engineer - Remote Work,BairesDev,"Minas Gerais, Brazil",True,não informado,,,,,2026-12-21,https://www.linkedin.com/jobs/view/4504074165,
+2026-12-22,2026-12-21,linkedin,Internal AI Automation Specialist (Claude) | Remote,360Dialog,Brazil,True,mid senior level,,,,,2026-12-21,https://www.linkedin.com/jobs/view/4504874756,"**About Us**
 360Dialog is the leading Whatsapp platform for Independent Software Providers. We are hosting the Whatsapp channels for more than 800 software solutions and 45000+ B2B clients.
   
   
 As a bootstrapped and profitable company with no investors in the cap table, we are free to do what makes sense from the business, tech and product perspective. Our mission is to enable businesses to not only adapt messaging channels but also use them for performance use cases and drive revenue through "
-2026-12-21,2026-12-07,linkedin,AI Engineer (RAG) - Remote Work,BairesDev,Brazil,True,mid senior level,,,,,2026-12-21,https://www.linkedin.com/jobs/view/4504020513,"At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley.
+2026-12-22,2026-12-22,indeed,Analista DevOps Junior,Vetta Tecnologia,"Remoto, Brazil",True,júnior,,,,,2026-12-22,https://br.indeed.com/viewjob?jk=568c5af0e89e9c99,"**Estamos buscando uma pessoa Analista de DevOps para o Time Vetta!**
 
-Our diverse 4,000+ team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide.
+Você fará parte de um time de projetos de desenvolvimento e sustentação de sistemas de forma remota, sempre conectado com seus pares e colegas, irá alinhar o trabalho e as demandas com os Gestores, apoiará o time de desenvolvimento.
 
-When you apply for this position, you're taking the first step in a process that goes beyond the ordinary. We aim to align your passions and skills with our vacancies, s"
-2026-12-21,2026-12-15,linkedin,Agentic AI Engineer - Remote Work,BairesDev,Brazil,True,não informado,,,,,2026-12-21,https://www.linkedin.com/jobs/view/4504009925,
-2026-12-21,2026-12-21,linkedin,Agentic AWS DevOps Engineer - Remote - Latin America,FullStack,"Manaus, Amazonas, Brazil",True,mid senior level,,,,,2026-12-21,https://www.linkedin.com/jobs/view/4407582801,"**About FullStack**
-FullStack is your AI-native engineering partner, built to turn AI capability into certainty. Most companies can demo AI; few can get it to production and prove what it produced. We close that gap with three capabilities, AI built into your products from the start, elite vetted talent who apply it, and transparent execution that shows value every step of the way. With now over 600 customers in North America, FullStack is one integrated partner for all your AI engineering needs"
-2026-12-21,2026-12-19,linkedin,Forward Deployed Engineer (Python + AI) - Remote - Latin America,FullStack,"Manaus, Amazonas, Brazil",True,não informado,,,,,2026-12-19,https://www.linkedin.com/jobs/view/4480167733,
-2026-12-21,2026-12-21,indeed,Arquiteto(a) de Software – Security by Design e DevSecOps (IA),FCamara,"Remoto, Brazil",True,não informado,,,,,2026-12-21,https://br.indeed.com/viewjob?jk=37d39fa7b3936586,"A FCamara está em busca de um(a) Arquiteto(a) de Software - Security by Design e DevSecOps (IA) para atuar em parceria com uma empresa do segmento educacional.
+**VOCÊ JÁ CONHECE A VETTA?**
+
+Na Vetta, acreditamos que a tecnologia e a inovação são essenciais para criar um futuro mais sustentável e eficiente para todos. Como uma empresa líder em digitaliza"
+2026-12-22,2026-12-15,linkedin,Agentic AI Engineer - Remote Work,BairesDev,Brazil,True,não informado,,,,,2026-12-21,https://www.linkedin.com/jobs/view/4504009925,
+2026-12-22,2026-12-21,linkedin,Agentic AWS DevOps Engineer - Remote - Latin America,FullStack,"Manaus, Amazonas, Brazil",True,não informado,,,,,2026-12-21,https://www.linkedin.com/jobs/view/4407582801,
+2026-12-22,2026-12-19,linkedin,Forward Deployed Engineer (Python + AI) - Remote - Latin America,FullStack,"Fortaleza, Ceará, Brazil",True,não informado,,,,,2026-12-20,https://www.linkedin.com/jobs/view/4480166765,
+2026-12-22,2026-12-11,indeed,AI Engineer | PL (Remote),AIR COMPANY,"Remoto, Brazil",True,pleno,,,,,2026-12-22,https://br.indeed.com/viewjob?jk=32bb6157f780671b,"**SOMOS A AI/R, ESPECIALISTAS EM AGENTIC AI**
+
+A AI/R é uma empresa de tecnologia que leva Agentic AI para o centro das operações de grandes players do mercado. Somos mais de 5.000 profissionais e unimos profundidade técnica e estratégia de negócio para entregar resultados mensuráveis em mais de 16 setores.
+
+Aqui, desenvolvimento faz parte do trabalho de todo dia. Cada profissional tem acesso a trilhas de aprendizado, certificações pagas pela empresa, mentoria e oportunidades de carreira interna"
+2026-12-22,2026-12-19,indeed,Software Engineer | Remoto,Cargill,"São Paulo, SP, Brazil",True,não informado,,,,,2026-12-22,https://br.indeed.com/viewjob?jk=8a2bc8fc9c6cff46,"A Cargill está comprometida em oferecer soluções alimentícias e agrícolas para nutrir o mundo de forma segura, responsável e sustentável. No centro da cadeia de suprimentos, trabalhamos em parceria com produtores rurais e clientes para obter, produzir e entregar produtos essenciais à vida.
+
+Nossos 155 mil colaboradores inovam com propósito, fornecendo aos clientes produtos essenciais para que os negócios cresçam, as comunidades prosperem e os consumidores vivam bem. Com mais de 160 anos de exper"
+2026-12-22,2026-12-21,indeed,Arquiteto(a) de Software – Security by Design e DevSecOps (IA),FCamara,"Remoto, Brazil",True,não informado,,,,,2026-12-21,https://br.indeed.com/viewjob?jk=37d39fa7b3936586,"A FCamara está em busca de um(a) Arquiteto(a) de Software - Security by Design e DevSecOps (IA) para atuar em parceria com uma empresa do segmento educacional.
 
 **Sobre a Posição**
 
 Estamos buscando uma pessoa Arquiteta de Software para fazer da segurança parte do desenho das nossas aplicações, e não uma etapa no fim do ciclo.
 
 Você vai definir e evoluir a arquitetura de segurança das aplicações existentes e das novas iniciativas, com prioridade para soluções baseadas em Inteligência Artificial,"
-2026-12-21,2026-12-19,indeed,Pessoa Product Designer | Experiências com IA | Vaga Afirmativa para Pessoas Negras (Pretas e Pardas),Associação Nova Escola,"Remoto, Brazil",True,não informado,,,,,2026-12-19,https://br.indeed.com/viewjob?jk=9f1b9ce401cb5e3a,"**Vem ser ANER!**
+2026-12-22,2026-12-22,indeed,SOFTWARE ENGINEER Pleno C# com React.,Stone - LinkedIn,"Remoto, Brazil",True,pleno,,,,,2026-12-21,https://br.indeed.com/viewjob?jk=0b00a66a0d1edb2c,"**Sobre a Stone:**
+------------------
 
-Como se desenha uma boa conversa entre uma professora e uma IA, sobre a aula de amanhã ou sobre a criança que ainda não está aprendendo?
+Somos muito mais do que uma empresa de maquininhas! A Stone é uma empresa de tecnologia e serviços financeiros focada no(a) cliente.
 
-Buscamos uma pessoa Product Designer que goste de desenhar para IA e com IA, que converse com professoras e coloque a mão no protótipo, no texto e no prompt para achar a resposta. E que ajude o time a decidir o que construir, não só como.
+Nascemos com o propósito de ser protagonistas na transformação da indústria de pagamentos, servindo o(a) empreendedor(a) brasileiro(a) e transformando seus sonhos em resultados.
 
-**Sobre a Nova Escola**
+Somos a maior empresa independente de meios de pagamentos do Brasil, com mais de quinze mil pessoas espalhadas pelas cinco regiões do país, em um ce"
+2026-12-22,2026-12-22,indeed,SOFTWARE ENGINEER Pleno C#,Stone - LinkedIn,"Remoto, Brazil",True,pleno,,,,,2026-12-21,https://br.indeed.com/viewjob?jk=08215b83c0ad7660,"**Sobre a Stone:**
+------------------
 
-Na Nova Escola, queremos que os estudantes da escola pública aprendam mais, co"
-2026-12-21,2026-12-19,indeed,Software Engineer | Remoto,Cargill,"São Paulo, SP, Brazil",True,não informado,,,,,2026-12-19,https://br.indeed.com/viewjob?jk=d98e3c1941884b87,"A Cargill está comprometida em oferecer soluções alimentícias e agrícolas para nutrir o mundo de forma segura, responsável e sustentável. No centro da cadeia de suprimentos, trabalhamos em parceria com produtores rurais e clientes para obter, produzir e entregar produtos essenciais à vida.
+Somos muito mais do que uma empresa de maquininhas! A Stone é uma empresa de tecnologia e serviços financeiros focada no(a) cliente.
 
-Nossos 155 mil colaboradores inovam com propósito, fornecendo aos clientes produtos essenciais para que os negócios cresçam, as comunidades prosperem e os consumidores vivam bem. Com mais de 160 anos de exper"
-2026-12-21,2026-12-19,indeed,Pessoa Product Manager | Produtos com IA para professoras | Vaga Afirmativa para Pessoas Negras (Pretas e Pardas),Associação Nova Escola,"Remoto, Brazil",True,não informado,,,,,2026-12-19,https://br.indeed.com/viewjob?jk=39281213aa261ad5,"**Vem ser ANER!**
+Nascemos com o propósito de ser protagonistas na transformação da indústria de pagamentos, servindo o(a) empreendedor(a) brasileiro(a) e transformando seus sonhos em resultados.
 
-Como fazer uma professora querer voltar para uma ferramenta de IA toda semana porque ela faz diferença na aula, e não só porque é interessante?
+Somos a maior empresa independente de meios de pagamentos do Brasil, com mais de quinze mil pessoas espalhadas pelas cinco regiões do país, em um ce"
+2026-12-22,2026-12-22,indeed,CAS | Engenharia de Software PL - Foco em Plataforma de IA,Sicredi,"Remoto, Brazil",True,pleno,,,,,2026-12-22,https://br.indeed.com/viewjob?jk=ffb46e1b6cb5fce3,"Você já pensou em desenvolver uma nova experiência de uma instituição financeira? O Sicredi é uma empresa que valoriza o relacionamento e atendimento ao usuário de forma próxima. Nessa oportunidade, convidamos você a compor um time de produto e construir a nossa experiência.
 
-Buscamos uma pessoa Product Manager para liderar essa pergunta com a gente: alguém que goste de descobrir junto com quem usa, decida com dados e faça um time de várias áreas ir na mesma direção.
+Tudo isso, em um ambiente com pessoas inspiradas por tecnologia, por inovação e por fazer o bem, capazes e engajadas para construir uma plataforma digital cooperativa para o futuro. Temos o desafio de reescrever e moderniza"
+2026-12-22,2026-12-22,indeed,Analista de Sistemas de Automação - Pleno (Vaga inclui PCD),Ths Tecnologia,"Remoto, Brazil",True,pleno,8755.2,8755.2,BRL,monthly,2026-12-22,https://br.indeed.com/viewjob?jk=69917dbed1b8f7f0,"A **THS Tecnologia** está em busca de novos talentos para integrar sua equipe. Se você é apaixonado por tecnologia e inovação, essa é a oportunidade perfeita para você! Estamos buscando profissionais com experiência que sejam proativos, criativos e tenham facilidade em trabalhar em equipe.
 
-**SOBRE A NOVA ESCOLA**
+  
 
-Na Nova Escola, queremos que os estudantes da escola pública aprendam mais, com uma educação mais justa, equitativa"
-2026-12-21,2026-12-21,indeed,[Cyber] Analista de Segurança da Informação Pleno | T-Cloud (Remoto),TOTVS,"São Paulo, SP, Brazil",True,pleno,,,,,2026-12-21,https://br.indeed.com/viewjob?jk=5178de08259a8130,"**[Cyber] Analista de Segurança da Informação Pleno | T-Cloud (Remoto)**
+Analista de Sistemas de Automação - Pleno (Vaga inclui PCD)
+
+**Perfil:** Analista de Sistemas de Automação
+
+**Nível:** Pleno
+
+**Tempo de Experiência Mínima:** 3 anos
+
+**Buscamos Alguém para desempenhar as"
+2026-12-22,2026-12-22,indeed,Analista QA Junior,MTP Métodos e Tecnologia – Brasil,"Remoto, Brazil",True,júnior,,,,,2026-12-22,https://br.indeed.com/viewjob?jk=170fdb7fc72c3e07,"A **MTP – Métodos e Tecnologia** é uma multinacional espanhola com 28 anos de atuação, presente em mais de 21 países, com sedes no Brasil, Espanha e México.
+
+Somos especialistas em **Digital Business Assurance**, unindo estratégia, tecnologia e inovação para apoiar grandes empresas em sua jornada de transformação digital.
+
+Com mais de 80 clientes ativos nos setores de Finanças, Seguros, Telecom, Indústria, Varejo, Tecnologia e Energia, entregamos soluções que garantem qualidade, segurança e perf"
+2026-12-22,2026-12-22,indeed,Analista de QA,Leega Consultoria,"Remoto, Brazil",True,não informado,,,,,2026-12-22,https://br.indeed.com/viewjob?jk=01c3985fc0bdbd3d,"A Leega é uma empresa focada no atendimento eficiente e inovador em seus clientes.
+
+Isso não poderia ser diferente com o nosso principal combustível: as pessoas!
+
+Nossa cultura é inspiradora e nossos valores estão presentes no dia a dia: ética e transparência, excelência de qualidade, trabalho em equipe, responsabilidade econômica, social e ambiental, relações humanas e credibilidade.
+
+Buscamos profissionais inovadores que sejam movidos por desafios e focados em resultados.
+
+Se você busca uma em"
+2026-12-22,2026-12-22,indeed,Engenheiro(a) de Software Full Stack Pleno (People Analytics),ASAAS,"Remoto, Brazil",True,pleno,,,,,2026-12-22,https://br.indeed.com/viewjob?jk=9fa1493757b2f3b8,"Se você tem paixão por inovação e busca trabalhar em um ambiente que promove agilidade, colaboração e desafiados, esta pode ser a sua oportunidade!
+
+O time de **People Analytics** do Asaas cria produtos digitais internos que ajudam quem trabalha aqui, as lideranças e o time de People a tomar decisões melhores sobre pessoas. Estamos começando do zero uma plataforma web interna, que vai ser usada por cerca de 1.500 pessoas. A primeira entrega é a própria plataforma, e depois vêm os produtos do nos"
+2026-12-22,2026-12-22,indeed,Analista DevOps Pleno,Vetta Tecnologia,"Remoto, Brazil",True,pleno,,,,,2026-12-22,https://br.indeed.com/viewjob?jk=b0cdf9be9a919b75,"**Estamos buscando uma pessoa Analista de DevOps para o Time Vetta!**
+
+Você fará parte de um time de projetos de desenvolvimento e sustentação de sistemas de forma remota, sempre conectado com seus pares e colegas, irá alinhar o trabalho e as demandas com os Gestores, apoiará o time de desenvolvimento.
+
+**VOCÊ JÁ CONHECE A VETTA?**
+
+Na Vetta, acreditamos que a tecnologia e a inovação são essenciais para criar um futuro mais sustentável e eficiente para todos. Como uma empresa líder em digitaliza"
+2026-12-22,2026-12-21,indeed,[Cyber] Analista de Segurança da Informação Pleno | T-Cloud (Remoto),TOTVS,"São Paulo, SP, Brazil",True,pleno,,,,,2026-12-21,https://br.indeed.com/viewjob?jk=5178de08259a8130,"**[Cyber] Analista de Segurança da Informação Pleno | T-Cloud (Remoto)**
 ========================================================================
 
 TOTVS | São Paulo - SP | Remoto
@@ -56,63 +119,43 @@ Descrição da vaga
 Buscamos um profissional com perfil técnico, hands-on, analítico e orientado à automação, com sólida experiência em administração de sistemas operacionais Windows e Linux, infraestrutura de TI e Segurança da Informação.
   
 O profissional atuará no time de Arquitetura de Segurança, sendo responsável p"
-2026-12-21,2026-12-19,indeed,[Dados] Engenharia de Dados Pleno - Python/IA | Corporativo (Remoto,Linx,"São Paulo, SP, Brazil",True,pleno,,,,,2026-12-19,https://br.indeed.com/viewjob?jk=65deb58c66724e80,"Linx | São Paulo - SP | Remoto
+2026-12-22,2026-12-02,linkedin,Node.js Software Engineer - Remote Work,BairesDev,Brazil,True,não informado,,,,,2026-12-21,https://www.linkedin.com/jobs/view/4504009744,
+2026-12-22,2026-12-07,linkedin,Desenvolvedor React Junior - Trabalho Remoto,BairesDev,Brazil,False,júnior,,,,,2026-12-21,https://www.linkedin.com/jobs/view/4504056840,"Na BairesDev®, desenvolvemos projetos de tecnologia há mais de 17 anos, para clientes que vão do Google às startups mais inovadoras do Vale do Silício.
 
-Descrição da vaga
+Nosso time de mais de 4.000 pessoas, o Top 1% dos talentos de tecnologia, trabalha 100% remoto, de vários países.
 
-Atuar no desenvolvimento, manutenção e evolução dos processos de ingestão, transformação e processamento de dados, garantindo eficiência, estabilidade e confiabilidade das cargas e pipelines.
+Com uma candidatura, você concorre a esta vaga e a todas as novas que combinarem com o seu perfil.
 
-Responsabilidades e atribuições
+Desenvolvedor React Junior na BairesDev
 
-O QUE VOCÊ VAI FAZER:  
+Junte-se à nossa equipe de desenvolvimento, seja nosso novo Desenvolvedor React Junior. Tra"
+2026-12-22,2026-12-22,linkedin,Full Stack Software Engineer | Remoto,Cargill,"São Paulo, São Paulo, Brazil",False,entry level,,,,,2026-12-19,https://www.linkedin.com/jobs/view/4502593685,"A Cargill está comprometida em oferecer soluções alimentícias e agrícolas para nutrir o mundo de forma segura, responsável e sustentável. No centro da cadeia de suprimentos, trabalhamos em parceria com produtores rurais e clientes para obter, produzir e entregar produtos essenciais à vida.
+  
+  
+Nossos 155 mil colaboradores inovam com propósito, fornecendo aos clientes produtos essenciais para que os negócios cresçam, as comunidades prosperem e os consumidores vivam bem. Com mais de 160 anos de "
+2026-12-22,2026-12-22,indeed,Desenvolvedor Fullstack - Júnior,FCamara,"Remoto, Brazil",True,júnior,,,,,2026-12-22,https://br.indeed.com/viewjob?jk=62e609dced51118d,"Estamos buscando uma pessoa Desenvolvedor Fullstack Júnior para atuar na construção de soluções que conectam tecnologia, experiência do cliente e geração de valor para o negócio.
 
-* Desenvolver e manter pipelines de dados.
-* Implementar processos de ingestão e transformação de dados.
-* Desenvolver consultas SQL para tratamento e processamento de informações.
-* Trabalhar com a"
-2026-12-21,2026-12-19,indeed,LLM ENGINEER (ENGENHEIRO DE IA / LARGE LANGUAGE MODELS) (REMOTO),iTRTech Group,"Remoto, Brazil",True,não informado,6500.0,6500.0,BRL,monthly,2026-12-18,https://br.indeed.com/viewjob?jk=8b7a97fffc9ad934,"#### **LLM ENGINEER (ENGENHEIRO DE IA / LARGE LANGUAGE MODELS) (REMOTO PORTUGAL OU BRASIL)**
+ **Responsabilidades e atribuições**
 
-Empresa portuguesa contrata para posição remota
+**Desenvolvimento de Software:**
 
-**Localização:** Portugal ou Brasil
+* Projetar, desenvolver e manter aplicações escaláveis utilizando TypeScript, Node.js e ReactJS.
+* Participar ativamente de todo o ciclo de vida do software, desde a concepção até a entrega e manutenção.
+* Escrever código limpo, testável, reutilizá"
+2026-12-22,2026-12-22,indeed,Arquiteto de Soluções Google Cloud - [REMOTO],Safetec,"Remoto, Brazil",True,não informado,,,,,2026-12-22,https://br.indeed.com/viewjob?jk=55a1f72d2c4007d3,"**Atenção talentos de todo o Brasil!**
 
-**Modelo de Trabalho:** 100% remoto
+**Tipo de contratação:** CLT
 
-️ **Idiomas:** Português fluente (obrigatório) e inglês valorizado (não eliminatório)
+Você é uma pessoa que entende sobre **Cloud Computing?** Nós temos uma ótima notícia para te dar!
 
-* ️ **Horário de Trabalho:** 09h00 às 18h00 – horário de Portugal
+  
+  
+**Responsabilidades e atribuições**
 
-**Duração do Projeto:** 3 meses garantidos, com possibilidade de prorrogação por 3, 6 ou 12 meses, dependendo do desempenho inici"
-2026-12-21,2026-12-19,indeed,Desenvolvedor Fullstack .NET IA First,Insi,"Remoto, Brazil",True,não informado,,,,,2026-12-18,https://br.indeed.com/viewjob?jk=92ed65e4c9aae88d,"**O que procuramos?**
+**Missão da vaga:**
 
-**Atribuições principais:**
-
-Definir as melhores práticas de desenvolvimento;
-
-Programar, codificar e testar sistemas na linguagem, transitando entre projetos de desenvolvimento Back-End;
-
-Executar o desenvolvimento das funcionalidades complexas;
-
-Propor evoluções tecnológicas nos sistemas.
-
-Monitorar a execução das boas práticas de desenvolvimento de sistemas.
-
-Validar o nível de testes existentes nos projetos;
-
-Validar as novas funcionalidades das aplicações;
-
-Monitorar "
-2026-12-21,2026-12-02,linkedin,Node.js Software Engineer - Remote Work,BairesDev,Brazil,True,mid senior level,,,,,2026-12-21,https://www.linkedin.com/jobs/view/4504009744,"At BairesDev®, we've been building technology projects for over 17 years, for clients that range from Google to the most innovative startups in Silicon Valley.
-
-Our team of 4,000+ people, the Top 1% of tech talent, works 100% remotely from all over the world.
-
-Apply once and you'll be considered for this role and for every new one that fits your profile.
-
-Node.js Software Engineer at BairesDev
-
-Develop and maintain backend applications using Node.js to deliver efficient and scalable solutions. T"
-2026-12-21,2026-12-07,linkedin,Desenvolvedor React Junior - Trabalho Remoto,BairesDev,Brazil,False,júnior,,,,,2026-12-21,https://www.linkedin.com/jobs/view/4504056840,
-2026-12-21,2026-12-21,linkedin,Machine Learning Engineer (Python) - Remote Work,BairesDev,"Minas Gerais, Brazil",True,mid senior level,,,,,2026-12-21,https://www.linkedin.com/jobs/view/4504054113,"At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley.
+Responsável pelo planejamento e defesa de arquiteturas de solução para migrações, novos ambientes e aprimoramento/otimização de ambientes existentes em Google Cloud. Entendemos que para atingir esses objetivos, o Arquiteto de Soluções precisa estar apto a criar a mel"
+2026-12-22,2026-12-07,linkedin,AI Engineer (RAG) - Remote Work,BairesDev,Brazil,True,mid senior level,,,,,2026-12-21,https://www.linkedin.com/jobs/view/4504020513,"At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley.
 
 Our diverse 4,000+ team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide.
 
