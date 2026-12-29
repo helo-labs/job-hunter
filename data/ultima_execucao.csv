@@ -1,59 +1,50 @@
 data_coleta,primeira_vez,site,titulo,empresa,local,remoto,nivel_detectado,salario_min,salario_max,moeda,intervalo_salario,data_publicacao,link,descricao_curta
-2026-12-28,2026-12-02,linkedin,Full Stack AI Engineer - Remote Work,BairesDev,"Minas Gerais, Brazil",True,mid senior level,,,,,2026-12-28,https://www.linkedin.com/jobs/view/4505801866,"At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley.
+2026-12-29,2026-12-13,linkedin,"Software Engineer, Data Platforms (Remote)",Crewlia,Brazil,True,não informado,,,,,2026-12-29,https://www.linkedin.com/jobs/view/4507035963,
+2026-12-29,2026-12-13,linkedin,Junior Machine Learning Engineer (Remote),Crewlia,Brazil,True,júnior,,,,,2026-12-29,https://www.linkedin.com/jobs/view/4507052140,"Role: Junior Machine Learning Engineer
+  
+  
+Location: Global, fully remote
+  
+  
+Type: Contract (~15 hours per week)
+  
+  
+**Overview**
+We are looking for machine-learning engineers to create, solve, review, and validate coding-heavy AI training tasks. You will work on models, training and inference workflows, numerical computing, and performance optimization.
+  
+  
+Role Responsibilities
+  
+  
+
+* Develop and validate models, training pipelines, and inference systems.
+* Implement model component"
+2026-12-29,2026-12-02,linkedin,Full Stack AI Engineer - Remote Work,BairesDev,"Minas Gerais, Brazil",True,não informado,,,,,2026-12-28,https://www.linkedin.com/jobs/view/4505801866,
+2026-12-29,2026-12-04,linkedin,Machine Learning Engineer - Remote,YO HR Consultancy,Brazil,True,não informado,,,,,2026-12-28,https://www.linkedin.com/jobs/view/4493816519,
+2026-12-29,2026-12-15,linkedin,Agentic AI Engineer - Remote Work,BairesDev,Brazil,True,mid senior level,,,,,2026-12-28,https://www.linkedin.com/jobs/view/4505597723,"At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley.
 
 Our diverse 4,000+ team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide.
 
 When you apply for this position, you're taking the first step in a process that goes beyond the ordinary. We aim to align your passions and skills with our vacancies, s"
-2026-12-28,2026-12-04,linkedin,Machine Learning Engineer - Remote,YO HR Consultancy,Brazil,True,mid senior level,50.0,150.0,USD,hourly,2026-12-28,https://www.linkedin.com/jobs/view/4493816519,"**Job Description: Junior Machine Learning Engineer**
-**Location:**
-Global, Fully Remote
-  
-  
-**Job Type:**
-Contractor
-  
-  
-**Time Commitment:**
-Approximately 15 hours per week
-  
-  
-**Schedule:**
-Flexible choose your preferred working days and hours, including weekends.
-  
-  
-**About The Role**
-We are seeking skilled Machine Learning Engineers to contribute to an AI training project focused on model development, training and inference systems, numerical computing, performance optimization, an"
-2026-12-28,2026-12-07,linkedin,AI Engineer (RAG) - Remote Work,BairesDev,Brazil,True,mid senior level,,,,,2026-12-28,https://www.linkedin.com/jobs/view/4505812331,"At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley.
+2026-12-29,2026-12-29,indeed,[Contractor] Forward Deployed Engineer,Cheesecake Labs,"Remoto, Brazil",True,não informado,,,,,2026-12-29,https://br.indeed.com/viewjob?jk=11c5073d55157d51,"Cheesecake Labs is an AI, data, and product engineering partner for established and scaling organizations navigating legacy systems, fragmented data, AI pressure, or limited engineering capacity.
 
-Our diverse 4,000+ team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide.
+Our services include AI Implementation, Application Modernization, Data & Analytics, Product Engineering, AI-Accelerated Delivery, and Embedded Engineering Teams. We deliver agentic workflows in 8-12 weeks and modernize applications in 5-10 months rather than 2 years. We also build trusted data foundat"
+2026-12-29,2026-12-29,indeed,Security Engineer,WRS Health,"Remoto, Brazil",True,não informado,,,,,2026-12-29,https://br.indeed.com/viewjob?jk=c18964c423e7eed0,"### **About WRS Health**
 
-When you apply for this position, you're taking the first step in a process that goes beyond the ordinary. We aim to align your passions and skills with our vacancies, s"
-2026-12-28,2026-12-28,linkedin,Data Scientist - Remote,YO HR Consultancy,Brazil,True,mid senior level,60.0,120.0,USD,hourly,2026-12-28,https://www.linkedin.com/jobs/view/4493804312,"**Role Title: Competitive Data Scientist**
-**Role Type:**
-Contractor
-  
-  
-**Location:**
-Global, Fully Remote
-  
-  
-**Time Commitment:**
-Approximately 15 hours per week
-  
-  
-**Schedule:**
-Flexible, including weekends
-  
-  
-We are seeking Data Scientists, Machine Learning Practitioners, and Applied Mathematics experts with competitive data science experience to support an AI training project. You'll develop challenging, reproducible tasks that test problem-solving, programming, and analytical re"
-2026-12-28,2026-12-15,linkedin,Agentic AI Engineer - Remote Work,BairesDev,Brazil,True,não informado,,,,,2026-12-28,https://www.linkedin.com/jobs/view/4505597723,
-2026-12-28,2026-12-28,linkedin,Forward Deployed Engineer - Remote,Kake,Brazil,True,mid senior level,,,,,2026-12-28,https://www.linkedin.com/jobs/view/4494562714,"**Kake**
-is a remote-first company and a people-first global community of senior engineers. Kake engineers are behind some of the world’s most innovative products (Brands you’ve heard!), from Fortune 500 to fast-growing companies. We believe it’s not where your table is, but what you bring to the table that matters. Our community spans 45,000+ engineers across 55+ countries; join a culture where great people stay, grow, and thrive (and love eating kake!).
+WRS Health builds an Electronic Health Records (EHR) system that medical practices rely on every day to care for patients. Our platform runs on Linux servers in AWS with a PHP application stack, and it holds some of the most sensitive data there is: protected health information.  
+We are now investing heavily in AI agents that work alongside clinicians and staff. That shift opens new ground for our product and new attack surfaces for our security program. We are hiring "
+2026-12-29,2026-12-29,indeed,[Job-33153] Master Full Stack AI Engineer,Ci&T,"Remoto, Brazil",True,não informado,,,,,2026-12-29,https://br.indeed.com/viewjob?jk=403c5ee3f1e0e8d8,"At CI&T, we help large enterprises transform the potential of AI into real business impact with AI Deployment, AI-native execution, and tech-integrated business solutions.
 
-We're looking for a Forward Deployed En"
-2026-12-28,2026-12-05,linkedin,Forward Deployed Engineer (TypeScript + AI) - Remote - Latin America,FullStack,"Manaus, Amazonas, Brazil",True,mid senior level,,,,,2026-12-26,https://www.linkedin.com/jobs/view/4482172819,"**About FullStack**
-FullStack is your AI-native engineering partner, built to turn AI capability into certainty. Most companies can demo AI; few can get it to production and prove what it produced. We close that gap with three capabilities, AI built into your products from the start, elite vetted talent who apply it, and transparent execution that shows value every step of the way. With now over 600 customers in North America, FullStack is one integrated partner for all your AI engineering needs"
-2026-12-28,2026-12-07,linkedin,Desenvolvedor React Junior - Trabalho Remoto,BairesDev,Brazil,False,júnior,,,,,2026-12-28,https://www.linkedin.com/jobs/view/4505583630,"Na BairesDev®, desenvolvemos projetos de tecnologia há mais de 17 anos, para clientes que vão do Google às startups mais inovadoras do Vale do Silício.
+With 30 years of experience in technological transformation, we accelerate innovation with expertise in Agentic SDLC, Application modernization, Data & AI, Martech and Business strategy.
+
+We are 8,000 CI&Ters across more than 25 countries, collaborating to build solutions with real impact. AI is already part of how we work, e"
+2026-12-29,2026-12-29,indeed,Engenheiro(a) AI Tools Pleno,ASAAS,"Remoto, Brazil",True,pleno,,,,,2026-12-29,https://br.indeed.com/viewjob?jk=b44779b4bcbf678b,"Se você tem paixão por Inteligência Artificial, inovação e busca trabalhar em um ambiente que promove agilidade, colaboração e desafios, esta pode ser a sua oportunidade!
+
+Nosso time de **AI Tools** possui a missão de tornar os times de Engenharia mais produtivos através de tecnologias de ponta. Sua principal missão será ouvir os(as) Engenheiros(as), mapear oportunidades e criar soluções baseadas em IA que tornem o fluxo de desenvolvimento mais fluido e diminuam os feedback loops.
+
+Você estará d"
+2026-12-29,2026-12-13,linkedin,"Software Engineer, New Grad (Remote)",Crewlia,Brazil,True,não informado,,,,,2026-12-29,https://www.linkedin.com/jobs/view/4507055053,
+2026-12-29,2026-12-07,linkedin,Desenvolvedor React Junior - Trabalho Remoto,BairesDev,Brazil,False,júnior,,,,,2026-12-28,https://www.linkedin.com/jobs/view/4505583630,"Na BairesDev®, desenvolvemos projetos de tecnologia há mais de 17 anos, para clientes que vão do Google às startups mais inovadoras do Vale do Silício.
 
 Nosso time de mais de 4.000 pessoas, o Top 1% dos talentos de tecnologia, trabalha 100% remoto, de vários países.
 
@@ -62,3 +53,21 @@ Com uma candidatura, você concorre a esta vaga e a todas as novas que combinare
 Desenvolvedor React Junior na BairesDev
 
 Junte-se à nossa equipe de desenvolvimento, seja nosso novo Desenvolvedor React Junior. Tra"
+2026-12-29,2026-12-13,linkedin,Associate Forward Deployed Engineer (aFDE) (Remote),Crewlia,Brazil,True,não informado,,,,,2026-12-29,https://www.linkedin.com/jobs/view/4507052113,
+2026-12-29,2026-12-07,linkedin,AI Engineer (RAG) - Remote Work,BairesDev,Brazil,True,não informado,,,,,2026-12-28,https://www.linkedin.com/jobs/view/4505812331,
+2026-12-29,2026-12-13,linkedin,Forward Deployed Engineer (Remote),Crewlia,Brazil,True,entry level,,,,,2026-12-29,https://www.linkedin.com/jobs/view/4507044410,"Role: Forward Deployed Engineer
+  
+  
+Location: Remote travel required
+  
+  
+Type: Full-time
+  
+  
+**Overview**
+Partner directly with AI labs and enterprises on applied AI, ML infrastructure, data intelligence, and production implementation. Full-time base salary: $180,000 $250,000 USD. Eligible for equity compensation and may receive a performance-based bonus, subject to company policies. Benefits include up to 100% reimbursement of health-insurance premiums, paid time off, and a 401(k) plan wi"
+2026-12-29,2026-12-29,indeed,"Chief Software Engineer, Vulnerability and Threat Intelligence",EPAM Systems,"Remoto, Brazil",True,não informado,,,,,2026-12-29,https://br.indeed.com/viewjob?jk=30532d28eef7ea5d,"We are seeking a **Chief Software Engineer, Vulnerability and Threat Intelligence** to own the data backbone behind our vulnerability ranking engine. You will steer a pod of four engineers while staying hands-on with ETL, scoring, and enrichment that merge 40+ sources into CVE-level truth and keep data quality and freshness high.
+
+**Responsibilities**
+
+* Architect and maintain the ETL pipeline that ingests, normalizes, and merges vulnerability data from 40+ sources including NVD, vendor advisori"
