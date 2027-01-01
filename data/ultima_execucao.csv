@@ -1,15 +1,9 @@
 data_coleta,primeira_vez,site,titulo,empresa,local,remoto,nivel_detectado,salario_min,salario_max,moeda,intervalo_salario,data_publicacao,link,descricao_curta
-2026-12-31,2026-12-09,linkedin,Analista de Machine Learning - Remote Work | REF#308300,BairesDev,"Minas Gerais, Brazil",True,não informado,,,,,2026-12-30,https://www.linkedin.com/jobs/view/4487024248,
-2026-12-31,2026-12-11,linkedin,Full Stack AI Engineer - Go & TypeScript - Remote - Latin America,FullStack,"Manaus, Amazonas, Brazil",True,associate,,,,,2026-12-31,https://www.linkedin.com/jobs/view/4492228666,"**About FullStack**
-FullStack is your AI-native engineering partner, built to turn AI capability into certainty. Most companies can demo AI; few can get it to production and prove what it produced. We close that gap with three capabilities, AI built into your products from the start, elite vetted talent who apply it, and transparent execution that shows value every step of the way. With now over 600 customers in North America, FullStack is one integrated partner for all your AI engineering needs"
-2026-12-31,2026-12-23,linkedin,Python AI Engineer - Remote Work,INDI Staffing Services,Brazil,True,não informado,,,,,2026-12-30,https://www.linkedin.com/jobs/view/4507386410,
-2026-12-31,2026-12-31,indeed,Business Automation Engineer,Donorbox,"Remoto, Brazil",True,não informado,52200.0,63800.0,BRL,yearly,2026-12-31,https://br.indeed.com/viewjob?jk=00f2430ada53dc95,"**About Donorbox**
-------------------
-
-Donorbox is a leading fundraising platform and donor management system for nonprofit organizations. Our mission is to accelerate positive impact worldwide by helping nonprofits become highly effective at raising funds and managing their supporter base. Since 2014, we have powered more than 100,000 global organizations to raise over $4 billion in donations.
-
-Our fast-growing company is profitable and bootstrapped with a healthy run rate. We have a fully dist"
-2026-12-31,2026-12-31,indeed,Analista de Segurança da Informação Pleno | Blue Team,Dot Digital Group,"Remoto, Brazil",True,pleno,,,,,2026-12-31,https://br.indeed.com/viewjob?jk=54c93e29a921e141,"**QUEM SOMOS?**
+2027-01-01,2026-12-09,linkedin,Analista de Machine Learning - Remote Work | REF#308300,BairesDev,"Minas Gerais, Brazil",True,não informado,,,,,2026-12-30,https://www.linkedin.com/jobs/view/4487024248,
+2027-01-01,2026-12-02,linkedin,AI Engineer - Remote Work,INDI Staffing Services,Brazil,True,não informado,,,,,2026-12-30,https://www.linkedin.com/jobs/view/4507364633,
+2027-01-01,2026-12-11,linkedin,Full Stack AI Engineer - Go & TypeScript - Remote - Latin America,FullStack,"Manaus, Amazonas, Brazil",True,não informado,,,,,2026-12-31,https://www.linkedin.com/jobs/view/4492228666,
+2027-01-01,2026-12-23,linkedin,Python AI Engineer - Remote Work,INDI Staffing Services,Brazil,True,não informado,,,,,2026-12-30,https://www.linkedin.com/jobs/view/4507386410,
+2027-01-01,2026-12-31,indeed,Analista de Segurança da Informação Pleno | Blue Team,Dot Digital Group,"Remoto, Brazil",True,pleno,,,,,2026-12-31,https://br.indeed.com/viewjob?jk=54c93e29a921e141,"**QUEM SOMOS?**
 ---------------
 
 O DOT Digital Group é pioneiro no mercado de Educação Corporativa Digital no Brasil! Há 30 anos sendo responsável pela transformação de muitos negócios que decidiram abraçar a Tecnologia e a Educação.
@@ -20,28 +14,22 @@ O DOT Digital Group é pioneiro no mercado de Educação Corporativa Digital no 
 Desenvolvemos pessoas para impulsionar organizações!
 
 Grandes negócios nacionais e globais investem nas soluções educacionais digitais desenvolvidas pelo DOT como, por exemplo, Produção de Cursos Online, Operação em Larga Esca"
-2026-12-31,2026-12-30,indeed,"[Job-33184] Mid-Level AI Engineer, Brasil",Ci&T,"Remoto, Brazil",True,pleno,,,,,2026-12-30,https://br.indeed.com/viewjob?jk=50bfcaacd4c8dcb9,"Na CI&T , ajudamos grandes empresas a transformar o potencial da AI em impacto real nos negócios com AI Deployment, execução AI-native e tech-integrated business solutions.
+2027-01-01,2026-12-31,indeed,Business Automation Engineer,Donorbox,"Remoto, Brazil",True,não informado,52200.0,63800.0,BRL,yearly,2026-12-31,https://br.indeed.com/viewjob?jk=00f2430ada53dc95,"**About Donorbox**
+------------------
+
+Donorbox is a leading fundraising platform and donor management system for nonprofit organizations. Our mission is to accelerate positive impact worldwide by helping nonprofits become highly effective at raising funds and managing their supporter base. Since 2014, we have powered more than 100,000 global organizations to raise over $4 billion in donations.
+
+Our fast-growing company is profitable and bootstrapped with a healthy run rate. We have a fully dist"
+2027-01-01,2026-12-30,indeed,Desenvolvedor FullStack Pleno (Java + React),MJV Innovation,"Remoto, Brazil",True,pleno,,,,,2026-12-30,https://br.indeed.com/viewjob?jk=3b8eedeeca8af7d5,"**Sobre a oportunidade**
+------------------------
+
+Estamos em busca de um(a) Desenvolvedor(a) de Software com experiência em desenvolvimento de aplicações, integração de sistemas e arquitetura de software, para atuar na construção e evolução de uma plataforma digital no segmento de seguros. O profissional fará parte de uma equipe multidisciplinar de tecnologia, contribuindo para o desenvolvimento de soluções escaláveis, seguras e de alta disponibilidade. Também terá oportunidade de atuar com tec"
+2027-01-01,2026-12-30,indeed,"[Job-33184] Mid-Level AI Engineer, Brasil",Ci&T,"Remoto, Brazil",True,pleno,,,,,2026-12-30,https://br.indeed.com/viewjob?jk=50bfcaacd4c8dcb9,"Na CI&T , ajudamos grandes empresas a transformar o potencial da AI em impacto real nos negócios com AI Deployment, execução AI-native e tech-integrated business solutions.
 
 Com 30 anos de experiência em transformação tecnológica, aceleramos inovação com expertise em agentic SDLC, application modernization, Data & AI, martech e business strategy.
 
 Somos 8.000 CI&Ters em mais de 25 países, colaborando para construir soluções com impacto real. AI já faz parte da forma como trabalhamos, evoluímos e"
-2026-12-31,2026-12-30,indeed,Desenvolvedor FullStack Pleno (Java + React),MJV Innovation,"Remoto, Brazil",True,pleno,,,,,2026-12-30,https://br.indeed.com/viewjob?jk=3b8eedeeca8af7d5,"**Sobre a oportunidade**
-------------------------
-
-Estamos em busca de um(a) Desenvolvedor(a) de Software com experiência em desenvolvimento de aplicações, integração de sistemas e arquitetura de software, para atuar na construção e evolução de uma plataforma digital no segmento de seguros. O profissional fará parte de uma equipe multidisciplinar de tecnologia, contribuindo para o desenvolvimento de soluções escaláveis, seguras e de alta disponibilidade. Também terá oportunidade de atuar com tec"
-2026-12-31,2026-12-29,indeed,[Job-33153] Master Full Stack AI Engineer,Ci&T,"Remoto, Brazil",True,não informado,,,,,2026-12-29,https://br.indeed.com/viewjob?jk=403c5ee3f1e0e8d8,"At CI&T, we help large enterprises transform the potential of AI into real business impact with AI Deployment, AI-native execution, and tech-integrated business solutions.
-
-With 30 years of experience in technological transformation, we accelerate innovation with expertise in Agentic SDLC, Application modernization, Data & AI, Martech and Business strategy.
-
-We are 8,000 CI&Ters across more than 25 countries, collaborating to build solutions with real impact. AI is already part of how we work, e"
-2026-12-31,2026-12-29,indeed,Security Engineer,WRS Health,"Remoto, Brazil",True,não informado,,,,,2026-12-29,https://br.indeed.com/viewjob?jk=c18964c423e7eed0,"### **About WRS Health**
-
-WRS Health builds an Electronic Health Records (EHR) system that medical practices rely on every day to care for patients. Our platform runs on Linux servers in AWS with a PHP application stack, and it holds some of the most sensitive data there is: protected health information.  
-We are now investing heavily in AI agents that work alongside clinicians and staff. That shift opens new ground for our product and new attack surfaces for our security program. We are hiring "
-2026-12-31,2026-12-29,indeed,[Contractor] Forward Deployed Engineer,Cheesecake Labs,"Remoto, Brazil",True,não informado,,,,,2026-12-29,https://br.indeed.com/viewjob?jk=11c5073d55157d51,"Cheesecake Labs is an AI, data, and product engineering partner for established and scaling organizations navigating legacy systems, fragmented data, AI pressure, or limited engineering capacity.
-
-Our services include AI Implementation, Application Modernization, Data & Analytics, Product Engineering, AI-Accelerated Delivery, and Embedded Engineering Teams. We deliver agentic workflows in 8-12 weeks and modernize applications in 5-10 months rather than 2 years. We also build trusted data foundat"
-2026-12-31,2026-12-30,indeed,AI Agent Engineer – ServiceNow (ITSM),Pantheon Inc,"Remoto, Brazil",True,não informado,,,,,2026-12-30,https://br.indeed.com/viewjob?jk=a4482106afcd6a0c,"A Pantheon está contratando AI Agent Engineers para criar agentes de IA dentro do ServiceNow, em um projeto de modernização do suporte de TI de um cliente global.
+2027-01-01,2026-12-30,indeed,AI Agent Engineer – ServiceNow (ITSM),Pantheon Inc,"Remoto, Brazil",True,não informado,,,,,2026-12-30,https://br.indeed.com/viewjob?jk=a4482106afcd6a0c,"A Pantheon está contratando AI Agent Engineers para criar agentes de IA dentro do ServiceNow, em um projeto de modernização do suporte de TI de um cliente global.
 
 Responsabilidades  
 
@@ -53,13 +41,4 @@ Responsabilidades
 Requisitos  
 
 * Desenvolvimento no ServiceNow (Glide / JavaScript, Flow Desig"
-2026-12-31,2026-12-30,indeed,DevOps,Certsys,"Remoto, Brazil",True,não informado,,,,,2026-12-30,https://br.indeed.com/viewjob?jk=43663456ccae69d7,"Desde 2007 trabalhando com inovação, a Certsys se consolidou como uma forte parceira de Transformação Digital, apoiando empresas disruptivas por meio de soluções digitais completas e escaláveis alinhadas às principais tendências e necessidades do mercado. Temos uma cultura poderosa, conectados de ponta a ponta, colaborativos, ágeis e flexíveis para encarar o novo, transparentes em nossas ações e unidos por um grande propósito: Revolucionar negócios e impactar pessoas, resolvendo desafios complex"
-2026-12-31,2026-12-13,linkedin,"Software Engineer, New Grad (Remote)",Crewlia,Brazil,True,não informado,,,,,2026-12-31,https://www.linkedin.com/jobs/view/4507809059,
-2026-12-31,2026-12-13,linkedin,"Software Engineer, Data Platforms (Remote)",Crewlia,Brazil,True,não informado,,,,,2026-12-31,https://www.linkedin.com/jobs/view/4507595717,
-2026-12-31,2026-12-13,linkedin,Forward Deployed Engineer (Remote),Crewlia,Brazil,True,não informado,,,,,2026-12-31,https://www.linkedin.com/jobs/view/4507803535,
-2026-12-31,2026-12-17,linkedin,AI Engineer (RAG) - Remote Work,INDI Staffing Services,Brazil,True,não informado,,,,,2026-12-30,https://www.linkedin.com/jobs/view/4507368399,
-2026-12-31,2026-12-29,indeed,"Chief Software Engineer, Vulnerability and Threat Intelligence",EPAM Systems,"Remoto, Brazil",True,não informado,,,,,2026-12-29,https://br.indeed.com/viewjob?jk=30532d28eef7ea5d,"We are seeking a **Chief Software Engineer, Vulnerability and Threat Intelligence** to own the data backbone behind our vulnerability ranking engine. You will steer a pod of four engineers while staying hands-on with ETL, scoring, and enrichment that merge 40+ sources into CVE-level truth and keep data quality and freshness high.
-
-**Responsibilities**
-
-* Architect and maintain the ETL pipeline that ingests, normalizes, and merges vulnerability data from 40+ sources including NVD, vendor advisori"
+2027-01-01,2026-12-30,indeed,DevOps,Certsys,"Remoto, Brazil",True,não informado,,,,,2026-12-30,https://br.indeed.com/viewjob?jk=43663456ccae69d7,"Desde 2007 trabalhando com inovação, a Certsys se consolidou como uma forte parceira de Transformação Digital, apoiando empresas disruptivas por meio de soluções digitais completas e escaláveis alinhadas às principais tendências e necessidades do mercado. Temos uma cultura poderosa, conectados de ponta a ponta, colaborativos, ágeis e flexíveis para encarar o novo, transparentes em nossas ações e unidos por um grande propósito: Revolucionar negócios e impactar pessoas, resolvendo desafios complex"
